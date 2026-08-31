@@ -1,5 +1,9 @@
 # Alman Külliyatı (alman-kulliyati)
 
+<p align="center">
+  <img src="assets/images/banner_alman_kulliyati.jpg" alt="Alman Külliyatı Banner" width="100%">
+</p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Docs](https://img.shields.io/badge/Docs-Comprehensive-blue.svg)](#10-dizin-yapısı-ve-modüller)
 [![Language](https://img.shields.io/badge/Dil-Türkçe%20%7C%20Almanca%20%7C%20Latince-red.svg)](README.md)
@@ -218,6 +222,10 @@ Proto-Germen Dili (Urgermanisch)
 
 ## 5. Düşünce Dünyası: Alman İdealizmi, Romantizm ve Edebiyat
 
+<p align="center">
+  <img src="assets/images/banner_dichter_und_denker.jpg" alt="Dichter und Denker Banner" width="100%">
+</p>
+
 Alman düşünce yapısı; felsefi sorgulama, sistematik mantık ve derin varoluşsal arayışların birleşimidir.  
 👉 *Ayrıntılı felsefi monografiler:* [Kant, Hegel ve Alman İdealizmi](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md) ve [Nietzsche, Schopenhauer ve Varoluşçuluk](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md)
 
@@ -388,6 +396,10 @@ alman-kulliyati/
 │       ├── 📄 [nietzsche_ve_varolusculuk.md](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md)
 │       ├── 📄 [bauhaus_tasarim_devrimi.md](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
 │       └── 📄 [mittelstand_ve_din_standartlari.md](docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md)
+├── assets/
+│   └── images/
+│       ├── 🖼️ [banner_alman_kulliyati.jpg](assets/images/banner_alman_kulliyati.jpg)
+│       └── 🖼️ [banner_dichter_und_denker.jpg](assets/images/banner_dichter_und_denker.jpg)
 ├── 📄 [CONTRIBUTING.md](CONTRIBUTING.md)
 ├── 📄 [LICENSE](LICENSE)
 └── 📄 [README.md](README.md)

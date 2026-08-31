@@ -1,5 +1,9 @@
 # Teutoburg Ormanı Muharebesi ve Arminius: Roma'nın Elbe Duvarı
 
+<p align="center">
+  <img src="../../assets/images/banner_alman_kulliyati.jpg" alt="Teutoburg Ormanı ve Arminius" width="100%">
+</p>
+
 > *"Quintili Vare, legiones redde!"*  
 > *(Quintilius Varus, lejyonlarımı geri ver!)*  
 > — **İmparator Augustus** (Suetonius, *De Vita Caesarum*)

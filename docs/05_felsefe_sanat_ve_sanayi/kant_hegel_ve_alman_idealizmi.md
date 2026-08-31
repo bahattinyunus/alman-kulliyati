@@ -1,5 +1,9 @@
 # Alman İdealizmi: Kant, Fichte, Schelling ve Hegel'in Düşünce Devrimi
 
+<p align="center">
+  <img src="../../assets/images/banner_dichter_und_denker.jpg" alt="Alman İdealizmi ve Düşünce Dünyası" width="100%">
+</p>
+
 > *"Zwei Dinge erfüllen das Gemüt mit immer neuer und zunehmender Bewunderung und Ehrfurcht: der bestirnte Himmel über mir und das moralische Gesetz in mir."*  
 > *(İki şey zihnimi sürekli yeni ve artan bir hayranlık ve saygıyla doldurur: Üzerimdeki yıldızlı gökyüzü ve içimdeki ahlak yasası.)*  
 > — **Immanuel Kant**, *Kritik der praktischen Vernunft* (1788)
