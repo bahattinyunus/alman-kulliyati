@@ -1,0 +1,31 @@
+name: Alman Külliyatı Bütünlük ve Dağıtım CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu Klonla
+        uses: actions/checkout@v4
+
+      - name: Python Kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Bütünlük ve Bağlantı Doğrulama
+        run: |
+          python scripts/verify_integrity.py
+
+      - name: İstatistik ve Külliyat Analizi
+        run: |
+          python scripts/kulliyat.py --stats
+
+      - name: Bütünleşik Külliyat Dosyası Derleme Testi
+        run: |
+          python scripts/kulliyat.py --export docs/alman_kulliyati_tum_metinler.md

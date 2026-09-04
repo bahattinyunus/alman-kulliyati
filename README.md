@@ -5,9 +5,10 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Docs](https://img.shields.io/badge/Docs-Comprehensive-blue.svg)](#10-dizin-yapısı-ve-modüller)
+[![Docs](https://img.shields.io/badge/Docs-22%2B%20Monografi-blue.svg)](#10-dizin-yapısı-ve-külliyat-modülleri)
 [![Language](https://img.shields.io/badge/Dil-Türkçe%20%7C%20Almanca%20%7C%20Latince-red.svg)](README.md)
-[![Status](https://img.shields.io/badge/Durum-Genişletilmiş%20Akademik%20Sürüm-brightgreen.svg)](README.md)
+[![Status](https://img.shields.io/badge/Sürüm-Bütünleşik%20Akademik%20Külliyat-brightgreen.svg)](README.md)
+[![Web App](https://img.shields.io/badge/Web%20App-İnteraktif%20Portal-gold.svg)](index.html)
 
 > *"Germania, omnis a Gallis Raetisque et Pannoniis Rheno et Danuvio fluminibus, a Sarmatis Dacisque mutuo metu aut montibus separatur."*  
 > *(Germania; Galya, Raetia ve Pannonia'dan Ren ve Tuna nehirleriyle; Sarmatlar ve Daçyalılardan ise karşılıklı korku veya dağlarla ayrılır.)*  
@@ -21,7 +22,18 @@
 > *(Almanya, Avrupa'nın huzursuz yüreğidir.)*  
 > — **Thomas Mann**, *Deutschland und die Deutschen* (1945)
 
-Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, askeri doktrinler ve 20. yüzyılın en büyük jeopolitik çöküşlerine uzanan tarihsel, sosyolojik, felsefi ve zihniyet kodlarını inceleyen kapsamlı, açık kaynaklı külliyat.
+Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, klasik müzik, hukuk, askeri doktrinler ve 20. yüzyılın en büyük jeopolitik çöküşlerine uzanan tarihsel, sosyolojik, felsefi ve zihniyet kodlarını inceleyen kapsamlı, açık kaynaklı dijital başvuru külliyatı.
+
+---
+
+## 🌟 Öne Çıkan Özellikler ve Araçlar
+
+* 🌐 **[İnteraktif Web Portalı (index.html)](index.html):** Canlı metin araması, interaktif kronolojik zaman tüneli, kavramlar sözlüğü, alıntılar duvarı ve bilgi yarışması (Quiz) içeren modern web uygulaması.
+* 📖 **22+ Kapsamlı Akademik Monografi:** Antik Çağ'dan Zeitenwende'ye uzanan 8 temel modülde derinlemesine incelemeler.
+* 📚 **[A'dan Z'ye Kavramlar Sözlüğü (docs/sozluk_ve_kavramlar.md)](docs/sozluk_ve_kavramlar.md):** 100+ Almanca tarih, felsefe, siyaset ve hukuk kavramının etimolojik ve kavramsal analizi.
+* 🎓 **[Akademik Kaynakça ve Okuma Rehberi (docs/kaynakca_ve_okuma_rehberi.md)](docs/kaynakca_ve_okuma_rehberi.md):** Dönemlere göre tasnif edilmiş birincil ve ikincil kaynaklar atlası.
+* 💻 **[Python Külliyat CLI Aracı (scripts/kulliyat.py)](scripts/kulliyat.py):** Terminal içi arama, istatistik analizi, terminal bilgi yarışması ve tek parça birleşik e-kitap/dossier derleme aracı.
+* ⚙️ **[Otomatik Bütünlük ve Bağlantı Testi (scripts/verify_integrity.py)](scripts/verify_integrity.py):** GitHub Actions CI ile entegre kırık link ve UTF-8 doğrulama sistemi.
 
 ---
 
@@ -36,25 +48,19 @@ Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, askeri doktrin
   - [I. Dünya Savaşı ve Schlieffen Planı İflası](#i-dünya-savaşı-ve-schlieffen-planı-iflası)
   - [Weimar Dönemi ve Kriz Dinamikleri](#weimar-dönemi-ve-kriz-dinamikleri)
 - [2. Kapsamlı Analiz: Hitler ve III. Reich Neden Başarısız Oldu?](#2-kapsamlı-analiz-hitler-ve-iii-reich-neden-başarısız-oldu)
-  - [1. İdeolojinin Askeri Stratejiyi Esir Alması](#1-i̇deolojinin-askeri-stratejiyi-esir-alması)
-  - [2. İki Cepheli Savaş ve Barbarossa Felaketi](#2-i̇ki-cepheli-savaş-ve-barbarossa-felaketi)
-  - [3. Kritik Ham Madde ve Lojistik Tıkanma](#3-kritik-ham-madde-ve-lojistik-tıkanma)
-  - [4. Kaotik Yönetim Yapısı (Sosyal Darwinist Bürokrasi)](#4-kaotik-yönetim-yapısı-sosyal-darwinist-bürokrasi)
-  - [5. Küresel Endüstriyel Kapasite Uçurumu](#5-küresel-endüstriyel-kapasite-uçurumu)
 - [3. Büyük Tarihsel ve Sosyolojik Tartışmalar (Historiografi)](#3-büyük-tarihsel-ve-sosyolojik-tartışmalar-historiografi)
-  - [Sonderweg (Özel Yol) Tezi](#sonderweg-özel-yol-tezi)
-  - [Fischer Tezi (Griff nach der Weltmacht)](#fischer-tezi-griff-nach-der-weltmacht)
-  - [Historikerstreit: Tarihçiler Kavgası (1986–1989)](#historikerstreit-tarihçiler-kavgası-19861989)
-  - [Max Weber ve Hukuki-Rasyonel Bürokrasi](#max-weber-ve-hukuki-rasyonel-bürokrasi)
 - [4. Kardeş Halklar ve Germen Dil Ağacı](#4-kardeş-halklar-ve-germen-dil-ağacı)
 - [5. Düşünce Dünyası: Alman İdealizmi, Romantizm ve Edebiyat](#5-düşünce-dünyası-alman-i̇dealizmi-romantizm-ve-edebiyat)
-- [6. Zihniyet Kodları: Ordnung, Mittelstand ve Mühendislik](#6-zihniyet-kodları-ordnung-mittelstand-ve-mühendislik)
-- [7. 21. Yüzyılda Almanya: Sanayi 4.0, Energiewende ve Zeitenwende](#7-21-yüzyılda-almanya-sanayi-40-energiewende-ve-zeitenwende)
-- [8. Seçkin Düşünür ve Şairler Antolojisi](#8-seçkin-düşünür-ve-şairler-antolojisi)
-- [9. Kronolojik Matris: Antik Çağ'dan Günümüze](#9-kronolojik-matris-antik-çağdan-günümüze)
-- [10. Dizin Yapısı ve Modüller](#10-dizin-yapısı-ve-modüller)
-- [11. Katkı ve Katılım](#11-katkı-ve-katılım)
-- [12. Lisans](#12-lisans)
+- [6. Kültür, Klasik Müzik ve Tiyatro](#6-kültür-klasik-müzik-ve-tiyatro)
+- [7. Bilim Devrimi, Mühendislik ve Otomotiv Sanayisi](#7-bilim-devrimi-mühendislik-ve-otomotiv-sanayisi)
+- [8. Hukuk Devleti, Grundgesetz ve Sosyal Piyasa Ekonomisi](#8-hukuk-devleti-grundgesetz-ve-sosyal-piyasa-ekonomisi)
+- [9. 21. Yüzyılda Almanya: Sanayi 4.0, Energiewende ve Zeitenwende](#9-21-yüzyılda-almanya-sanayi-40-energiewende-ve-zeitenwende)
+- [10. Seçkin Düşünür ve Şairler Antolojisi](#10-seçkin-düşünür-ve-şairler-antolojisi)
+- [11. Kronolojik Matris: Antik Çağ'dan Günümüze](#11-kronolojik-matris-antik-çağdan-günümüze)
+- [12. Dizin Yapısı ve Külliyat Modülleri](#12-dizin-yapısı-ve-külliyat-modülleri)
+- [13. CLI Araçları ve Kullanım Kılavuzu](#13-cli-araçları-ve-kullanım-kılavuzu)
+- [14. Katkı ve Katılım](#14-katkı-ve-katılım)
+- [15. Lisans](#15-lisans)
 
 ---
 
@@ -123,35 +129,12 @@ Nasyonal Sosyalist rejimin ve Adolf Hitler'in topyekûn çöküşü tesadüfi as
 
 ```text
 III. Reich'ın Çöküş Matrisi
-├── 1. İdeolojik Körlük (Dogmanın Rasyonaliteyi Ezmesi)
+├── 1. İdeolojik Körlük (Dogmanın Rasyonaliteyi Ezmesi & Beyin Göçü)
 ├── 2. İki Cepheli Savaş Tuzağı (Doğu Cephesi & Barbarossa)
 ├── 3. Lojistik ve Ham Madde Yetersizliği (Petrol/Kauçuk/Sanayi Kapasitesi)
 ├── 4. Kaotik Yönetim Yapısı (Sosyal Darwinist Bürokrasi)
 └── 5. Topyekûn Endüstriyel Üretim Dengesizliği (ABD & SSCB vs. Almanya)
 ```
-
-### 1. İdeolojinin Askeri Stratejiyi Esir Alması
-Hitler'in ırkçı ve dogmatik dünya görüşü, stratejik rasyonalitenin tamamen önüne geçti. Sovyetler Birliği işgali sırasında yerel halkların iş birliği potansiyeli ideolojik gerekçelerle vahşice bastırıldı, partizan direnişleri körüklendi. Ayrıca modern teorik fizik "Yahudi bilimi" sayılarak dışlandı ve nükleer yarış kaybedildi.
-
-> *"Krieg ist die bloße Fortsetzung der Politik mit anderen Mitteln."*  
-> *(Savaş, politikanın başka araçlarla sürdürülmesinden ibarettir.)*  
-> — **Carl von Clausewitz**, *Vom Kriege* (1832)
-
-### 2. İki Cepheli Savaş ve Barbarossa Felaketi
-Bismarck'ın Alman jeopolitiğine dair en büyük uyarısı **iki cepheli bir savaştan (Doğu ve Batı) ne pahasına olursa olsun kaçınmaktı**. İngiltere teslim alınmadan ve Batı cephesi emniyete alınmadan 1941'de başlatılan Barbarossa Harekâtı, Almanya'yı devasa coğrafi derinliğe, iklim şartlarına ve tükenmez insan kaynağına sahip Sovyetler Birliği ile savaşa sürükledi.
-
-> *"Russland ist ein Reich, das man nur von innen her erobern kann."*  
-> *(Rusya, ancak içeriden fethedilebilecek bir imparatorluktur.)*  
-> — **Helmuth von Moltke (Yaşlı Moltke)**
-
-### 3. Kritik Ham Madde ve Lojistik Tıkanma
-Alman savaş makinesi (Wehrmacht) **Blitzkrieg** taktiğiyle hızlı zaferler elde etmek üzere tasarlanmıştı. Uzun süreli bir yıpratma savaşına yetecek doğal petrol, demir cevheri, kauçuk ve nadir metal rezervleri yoktu. Rommel'in Kuzey Afrika'daki yakıt krizinden Stalingrad'daki lojistik iflasa kadar tüm operasyonlar tedarik hatlarının çökmesiyle durdu.
-
-### 4. Kaotik Yönetim Yapısı (Sosyal Darwinist Bürokrasi)
-III. Reich düzenli bir bürokrasiye değil, birbirleriyle yetki çatışması yaşayan paralel kurumlara (Wehrmacht, SS, Parti Şefleri, Bakanlıklar) dayanıyordu. Hitler bilinçli olarak astlarını birbiriyle rekabet ettirerek tek karar verici kaldı. Son yıllarında generallerin taktik geri çekilme taleplerini ("Son adama kadar savaşılacak") reddederek orduların imha olmasına yol açtı.
-
-### 5. Küresel Endüstriyel Kapasite Uçurumu
-Almanya ne kadar ileri teknolojiye sahip olursa olsun (Tiger tankları, Me 262 jetleri, V-2 roketleri), ABD'nin devasa kitle üretim fabrikaları (Liberty gemileri, Sherman tankları) ve SSCB'nin Urallar gerisindeki T-34 üretimi karşısında sayıca ezildi. Hassas ama üretimi zor silahlar, standart ve ucuz seri üretim karşısında yetersiz kaldı.
 
 ---
 
@@ -163,10 +146,10 @@ Modern Alman tarih yazımı ve sosyolojisi, dünya akademik literatürünün en 
 Alman Tarihyazımının 4 Büyük Münazarası:
 ┌────────────────────────────────────────────────────────────────────────────┐
 │ 1. SONDERWEG TEZİ (Hans-Ulrich Wehler & Jürgen Kocka vs. Blackbourn & Eley)│
-│    Almanya'nın Batı'dan sapan feodal-otokratik modernleşme yolu          │
+│    Almanya'nın Batı'dan sapan feodal-otokratik modernleşme yolu            │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ 2. FISCHER TEZİ (Fritz Fischer: Griff nach der Weltmacht, 1961)             │
-│    I. Dünya Savaşı'nın sorumluluğu ve 1914-1939 arasındaki emperyal süreklilik│
+│    I. Dünya Savaşı'nın sorumluluğu ve 1914-1939 arasındaki süreklilik     │
 ├────────────────────────────────────────────────────────────────────────────┤
 │ 3. HISTORIKERSTREIT (Ernst Nolte vs. Jürgen Habermas, 1986–1989)           │
 │    Holokost'un tekilliği ve "Anayasal Yurtseverlik" (Verfassungspatriotismus)│
@@ -176,26 +159,10 @@ Alman Tarihyazımının 4 Büyük Münazarası:
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### Sonderweg (Özel Yol) Tezi
-Bielefeld Tarih Okulu'nun (Hans-Ulrich Wehler, Jürgen Kocka) savunduğu **Sonderweg** tezine göre Almanya; İngiltere ve Fransa gibi başarılı bir burjuva devrimi yaşamamış, sanayileşmesini feodal Junker aristokrasisinin ve otokratik Prusya militarizminin vesayeti altında tamamlamıştır. Burjuvazinin siyasal iktidarı ele geçiremeyip aristokrasiye boyun eğmesi, modernleşme ile demokratikleşme arasında ölümcül bir kopuşa yol açmış ve bu anomali nihayetinde Nazizmin zeminini hazırlamıştır.  
-*Karşı Tez (David Blackbourn & Geoff Eley):* İngiltere ve Fransa'nın gelişimi "evrensel norm" kabul edilemez; Alman burjuvazisi siyasette olmasa bile hukuk, belediyecilik, bilim ve kültürde tam bir burjuva hegemonyası kurmuştur.
-
-### Fischer Tezi (Griff nach der Weltmacht)
-Hamburg Tarihçisi **Fritz Fischer**'in 1961'de yayımladığı çalışma, Almanya'nın I. Dünya Savaşı'na "kazara sürüklendiği" yönündeki geleneksel tezi yerle bir etti. Fischer; Şansölye Theobald von Bethmann Hollweg'in Eylül 1914 Programı'nı kanıt göstererek, II. Reich yönetiminin savaşı bilinçli olarak kışkırttığını ve Doğu Avrupa ile Afrika'da bir Alman hegemonyası (*Mitteleuropa*) kurmayı amaçladığını ortaya koydu. Bu tez, II. Reich ile III. Reich dış politikası arasındaki yapısal sürekliliği gözler önüne serdi.
-
-### Historikerstreit: Tarihçiler Kavgası (1986–1989)
-Muhafazakar tarihçi Ernst Nolte'nin, Auschwitz'i Bolşevik terörüne (Gulag) karşı bir "Asya barbarlığı kopyası ve savunma tepkisi" olarak niteleyip tarihsellikle görecelileştirmeye çalışması üzerine büyük bir felsefi çatışma patlak verdi.  
-Filozof **Jürgen Habermas**, Nolte'ye sert yanıt vererek Holokost'un tarihte eşi benzeri olmayan endüstriyel bir soykırım olduğunu savundu. Habermas, Auschwitz'den sonra Alman kimliğinin artık kan, toprak veya geleneksel ulusçuluk üzerine kurulamayacağını; tek meşru aidiyetin demokratik hukuk devletine sadakat (**Verfassungspatriotismus** - Anayasal Yurtseverlik) olabileceğini ilan etti.
-
-### Max Weber ve Hukuki-Rasyonel Bürokrasi
-Sosyolojinin kurucularından **Max Weber**, Prusya-Alman idari aygıtını inceleyerek modern dünyanın kaderini analiz etti:
-* **Hukuki-Rasyonel Otorite:** Geleneksel (feodal) ve karizmatik otoritenin yerini kurallara bağlı, liyakatli, hiyerarşik ve yazılı belgelere dayalı bürokrasi alır.
-* **Dünyanın Büyüsünün Bozulması (*Entzauberung der Welt*):** Bilim ve hesaplanabilirlik geliştikçe mistik inançlar çekilir; yerini amaç-araç rasyonalitesi (*Zweckrationalität*) alır.
-* **Demir Kafes (*Stählernes Gehäuse*):** Aşırı rasyonelleşmiş bürokrasi ve kapitalist mekanizma, bireyi kendi ürettiği sistemin dişlileri arasına hapsederek birer "tutkusuz uzman ve kalpsiz haz düşkünü" haline getirir.
-
-> *"Fachmenschen ohne Geist, Genußmenschen ohne Herz; dies Nichts bildet sich ein, eine nie vorher erreichte Stufe des Menschentums erstiegen zu haben."*  
-> *(Tinsiz uzmanlar, kalpsiz haz düşkünleri; bu hiçlik, insanlığın daha önce hiç ulaşmadığı bir mertebeye eriştiğini vehmeder.)*  
-> — **Max Weber**, *Die protestantische Ethik und der Geist des Kapitalismus* (1905)
+* **Sonderweg (Özel Yol) Tezi:** Almanya'nın burjuva devrimi yaşamaksızın otokratik Prusya aristokrasisi vesayetinde sanayileşmesi ve bunun Nazizme zemin hazırladığı tezi.
+* **Fischer Tezi:** Almanya'nın I. Dünya Savaşı'na kazara girmediği, planlı bir dünya hegemonyası (*Griff nach der Weltmacht*) hedeflediği belgesi.
+* **Historikerstreit:** Ernst Nolte'nin revizyonizmine karşı Habermas'ın Holokost'un mutlak tekilliğini ve **Verfassungspatriotismus** (Anayasal Yurtseverlik) ilkesini savunması.
+* **Max Weber ve Hukuki-Rasyonel Bürokrasi:** Demir Kafes (*Stählernes Gehäuse*) ve Dünyanın Büyüsünün Bozulması (*Entzauberung der Welt*).
 
 ---
 
@@ -227,25 +194,87 @@ Proto-Germen Dili (Urgermanisch)
 </p>
 
 Alman düşünce yapısı; felsefi sorgulama, sistematik mantık ve derin varoluşsal arayışların birleşimidir.  
-👉 *Ayrıntılı felsefi monografiler:* [Kant, Hegel ve Alman İdealizmi](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md) ve [Nietzsche, Schopenhauer ve Varoluşçuluk](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md)
+👉 *Ayrıntılı felsefi monografiler:* [Kant, Hegel ve Alman İdealizmi](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md), [Nietzsche, Schopenhauer ve Varoluşçuluk](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md) ve [Alman Edebiyatı ve Tiyatrosu](docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md)
+
+* **Aufklärung (Aydınlanma):** Immanuel Kant (*Sapere aude!* - Aklını kullanma cesareti göster!).
+* **Weimar Klasiği:** Goethe (*Faust*, *Werther*), Friedrich Schiller (*Haydutlar*, *Wilhelm Tell*).
+* **Alman Romantizmi:** Novalis (Mavi Çiçek), E.T.A. Hoffmann, Grimm Kardeşler, Heinrich Heine.
+* **Varoluşçuluk ve Şüphe:** Schopenhauer, Nietzsche (*Übermensch* / Üstinsan), Heidegger (*Dasein*).
+
+---
+
+## 6. Kültür, Klasik Müzik ve Tiyatro
+
+Almanya ve Avusturya coğrafyası, klasik müziğin ve modern sahne sanatlarının en büyük başyapıtlarına can vermiştir:  
+👉 *Ayrıntılı monografiler:* [Alman Klasik Müziği ve Opera](docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md) ve [Alman Edebiyatı ve Tiyatrosu](docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md)
+
+* **Johann Sebastian Bach:** Füg ve polifoninin matematiksel kusursuzluğu (*Das Wohltemperierte Klavier*).
+* **Ludwig van Beethoven:** Klasik formdan Romantik başkaldırıya geçiş (3. Eroica, 5. Kader ve 9. Senfoni).
+* **Richard Wagner:** *Gesamtkunstwerk* (Bütünsel Sanat Eseri), Leitmotif sistemi ve *Der Ring des Nibelungen*.
+* **Bertolt Brecht:** Aristotelesçi katharsisi reddeden **Epik Tiyatro** ve Yabancılaştırma Efekti (*Verfremdungseffekt*).
+
+---
+
+## 7. Bilim Devrimi, Mühendislik ve Otomotiv Sanayisi
+
+Almanya'nın küresel teknoloji ve üretim liderliğinin arkasındaki yapısal faktörler:  
+👉 *Ayrıntılı monografiler:* [Alman Bilim Devrimi ve Humboldt Modeli](docs/07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md), [Alman Otomotiv ve Ağır Sanayi](docs/07_bilim_teknoloji_ve_sanayi/alman_otomotiv_ve_agir_sanayi_tarihi.md), [Mittelstand ve DIN Standartları](docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md) ve [Bauhaus Tasarım Devrimi](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
+
+* **Humboldt Üniversitesi Modeli:** Araştırma ve eğitimin birliği (*Einheit von Forschung und Lehre*).
+* **Fizik Devrimi:** Max Planck (Kuantum Sabiti), Albert Einstein (İzafiyet), Werner Heisenberg (Belirsizlik İlkesi).
+* **Kimya ve Harp Endüstrisi:** Haber-Bosch süreci ile havadan amonyak ve azotlu gübre üretimi, BASF, Bayer.
+* **Otomotivin Doğuşu:** Karl Benz (1886 Patent-Motorwagen), Gottlieb Daimler, Rudolf Diesel motoru.
+* **Ruhr Havzası ve Ağır Sanayi:** Krupp topları, Thyssen dökümhaneleri, Siemens elektrik devrimi.
+* **Mittelstand:** Dünya lideri niş KOBİ'ler (*Hidden Champions*) ve İkili Mesleki Eğitim (*Duale Ausbildung*).
+
+---
+
+## 8. Hukuk Devleti, Grundgesetz ve Sosyal Piyasa Ekonomisi
+
+Savaş sonrası Almanya'nın demokratik ve iktisadi yeniden inşasının temelleri:  
+👉 *Ayrıntılı monografiler:* [Grundgesetz ve Hukuk Devleti](docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md) ve [Sosyal Piyasa Ekonomisi ve Ordoliberalizm](docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md)
+
+* **Grundgesetz (1949):** Madde 1 *"İnsan onuru dokunulmazdır"* (*Die Würde des Menschen ist unantastbar*), değiştirilemez Sonsuzluk Maddesi (*Ewigkeitsklausel*).
+* **Streitbare Demokratie (Savunan Demokrasi):** Demokrasiyi yok etmek isteyen aşırı odaklara karşı özgürlük tanımayan militan anayasal düzen.
+* **Federal Anayasa Mahkemesi (*BVerfG*):** Karlsruhe'deki bağımsız anayasa yargısı.
+* **Soziale Marktwirtschaft (Sosyal Piyasa):** Walter Eucken ve Freiburg Okulu'nun Ordoliberalizm kuramı; Ludwig Erhard ile 1948 para reformu ve *Wirtschaftswunder* (Ekonomik Mucize).
+* **Mitbestimmung (Ortak Yönetim):** Büyük şirketlerin Denetim Kurullarında işçilere ve sendikalara %50 temsil hakkı.
+
+---
+
+## 9. 21. Yüzyılda Almanya: Sanayi 4.0, Energiewende ve Zeitenwende
+
+21. yüzyılda Almanya'nın karşılaştığı üç büyük stratejik sınav:
 
 ```text
-Alman Düşünce Akımları Atlası:
-├── Aufklärung (Aydınlanma): Kant, Lessing, Mendelssohn (Aklını kullanma cesareti: Sapere aude!)
-├── Sturm und Drang (Fırtına ve Coşku): Genç Goethe (Werther), Schiller (Haydutlar), Herder
-├── Weimar Klasiği: Olgun Goethe (Faust), Friedrich Schiller (Estetik Eğitim Üzerine Mektuplar)
-├── Romantizm: Novalis (Mavi Çiçek), Schlegel kardeşler, E.T.A. Hoffmann, Caspar David Friedrich
-├── Alman İdealizmi: Kant, Fichte, Schelling, Hegel (Geist ve Diyalektik)
-└── Varoluşçuluk ve Şüphe Çağı: Schopenhauer, Marx, Nietzsche, Freud, Heidegger
+21. Yüzyıl Alman Dönüşüm Üçgeni:
+┌────────────────────────────────────────────────────────┐
+│ 1. INDUSTRIE 4.0:                                      │
+│ Siber-fiziksel sistemler, akıllı fabrikalar ve IoT.    │
+├────────────────────────────────────────────────────────┤
+│ 2. ENERGIEWENDE:                                       │
+│ Nükleerden çıkış (Atomausstieg) ve yeşil enerji.       │
+├────────────────────────────────────────────────────────┤
+│ 3. ZEITENWENDE (Dönüm Noktası):                         │
+│ 100 milyar Euro'luk savunma hamlesi ve ordu revizyonu. │
+└────────────────────────────────────────────────────────┘
 ```
 
-> *"Zwei Dinge erfüllen das Gemüt mit immer neuer und zunehmender Bewunderung und Ehrfurcht: der bestirnte Himmel über mir und das moralische Gesetz in mir."*  
-> *(İki şey zihnimi sürekli yeni ve artan bir hayranlık ve saygıyla doldurur: Üzerimdeki yıldızlı gökyüzü ve içimdeki ahlak yasası.)*  
-> — **Immanuel Kant**, *Kritik der praktischen Vernunft* (1788)
+---
 
-> *"Das Wahre ist das Ganze."*  
-> *(Hakikat bütündür.)*  
-> — **Georg Wilhelm Friedrich Hegel**, *Phänomenologie des Geistes* (1807)
+## 10. Seçkin Düşünür ve Şairler Antolojisi
+
+> *"Hier stehe ich, ich kann nicht anders. Gott helfe mir, Amen."*  
+> *(Burada duruyorum, başka türlüsünü yapamam. Tanrı yardımcım olsun, Âmin.)*  
+> — **Martin Luther**, *Worms Meclisi* (1521)
+
+> *"Es bildet ein Talent sich in der Stille, sich ein Charakter in dem Strom der Welt."*  
+> *(Yetenek sessizlikte gelişir, karakter ise dünyanın akıntısı içinde.)*  
+> — **Johann Wolfgang von Goethe**, *Torquato Tasso* (1790)
+
+> *"Zwei Dinge erfüllen das Gemüt mit Ehrfurcht: der bestirnte Himmel über mir und das moralische Gesetz in mir."*  
+> *(İki şey zihnimi saygıyla doldurur: Üzerimdeki yıldızlı gökyüzü ve içimdeki ahlak yasası.)*  
+> — **Immanuel Kant**, *Kritik der praktischen Vernunft* (1788)
 
 > *"Die Philosophen haben die Welt nur verschieden interpretiert; es kömmt aber darauf an, sie zu verändern."*  
 > *(Filozoflar dünyayı yalnızca farklı biçimlerde yorumladılar; asıl mesele ise onu değiştirmektir.)*  
@@ -255,82 +284,13 @@ Alman Düşünce Akımları Atlası:
 > *(Yaşamak için bir nedeni olan, hemen her nasıla katlanabilir.)*  
 > — **Friedrich Nietzsche**, *Götzen-Dämmerung* (1889)
 
----
-
-## 6. Zihniyet Kodları: Ordnung, Mittelstand ve Mühendislik
-
-Almanya'nın küresel sanayi ve kurumsal başarısını tanımlayan dört temel sütun:  
-👉 *Ayrıntılı sanayi ve sosyoloji monografileri:* [Mittelstand ve DIN Standartları](docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md) ve [Bauhaus Tasarım Devrimi](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
-
-* **Ordnung muss sein (Düzen Şarttır):** Süreçlerin kişisel inisiyatiflere değil, önceden belirlenmiş protokollere bağlanması. Bu yaklaşım sanayide **DIN** (*Deutsches Institut für Normung*) standartlarını küresel referans haline getirmiştir.
-* **Mittelstand Modeli:** Ülke ekonomisinin omurgasını oluşturan, çoğu aile şirketi kökenli ve kendi dar alanlarında dünya pazar lideri olan yüksek teknolojili KOBİ'ler (*Hidden Champions* / Gizli Şampiyonlar).
-* **Dual Ausbildung (İkili Eğitim):** Teorik eğitimi haftada 3 gün fabrika zeminindeki çıraklıkla birleştiren mesleki eğitim sistemi.
-* **Vorsprung durch Technik (Teknoloji ile Bir Adım Önde):** Katma değeri yüksek, dayanıklı, uzun ömürlü ve hassas toleranslarla üretilmiş mühendislik vizyonu.
+> *"Dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen."*  
+> *(Kitapların yakıldığı yerde, sonunda insanlar da yakılır.)*  
+> — **Heinrich Heine**, *Almansor* (1821)
 
 ---
 
-## 7. 21. Yüzyılda Almanya: Sanayi 4.0, Energiewende ve Zeitenwende
-
-21. yüzyılda Almanya, İkinci Dünya Savaşı sonrası inşa ettiği jeo-ekonomik modelin en büyük dönüşüm sınavlarıyla karşı karşıyadır:
-
-```text
-21. Yüzyıl Alman Dönüşüm Üçgeni:
-┌────────────────────────────────────────────────────────┐
-│ 1. INDUSTRIE 4.0:                                      │
-│ Siber-fiziksel sistemler, akıllı fabrikalar, IoT ve    │
-│ yapay zekanın otomotiv/makine sanayisine entegrasyonu. │
-├────────────────────────────────────────────────────────┤
-│ 2. ENERGIEWENDE:                                       │
-│ Nükleer santrallerin kapatılması, fosil yakıtlardan    │
-│ çıkış ve rüzgâr/güneş enerjisine dayalı yeşil dönüşüm. │
-├────────────────────────────────────────────────────────┤
-│ 3. ZEITENWENDE (Dönüm Noktası):                         │
-│ Rusya-Ukrayna savaşı sonrası pasifizmin terk edilmesi, │
-│ 100 milyar Euro'luk Bundeswehr modernizasyonu.         │
-└────────────────────────────────────────────────────────┘
-```
-
-* **Industrie 4.0:** 2011 Hannover Fuarı'nda hükümet ve sanayi konsorsiyumu tarafından ilan edilen konsept; geleneksel Alman makine mühendisliğini (*Maschinenbau*) yazılım, büyük veri ve bulut bilişimle birleştirmeyi hedefler.
-* **Energiewende Kırılması:** Fukushima felaketi (2011) sonrası alınan nükleerden çıkış kararı (*Atomausstieg*) ve ucuz Rus boru hattı gazına (Nord Stream 1 & 2) aşırı bağımlılık, 2022 jeopolitik kriziyle birlikte enerji güvenliğini temel bir varoluş krizine dönüştürdü.
-* **İsteksiz Hegemon (*Reluctant Hegemon*) ve Zeitenwende:** Almanya on yıllar boyunca "büyük bir İsviçre" gibi davranarak jeopolitik güvenlik maliyetlerini ABD ve NATO'ya havale etmiş, sadece ticaret ve ihracat fazlasına (*Exportweltmeister*) odaklanmıştır. Şansölye Olaf Scholz'un Şubat 2022'de ilan ettiği **Zeitenwende** (Dönüm Noktası), Almanya'nın savunma bütçesini GSYİH'nin %2'sinin üzerine çıkarma ve Avrupa güvenliğinde askeri liderlik üstlenme iradesini simgeler.
-
----
-
-## 8. Seçkin Düşünür ve Şairler Antolojisi
-
-Germen zihniyet dünyasının edebi, felsefi ve ahlaki koordinatlarını çizen temel alıntılar:
-
-> *"Es bildet ein Talent sich in der Stille, sich ein Charakter in dem Strom der Welt."*  
-> *(Yetenek sessizlikte gelişir, karakter ise dünyanın akıntısı içinde.)*  
-> — **Johann Wolfgang von Goethe**, *Torquato Tasso* (1790)
-
-> *"Der Mensch ist nur da ganz Mensch, wo er spielt."*  
-> *(İnsan ancak oynadığı yerde tam anlamıyla insandır.)*  
-> — **Friedrich Schiller**, *Über die ästhetische Erziehung des Menschen* (1795)
-
-> *"Wo aber Gefahr ist, wächst das Rettende auch."*  
-> *(Ama tehlikenin olduğu yerde kurtarıcı olan da büyür.)*  
-> — **Friedrich Hölderlin**, *Patmos* (1803)
-
-> *"Denken ist Danken."*  
-> *(Düşünmek, şükran duymaktır.)*  
-> — **Martin Heidegger**, *Was heißt Denken?* (1954)
-
-> *"Die gefährlichste Weltanschauung ist die Weltanschauung der Leute, welche die Welt nicht angeschaut haben."*  
-> *(En tehlikeli dünya görüşü, dünyayı hiç görmemiş/gezmemiş insanların dünya görüşüdür.)*  
-> — **Alexander von Humboldt**
-
-> *"Geduld ist die Tugend der Hoffnung."*  
-> *(Sabır, umudun erdemidir.)*  
-> — **Novalis**, *Fragmente* (1798)
-
-> *"Die Trauer um das Vergangene darf uns nicht den Blick für das Zukünftige verstellen."*  
-> *(Geçmişe duyulan keder, geleceğe bakışımızı perdelememelidir.)*  
-> — **Richard von Weizsäcker**, *8 Mayıs 1985 Tarihi Meclis Konuşması*
-
----
-
-## 9. Kronolojik Matris: Antik Çağ'dan Günümüze
+## 11. Kronolojik Matris: Antik Çağ'dan Günümüze
 
 | Yıl / Eşik | Tarihsel Olay | Kültürel ve Jeopolitik Kırılma |
 | :--- | :--- | :--- |
@@ -346,19 +306,22 @@ Germen zihniyet dünyasının edebi, felsefi ve ahlaki koordinatlarını çizen 
 | **1648** | Vestfalya Barışı (*Pax Westphalica*) | Egemen devletler sistemi ve Kleinstaaterei onayı |
 | **1740–1786** | II. Friedrich (Büyük Friedrich) | Prusya'nın büyük askeri güce dönüşmesi |
 | **1806** | Kutsal Roma'nın Lağvı | Napolyon işgali ve son imparator II. Franz'ın çekilmesi |
+| **1810** | Berlin Üniversitesi Kuruluşu | Wilhelm von Humboldt araştırma-eğitim reformu |
 | **1834** | Zollverein (Alman Gümrük Birliği) | Siyasetten önce ekonomik birleşmenin tamamlanması |
 | **1848** | Paulskirche Meclisi | Başarısız liberal devrim ve anayasa girişimi |
 | **1866** | Königgrätz Muharebesi | Avusturya'nın elenmesi ve Küçük Almanya (*Kleindeutschland*) |
 | **1871** | Versay'da II. Reich'ın İlanı | Bismarck önderliğinde Alman Birliği'nin kurulması |
+| **1886** | Karl Benz ve İlk Otomobil Patenti| Dünyada modern karayolu ulaşımının doğuşu |
 | **1887** | "Made in Germany" Yasası | İngiliz damgasının küresel kalite mührüne dönüşmesi |
 | **1890** | Bismarck'ın Görevden Alınması | II. Wilhelm ve maceracı *Weltpolitik* dönemi |
+| **1900** | Max Planck ve Kuantum Hipotezi | Modern kuantum fiziğinin doğuşu |
 | **1914–1918** | I. Dünya Savaşı | İmparatorluğun çöküşü, yıkım ve açlık |
 | **1919** | Weimar Cumhuriyeti ve Bauhaus | İlk demokrasi deneyimi, modernizm ve kültür patlaması |
 | **1923** | Ruhr İşgali ve Hiperenflasyon | 1 Dolar = 4,2 Trilyon Mark; orta sınıfın mülksüzleşmesi |
 | **1933–1945** | Nasyonal Sosyalizm ve III. Reich | Diktatörlük, Holokost, II. Dünya Savaşı ve topyekûn yıkım |
 | **1945** | Sıfır Saati (*Stunde Null*) | Almanya'nın dört Müttefik bölgesine bölünmesi |
-| **1948** | Berlin Hava Köprüsü (*Luftbrücke*) | Sovyet ablukasının kırılması, Batı entegrasyonu |
-| **1949** | İki Almanya'nın Kuruluşu | BRD (Batı) ve DDR (Doğu) bölünmesi |
+| **1948** | D-Mark Reformu ve Erhard | Sosyal piyasa ekonomisinin ve mucizenin başlangıcı |
+| **1949** | Grundgesetz ve İki Almanya | BRD (Batı) ve DDR (Doğu) anayasal bölünmesi |
 | **1961** | Berlin Duvarı'nın İnşası | Soğuk Savaş'ın somut beton sembolü |
 | **1969–1972** | Willy Brandt ve Ostpolitik | "Wandel durch Annäherung" ve Doğu ile uzlaşma |
 | **1989** | Berlin Duvarı'nın Yıkılışı | 9 Kasım gecesi barışçıl devrim ve halkın zaferi |
@@ -367,47 +330,82 @@ Germen zihniyet dünyasının edebi, felsefi ve ahlaki koordinatlarını çizen 
 
 ---
 
-## 10. Dizin Yapısı ve Modüller
-
-Külliyattaki tüm dokümanlara aşağıdaki dizin üzerinden doğrudan erişebilirsiniz:
+## 12. Dizin Yapısı ve Külliyat Modülleri
 
 ```text
 alman-kulliyati/
+├── index.html                                 <-- İnteraktif Web Ansiklopedisi
+├── CONTRIBUTING.md                            <-- Katkı ve yazım ilkeleri rehberi
+├── LICENSE                                    <-- MIT Lisansı
+├── README.md                                  <-- Ana dizin ve başvuru belgesi
 ├── docs/
+│   ├── sozluk_ve_kavramlar.md                 <-- A'dan Z'ye 100+ terim sözlüğü
+│   ├── kaynakca_ve_okuma_rehberi.md           <-- Akademik kaynakça atlası
+│   ├── alman_kulliyati_tum_metinler.md        <-- Bütünleşik tek parça e-kitap metni
 │   ├── 01_antik_ve_orta_cag/
-│   │   ├── 📄 [teutoburg_ormani_ve_arminius.md](docs/01_antik_ve_orta_cag/teutoburg_ormani_ve_arminius.md)
-│   │   ├── 📄 [kutsal_roma_imparatorlugu.md](docs/01_antik_ve_orta_cag/kutsal_roma_imparatorlugu.md)
-│   │   └── 📄 [martin_luther_ve_reformasyon.md](docs/01_antik_ve_orta_cag/martin_luther_ve_reformasyon.md)
+│   │   ├── teutoburg_ormani_ve_arminius.md
+│   │   ├── kutsal_roma_imparatorlugu.md
+│   │   └── martin_luther_ve_reformasyon.md
 │   ├── 02_prusya_ve_imparatorluk/
-│   │   ├── 📄 [prusya_askeri_doktrini.md](docs/02_prusya_ve_imparatorluk/prusya_askeri_doktrini.md)
-│   │   ├── 📄 [bismarck_diplomasisi_ve_1871.md](docs/02_prusya_ve_imparatorluk/bismarck_diplomasisi_ve_1871.md)
-│   │   └── 📄 [kleinstaaterei_yapisi.md](docs/02_prusya_ve_imparatorluk/kleinstaaterei_yapisi.md)
+│   │   ├── prusya_askeri_doktrini.md
+│   │   ├── bismarck_diplomasisi_ve_1871.md
+│   │   └── kleinstaaterei_yapisi.md
 │   ├── 03_yirminci_yuzyil_ve_harp_tarihi/
-│   │   ├── 📄 [weimar_cumhuriyeti_ve_enflasyon.md](docs/03_yirminci_yuzyil_ve_harp_tarihi/weimar_cumhuriyeti_ve_enflasyon.md)
-│   │   ├── 📄 [hitlerin_stratejik_hatalari_ve_cokus.md](docs/03_yirminci_yuzyil_ve_harp_tarihi/hitlerin_stratejik_hatalari_ve_cokus.md)
-│   │   ├── 📄 [barbarossa_ve_lojistik_iflas.md](docs/03_yirminci_yuzyil_ve_harp_tarihi/barbarossa_ve_lojistik_iflas.md)
-│   │   └── 📄 [bolunme_ve_1990_birlesmesi.md](docs/03_yirminci_yuzyil_ve_harp_tarihi/bolunme_ve_1990_birlesmesi.md)
+│   │   ├── weimar_cumhuriyeti_ve_enflasyon.md
+│   │   ├── hitlerin_stratejik_hatalari_ve_cokus.md
+│   │   ├── barbarossa_ve_lojistik_iflas.md
+│   │   └── bolunme_ve_1990_birlesmesi.md
 │   ├── 04_germen_halklari_ve_dil/
-│   │   ├── 📄 [germen_dil_agaci_ve_lehceler.md](docs/04_germen_halklari_ve_dil/germen_dil_agaci_ve_lehceler.md)
-│   │   ├── 📄 [avusturya_ve_isvicre_ayrimi.md](docs/04_germen_halklari_ve_dil/avusturya_ve_isvicre_ayrimi.md)
-│   │   └── 📄 [felemenk_ve_iskandinav_iliskisi.md](docs/04_germen_halklari_ve_dil/felemenk_ve_iskandinav_iliskisi.md)
-│   └── 05_felsefe_sanat_ve_sanayi/
-│       ├── 📄 [kant_hegel_ve_alman_idealizmi.md](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md)
-│       ├── 📄 [nietzsche_ve_varolusculuk.md](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md)
-│       ├── 📄 [bauhaus_tasarim_devrimi.md](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
-│       └── 📄 [mittelstand_ve_din_standartlari.md](docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md)
-├── assets/
-│   └── images/
-│       ├── 🖼️ [banner_alman_kulliyati.jpg](assets/images/banner_alman_kulliyati.jpg)
-│       └── 🖼️ [banner_dichter_und_denker.jpg](assets/images/banner_dichter_und_denker.jpg)
-├── 📄 [CONTRIBUTING.md](CONTRIBUTING.md)
-├── 📄 [LICENSE](LICENSE)
-└── 📄 [README.md](README.md)
+│   │   ├── germen_dil_agaci_ve_lehceler.md
+│   │   ├── avusturya_ve_isvicre_ayrimi.md
+│   │   └── felemenk_ve_iskandinav_iliskisi.md
+│   ├── 05_felsefe_sanat_ve_sanayi/
+│   │   ├── kant_hegel_ve_alman_idealizmi.md
+│   │   ├── nietzsche_ve_varolusculuk.md
+│   │   ├── bauhaus_tasarim_devrimi.md
+│   │   └── mittelstand_ve_din_standartlari.md
+│   ├── 06_kultur_ve_sanat/
+│   │   ├── alman_klasik_muzigi_ve_opera.md
+│   │   └── alman_edebiyati_ve_tiyatrosu.md
+│   ├── 07_bilim_teknoloji_ve_sanayi/
+│   │   ├── alman_bilim_devrimi_ve_humboldt_modeli.md
+│   │   └── alman_otomotiv_ve_agir_sanayi_tarihi.md
+│   └── 08_hukuk_devlet_ve_ekonomi/
+│       ├── sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md
+│       └── grundgesetz_ve_hukuk_devleti.md
+├── scripts/
+│   ├── kulliyat.py                            <-- CLI, arama, istatistik, quiz & export
+│   └── verify_integrity.py                   <-- Bütünlük ve link test aracı
+└── .github/workflows/
+    └── ci.yml                                 <-- GitHub Actions CI iş akışı
 ```
 
 ---
 
-## 11. Katkı ve Katılım
+## 13. CLI Araçları ve Kullanım Kılavuzu
+
+Külliyat içindeki Python araç setini terminalden kolayca çalıştırabilirsiniz:
+
+```bash
+# 1. Külliyat içinde tam metin arama yap
+python scripts/kulliyat.py --search "Bismarck"
+
+# 2. Hacim, kelime ve okuma süresi istatistiklerini görüntüle
+python scripts/kulliyat.py --stats
+
+# 3. İnteraktif terminal bilgi yarışmasını (Quiz) başlat
+python scripts/kulliyat.py --quiz
+
+# 4. Tüm külliyatı tek bir derlenmiş e-kitap / Markdown dosyasına aktar
+python scripts/kulliyat.py --export
+
+# 5. Tüm bağlantıların ve Markdown dosyalarının bütünlüğünü test et
+python scripts/verify_integrity.py
+```
+
+---
+
+## 14. Katkı ve Katılım
 
 Külliyatın zenginleşmesi için tarihsel dokümanlar, akademik analizler ve sosyolojik çalışmalar ekleyebilirsiniz. Detaylı rehber ve ilkeler için lütfen [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını inceleyiniz.
 
@@ -417,6 +415,6 @@ Külliyatın zenginleşmesi için tarihsel dokümanlar, akademik analizler ve so
 
 ---
 
-## 12. Lisans
+## 15. Lisans
 
 Bu külliyat [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak yayımlanmaktadır.
