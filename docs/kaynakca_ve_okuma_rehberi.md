@@ -4,7 +4,7 @@
   <img src="../assets/images/banner_alman_kulliyati.jpg" alt="Kaynakca ve Okuma Rehberi" width="100%">
 </p>
 
-Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinleri ve sosyolojisi alanındaki en yetkin uluslararası ve Türkçe akademik literatürü sınıflandırarak araştırmacılara sistematik bir yol haritası sunar.
+Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinleri, dış politikası, mitolojisi ve sosyolojisi alanındaki en yetkin uluslararası ve Türkçe akademik literatürü sınıflandırarak araştırmacılara sistematik bir yol haritası sunar.
 
 ---
 
@@ -52,16 +52,18 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ---
 
-## 4. İki Almanya, Soğuk Savaş ve Birleşme (1945–1990)
+## 4. İki Almanya, Soğuk Savaş, Birleşme ve Jeopolitik
 
 * **Tony Judt:** *Postwar: A History of Europe Since 1945*, Penguin Books, 2005. *(II. Dünya Savaşı sonrası Almanya ve Avrupa analizi).*
 * **Mary Elise Sarotte:** *1989: The Struggle to Create Post-Cold War Europe*, Princeton University Press, 2009.
-* **Mary Elise Sarotte:** *The Collapse: The Accidental Opening of the Berlin Wall*, Basic Books, 2014.
+* **Mary Elise Sarotte:** *Not One Inch: America, Russia, and the Making of Post-Cold War Stalemate*, Yale University Press, 2021.
 * **Heinrich August Winkler:** *Der lange Weg nach Westen (Batı'ya Uzun Yol)*, C.H. Beck, 2000.
+* **Timothy Garton Ash:** *In Europe's Name: Germany and the Divided Continent*, Random House, 1993. *(Ostpolitik analizi).*
+* **Simon Bulmer & William E. Paterson:** *Germany and the European Union: Europe's Reluctant Hegemon?*, Red Globe Press, 2019.
 
 ---
 
-## 5. Felsefe, Sosyoloji ve Siyasal Düşünce
+## 5. Felsefe, Mitoloji ve Sosyoloji
 
 ### Birincil Eserler
 * **Kant, Immanuel:** *Kritik der reinen Vernunft (Saf Aklın Eleştirisi)*, 1781.
@@ -69,17 +71,16 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 * **Hegel, G. W. F.:** *Phänomenologie des Geistes (Tinin Görüngübilimi)*, 1807.
 * **Schopenhauer, Arthur:** *Die Welt als Wille und Vorstellung (İstenç ve Tasarım Olarak Dünya)*, 1818.
 * **Nietzsche, Friedrich:** *Also sprach Zarathustra (Böyle Buyurdu Zerdüşt)*, 1883–1885.
-* **Nietzsche, Friedrich:** *Jenseits von Gut und Böse (İyinin ve Kötünün Ötesinde)*, 1886.
+* **Grimm, Jacob & Wilhelm:** *Kinder- und Hausmärchen (Çocuk ve Yuva Masalları)*, 1812–1815.
 * **Weber, Max:** *Die protestantische Ethik und der Geist des Kapitalismus (Protestan Ahlakı ve Kapitalizmin Ruhu)*, 1905.
-* **Weber, Max:** *Wirtschaft und Gesellschaft (Ekonomi ve Toplum)*, 1922.
 * **Habermas, Jürgen:** *Strukturwandel der Öffentlichkeit (Kamusallığın Yapısal Dönüşümü)*, 1962.
 
 ---
 
-## 6. Sanayi, Tasarım ve Ekonomi Modeli
+## 6. Göç, Toplum Yapısı ve Ekonomi Modeli
 
 * **Walter Eucken:** *Grundlagen der Nationalökonomie (İktisadın Temelleri)*, 1940.
 * **Ludwig Erhard:** *Wohlstand für Alle (Herkes İçin Refah)*, Econ Verlag, 1957.
+* **Bassam Tibi:** *Europa ohne Identität: Leitkultur oder Wertebeliebigkeit*, Siedler Verlag, 1998.
+* **Faruk Şen:** *Almanya'da Türkler: Göçün 50 Yılı*, Say Yayınları.
 * **Hermann Simon:** *Hidden Champions: Lessons from 500 of the World's Best Unknown Companies*, Harvard Business School Press.
-* **Gillian Naylor:** *The Bauhaus Movement*, Studio Vista.
-* **Frank B. Tipton:** *A History of the German Economy, 1840–1945*, Routledge.

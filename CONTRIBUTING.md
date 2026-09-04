@@ -1,6 +1,6 @@
 # Alman Külliyatı Katkı ve Rehber İlkeleri
 
-Bu proje, Germen dünyasının tarihsel, felsefi, askeri, sosyolojik, bilimsel, hukuki ve dilbilimsel birikimini nesnel, derinlemesine ve akademik bir hassasiyetle Türkçe literatüre kazandırmayı amaçlamaktadır.
+Bu proje, Germen dünyasının tarihsel, felsefi, askeri, sosyolojik, bilimsel, hukuki, jeopolitik ve dilbilimsel birikimini nesnel, derinlemesine ve akademik bir hassasiyetle Türkçe literatüre kazandırmayı amaçlamaktadır.
 
 Projeye katkıda bulunmak isteyen araştırmacı ve yazarların aşağıdaki ilkelere özen göstermesi beklenir:
 
@@ -11,7 +11,7 @@ Projeye katkıda bulunmak isteyen araştırmacı ve yazarların aşağıdaki ilk
 1. **Akademik Tarafsızlık ve Nesnellik:**
    - Olaylar dönemin sosyo-politik şartları içinde, anakronizmden kaçınılarak ele alınmalıdır.
    - İdeolojik, hamasi veya indirgemeci yaklaşımlar yerine birincil ve güvenilir ikincil kaynaklara dayalı analizler tercih edilmelidir.
-   - Hassas tarihsel dönemler (örneğin Weimar, III. Reich ve Soğuk Savaş dönemi) analiz edilirken askeri, lojistik, idari, hukuki ve etik boyutlar bütüncül bir yaklaşımla ele alınmalıdır.
+   - Hassas tarihsel dönemler (örneğin Weimar, III. Reich, Soğuk Savaş ve Göç dönemi) analiz edilirken askeri, lojistik, idari, hukuki, sosyolojik ve etik boyutlar bütüncül bir yaklaşımla ele alınmalıdır.
 
 2. **Orijinal Terminoloji ve Dil Titizliği:**
    - Almanca ve Latince terimler ilk geçtikleri yerde italik ve parantez içi Türkçe karşılıklarıyla (*Auftragstaktik* - Görev Odaklı Komuta; *Kleinstaaterei* - Çok Parçalı Düzen vb.) verilmelidir.
@@ -37,6 +37,9 @@ Yeni bir içerik eklerken belirlenen dizin şemasına riayet ediniz:
 - `docs/06_kultur_ve_sanat/`: Klasik müzik, opera, edebiyat, şiir ve tiyatro tarihi.
 - `docs/07_bilim_teknoloji_ve_sanayi/`: Humboldt araştırma modeli, Kuantum/Fizik devrimi, otomotiv ve ağır sanayi.
 - `docs/08_hukuk_devlet_ve_ekonomi/`: Grundgesetz, hukuk devleti, Ordoliberalizm ve Sosyal Piyasa Ekonomisi.
+- `docs/09_jeopolitik_ve_dis_politika/`: Avrupa Birliği entegrasyonu, Élysée Antlaşması, Ostpolitik ve Zeitenwende.
+- `docs/10_mitoloji_ve_folklor/`: Germen panteonu, Nibelungenlied eposu ve Grimm Kardeşler masal antropolojisi.
+- `docs/11_sosyoloji_ve_zihniyet_analizi/`: Gastarbeiter göçü, Doğu-Batı zihinsel duvarı (Mauer im Kopf) ve Leitkultur.
 
 ---
 
@@ -46,7 +49,7 @@ Yeni bir içerik eklerken belirlenen dizin şemasına riayet ediniz:
 2. Yeni bir özellik veya konu dalı oluşturun: `git checkout -b ozellik/yeni-konu-basligi`.
 3. Değişikliklerinizi yapın ve dosyaların UTF-8 olduğunu kontrol edin.
 4. Bütünlük testini çalıştırın: `python scripts/verify_integrity.py`.
-5. Anlaşılır bir commit mesajı yazın: `git commit -m "docs: Bach ve Klasik Müzik analizi eklendi"`.
+5. Anlaşılır bir commit mesajı yazın: `git commit -m "docs: Élysée Antlaşması ve AB jeopolitiği analizi eklendi"`.
 6. Dalınızı GitHub'a gönderin: `git push origin ozellik/yeni-konu-basligi`.
 7. Bir Pull Request açarak çalışmanızı incelemeye sunun.
 

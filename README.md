@@ -5,9 +5,9 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Docs](https://img.shields.io/badge/Docs-22%2B%20Monografi-blue.svg)](#10-dizin-yapısı-ve-külliyat-modülleri)
+[![Docs](https://img.shields.io/badge/Docs-27%20Monografi-blue.svg)](#13-dizin-yapısı-ve-külliyat-modülleri)
 [![Language](https://img.shields.io/badge/Dil-Türkçe%20%7C%20Almanca%20%7C%20Latince-red.svg)](README.md)
-[![Status](https://img.shields.io/badge/Sürüm-Bütünleşik%20Akademik%20Külliyat-brightgreen.svg)](README.md)
+[![Status](https://img.shields.io/badge/Sürüm-Bütünleşik%20Akademik%20Külliyat%20v2.0-brightgreen.svg)](README.md)
 [![Web App](https://img.shields.io/badge/Web%20App-İnteraktif%20Portal-gold.svg)](index.html)
 
 > *"Germania, omnis a Gallis Raetisque et Pannoniis Rheno et Danuvio fluminibus, a Sarmatis Dacisque mutuo metu aut montibus separatur."*  
@@ -22,17 +22,17 @@
 > *(Almanya, Avrupa'nın huzursuz yüreğidir.)*  
 > — **Thomas Mann**, *Deutschland und die Deutschen* (1945)
 
-Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, klasik müzik, hukuk, askeri doktrinler ve 20. yüzyılın en büyük jeopolitik çöküşlerine uzanan tarihsel, sosyolojik, felsefi ve zihniyet kodlarını inceleyen kapsamlı, açık kaynaklı dijital başvuru külliyatı.
+Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, klasik müzik, hukuk, jeopolitik, mitoloji ve 20. yüzyılın en büyük kırılmalarına uzanan tarihsel, sosyolojik, felsefi ve zihniyet kodlarını inceleyen kapsamlı, açık kaynaklı dijital başvuru külliyatı.
 
 ---
 
 ## 🌟 Öne Çıkan Özellikler ve Araçlar
 
-* 🌐 **[İnteraktif Web Portalı (index.html)](index.html):** Canlı metin araması, interaktif kronolojik zaman tüneli, kavramlar sözlüğü, alıntılar duvarı ve bilgi yarışması (Quiz) içeren modern web uygulaması.
-* 📖 **22+ Kapsamlı Akademik Monografi:** Antik Çağ'dan Zeitenwende'ye uzanan 8 temel modülde derinlemesine incelemeler.
-* 📚 **[A'dan Z'ye Kavramlar Sözlüğü (docs/sozluk_ve_kavramlar.md)](docs/sozluk_ve_kavramlar.md):** 100+ Almanca tarih, felsefe, siyaset ve hukuk kavramının etimolojik ve kavramsal analizi.
+* 🌐 **[İnteraktif Web Portalı (index.html)](index.html):** Canlı metin arama, interaktif kavram ağı (Knowledge Graph), öğrenme kartları (Flashcards), kronolojik zaman tüneli, terimler sözlüğü, alıntılar duvarı ve bilgi yarışması (Quiz).
+* 📖 **27 Kapsamlı Akademik Monografi:** Antik Çağ'dan Zeitenwende'ye, mitolojiden göç sosyolojisine 11 temel modülde derinlemesine incelemeler.
+* 📚 **[A'dan Z'ye Kavramlar Sözlüğü (docs/sozluk_ve_kavramlar.md)](docs/sozluk_ve_kavramlar.md):** 110+ Almanca tarih, felsefe, siyaset, mitoloji ve hukuk teriminin etimolojik ve kavramsal analizi.
 * 🎓 **[Akademik Kaynakça ve Okuma Rehberi (docs/kaynakca_ve_okuma_rehberi.md)](docs/kaynakca_ve_okuma_rehberi.md):** Dönemlere göre tasnif edilmiş birincil ve ikincil kaynaklar atlası.
-* 💻 **[Python Külliyat CLI Aracı (scripts/kulliyat.py)](scripts/kulliyat.py):** Terminal içi arama, istatistik analizi, terminal bilgi yarışması ve tek parça birleşik e-kitap/dossier derleme aracı.
+* 💻 **[Python Külliyat CLI Aracı (scripts/kulliyat.py)](scripts/kulliyat.py):** Terminal içi arama, istatistik analizi, terminal bilgi yarışması, terminal öğrenme kartları (`--flashcards`), monografi okuyucu (`--read`) ve tek parça birleşik e-kitap dossier derleme aracı.
 * ⚙️ **[Otomatik Bütünlük ve Bağlantı Testi (scripts/verify_integrity.py)](scripts/verify_integrity.py):** GitHub Actions CI ile entegre kırık link ve UTF-8 doğrulama sistemi.
 
 ---
@@ -54,13 +54,14 @@ Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, klasik müzik,
 - [6. Kültür, Klasik Müzik ve Tiyatro](#6-kültür-klasik-müzik-ve-tiyatro)
 - [7. Bilim Devrimi, Mühendislik ve Otomotiv Sanayisi](#7-bilim-devrimi-mühendislik-ve-otomotiv-sanayisi)
 - [8. Hukuk Devleti, Grundgesetz ve Sosyal Piyasa Ekonomisi](#8-hukuk-devleti-grundgesetz-ve-sosyal-piyasa-ekonomisi)
-- [9. 21. Yüzyılda Almanya: Sanayi 4.0, Energiewende ve Zeitenwende](#9-21-yüzyılda-almanya-sanayi-40-energiewende-ve-zeitenwende)
-- [10. Seçkin Düşünür ve Şairler Antolojisi](#10-seçkin-düşünür-ve-şairler-antolojisi)
-- [11. Kronolojik Matris: Antik Çağ'dan Günümüze](#11-kronolojik-matris-antik-çağdan-günümüze)
-- [12. Dizin Yapısı ve Külliyat Modülleri](#12-dizin-yapısı-ve-külliyat-modülleri)
-- [13. CLI Araçları ve Kullanım Kılavuzu](#13-cli-araçları-ve-kullanım-kılavuzu)
-- [14. Katkı ve Katılım](#14-katkı-ve-katılım)
-- [15. Lisans](#15-lisans)
+- [9. Jeopolitik, Avrupa Birliği ve Dış Politika](#9-jeopolitik-avrupa-birliği-ve-dış-politika)
+- [10. Mitoloji, Epos ve Grimm Folklor Geleneği](#10-mitoloji-epos-ve-grimm-folklor-geleneği)
+- [11. Toplum Yapısı, Göç ve Çokkültürlülük](#11-toplum-yapısı-göç-ve-çokkültürlülük)
+- [12. Kronolojik Matris: Antik Çağ'dan Günümüze](#12-kronolojik-matris-antik-çağdan-günümüze)
+- [13. Dizin Yapısı ve Külliyat Modülleri](#13-dizin-yapısı-ve-külliyat-modülleri)
+- [14. CLI Araçları ve Kullanım Kılavuzu](#14-cli-araçları-ve-kullanım-kılavuzu)
+- [15. Katkı ve Katılım](#15-katkı-ve-katılım)
+- [16. Lisans](#16-lisans)
 
 ---
 
@@ -106,18 +107,14 @@ Mirabeau'nun *"Pek çok devlet bir orduya sahiptir; ancak Prusya'da bir ordunun 
 > *(Günün büyük meseleleri nutuklarla ve oy çokluğuyla değil... demir ve kanla çözülür.)*  
 > — **Otto von Bismarck**, *Hukuk Komisyonu Konuşması* (1862)
 
-> *"Die Politik ist die Lehre vom Möglichen."*  
-> *(Siyaset, mümkün olanın sanatıdır/öğretisidir.)*  
-> — **Otto von Bismarck** (1867)
-
 ### 1848 Paulskirche Parlamentosu ve Liberal Çıkmaz
-Mart 1848 devrimlerinde Frankfurt Paulskirche'de toplanan ilk seçilmiş pan-Alman parlamentosu, anayasal monarşi ve temel haklar bildirgesini (*Grundrechte des deutschen Volkes*) kaleme aldı. Ancak Prusya Kralı IV. Friedrich Wilhelm'in halktan gelen tacı *"çukurdan çıkarılmış domuz pisliği bir taç"* (*Krone aus der Gosse*) diyerek reddetmesi, Alman liberalizminin trajedisini mühürledi. Siyasi birleşme demokratik parlamento eliyle değil, 23 yıl sonra Prusya süngüleriyle gerçekleşti.
+Mart 1848 devrimlerinde Frankfurt Paulskirche'de toplanan ilk seçilmiş pan-Alman parlamentosu, anayasal monarşi ve temel haklar bildirgesini (*Grundrechte des deutschen Volkes*) kaleme aldı. Ancak Prusya Kralı IV. Friedrich Wilhelm'in halktan gelen tacı reddetmesiyle liberal devrim başarısızlığa uğradı.
 
 ### I. Dünya Savaşı ve Schlieffen Planı İflası
-Alman Genelkurmayı'nın (Alfred von Schlieffen) iki cepheli savaşı önlemek amacıyla Fransa'yı Belçika üzerinden 6 haftada teslim alıp ardından yavaş seferber olan Rusya'ya dönme planı, 1914 Marne Muharebesi'nde çöktü. Savaş 4 yıllık korkunç bir siper ve yıpratma harbine dönüştü; Almanya abluka altında ekonomik ve lojistik olarak tükendi.
+Alman Genelkurmayı'nın (Alfred von Schlieffen) iki cepheli savaşı önlemek amacıyla Fransa'yı Belçika üzerinden 6 haftada teslim alıp ardından yavaş seferber olan Rusya'ya dönme planı, 1914 Marne Muharebesi'nde çöktü. Savaş 4 yıllık korkunç bir siper harbine dönüştü.
 
 ### Weimar Dönemi ve Kriz Dinamikleri
-1918 devrimi, Versailles Diktası, Dolchstoßlegende (arkadan bıçaklanma efsanesi), 1923 hiperenflasyonu, altın yirmilerdeki parlak kültürel patlama ve 1929 Büyük Buhranı'nın demokrasiyi felç etmesi.  
+1918 devrimi, Versailles Diktası, Dolchstoßlegende, 1923 hiperenflasyonu, altın yirmilerdeki parlak kültürel patlama ve 1929 Büyük Buhranı'nın demokrasiyi felç etmesi.  
 👉 *Ayrıntılı monografi:* [Weimar Cumhuriyeti ve Hiperenflasyon](docs/03_yirminci_yuzyil_ve_harp_tarihi/weimar_cumhuriyeti_ve_enflasyon.md)
 
 ---
@@ -127,37 +124,9 @@ Alman Genelkurmayı'nın (Alfred von Schlieffen) iki cepheli savaşı önlemek a
 Nasyonal Sosyalist rejimin ve Adolf Hitler'in topyekûn çöküşü tesadüfi askeri aksaklıklardan değil; köklü stratejik, lojistik, kurumsal ve ideolojik yapısal çıkmazlardan kaynaklandı.  
 👉 *Detaylı monografiler:* [Hitler ve III. Reich Neden Başarısız Oldu?](docs/03_yirminci_yuzyil_ve_harp_tarihi/hitlerin_stratejik_hatalari_ve_cokus.md) ve [Barbarossa Harekâtı ve Lojistik İflas](docs/03_yirminci_yuzyil_ve_harp_tarihi/barbarossa_ve_lojistik_iflas.md)
 
-```text
-III. Reich'ın Çöküş Matrisi
-├── 1. İdeolojik Körlük (Dogmanın Rasyonaliteyi Ezmesi & Beyin Göçü)
-├── 2. İki Cepheli Savaş Tuzağı (Doğu Cephesi & Barbarossa)
-├── 3. Lojistik ve Ham Madde Yetersizliği (Petrol/Kauçuk/Sanayi Kapasitesi)
-├── 4. Kaotik Yönetim Yapısı (Sosyal Darwinist Bürokrasi)
-└── 5. Topyekûn Endüstriyel Üretim Dengesizliği (ABD & SSCB vs. Almanya)
-```
-
 ---
 
 ## 3. Büyük Tarihsel ve Sosyolojik Tartışmalar (Historiografi)
-
-Modern Alman tarih yazımı ve sosyolojisi, dünya akademik literatürünün en çetin tartışmalarına sahne olmuştur:
-
-```text
-Alman Tarihyazımının 4 Büyük Münazarası:
-┌────────────────────────────────────────────────────────────────────────────┐
-│ 1. SONDERWEG TEZİ (Hans-Ulrich Wehler & Jürgen Kocka vs. Blackbourn & Eley)│
-│    Almanya'nın Batı'dan sapan feodal-otokratik modernleşme yolu            │
-├────────────────────────────────────────────────────────────────────────────┤
-│ 2. FISCHER TEZİ (Fritz Fischer: Griff nach der Weltmacht, 1961)             │
-│    I. Dünya Savaşı'nın sorumluluğu ve 1914-1939 arasındaki süreklilik     │
-├────────────────────────────────────────────────────────────────────────────┤
-│ 3. HISTORIKERSTREIT (Ernst Nolte vs. Jürgen Habermas, 1986–1989)           │
-│    Holokost'un tekilliği ve "Anayasal Yurtseverlik" (Verfassungspatriotismus)│
-├────────────────────────────────────────────────────────────────────────────┤
-│ 4. BÜROKRATİK RASYONALİTE VE DEMİR KAFES (Max Weber)                       │
-│    Hukuki-rasyonel otorite, bürokrasinin makineleşmesi ve anlam kaybı      │
-└────────────────────────────────────────────────────────────────────────────┘
-```
 
 * **Sonderweg (Özel Yol) Tezi:** Almanya'nın burjuva devrimi yaşamaksızın otokratik Prusya aristokrasisi vesayetinde sanayileşmesi ve bunun Nazizme zemin hazırladığı tezi.
 * **Fischer Tezi:** Almanya'nın I. Dünya Savaşı'na kazara girmediği, planlı bir dünya hegemonyası (*Griff nach der Weltmacht*) hedeflediği belgesi.
@@ -169,21 +138,7 @@ Alman Tarihyazımının 4 Büyük Münazarası:
 ## 4. Kardeş Halklar ve Germen Dil Ağacı
 
 Germen halkları, ortak bir proto-Germen dil kökünden türeyerek coğrafi dağılım ve tarihi göçlerle farklı kollara ayrılmıştır:  
-👉 *Detaylı dilbilimsel ve kültürel analizler:* [Germen Dil Ağacı ve Lehçeler](docs/04_germen_halklari_ve_dil/germen_dil_agaci_ve_lehceler.md), [Avusturya ve İsviçre Ayrımı](docs/04_germen_halklari_ve_dil/avusturya_ve_isvicre_ayrimi.md) ve [Felemenk ve İskandinav İlişkisi](docs/04_germen_halklari_ve_dil/felemenk_ve_iskandinav_iliskisi.md)
-
-```text
-Proto-Germen Dili (Urgermanisch)
-├── Batı Germen Kolu
-│   ├── Yüksek Almanca Hattı: Standart Almanca (Hochdeutsch), Avusturya Almancası, Schwyzerdütsch, Yidiş
-│   ├── Aşağı Frankon / Felemenk Hattı: Felemenkçe (Hollanda), Flamanca (Belçika), Afrikaans (G. Afrika)
-│   ├── Aşağı Almanca / Sakson Hattı: Plattdeutsch (Kuzey Denizi ve Baltık kıyıları)
-│   └── Anglosakson Hattı: İngilizce, İskoçça (Scots), Frizce
-├── Kuzey Germen Kolu (Eski Nors Dili)
-│   ├── Batı İskandinav: Norveççe, İzlandaca (değişmemiş arkaik kök), Faroece
-│   └── Doğu İskandinav: İsveççe, Danca
-└── Doğu Germen Kolu (Tarihte Yok Olanlar)
-    └── Gotça (Piskopos Wulfila İncili), Vandallar, Burgundlar, Gepidler
-```
+👉 *Detaylı analizler:* [Germen Dil Ağacı ve Lehçeler](docs/04_germen_halklari_ve_dil/germen_dil_agaci_ve_lehceler.md), [Avusturya ve İsviçre Ayrımı](docs/04_germen_halklari_ve_dil/avusturya_ve_isvicre_ayrimi.md) ve [Felemenk ve İskandinav İlişkisi](docs/04_germen_halklari_ve_dil/felemenk_ve_iskandinav_iliskisi.md)
 
 ---
 
@@ -196,22 +151,12 @@ Proto-Germen Dili (Urgermanisch)
 Alman düşünce yapısı; felsefi sorgulama, sistematik mantık ve derin varoluşsal arayışların birleşimidir.  
 👉 *Ayrıntılı felsefi monografiler:* [Kant, Hegel ve Alman İdealizmi](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md), [Nietzsche, Schopenhauer ve Varoluşçuluk](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md) ve [Alman Edebiyatı ve Tiyatrosu](docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md)
 
-* **Aufklärung (Aydınlanma):** Immanuel Kant (*Sapere aude!* - Aklını kullanma cesareti göster!).
-* **Weimar Klasiği:** Goethe (*Faust*, *Werther*), Friedrich Schiller (*Haydutlar*, *Wilhelm Tell*).
-* **Alman Romantizmi:** Novalis (Mavi Çiçek), E.T.A. Hoffmann, Grimm Kardeşler, Heinrich Heine.
-* **Varoluşçuluk ve Şüphe:** Schopenhauer, Nietzsche (*Übermensch* / Üstinsan), Heidegger (*Dasein*).
-
 ---
 
 ## 6. Kültür, Klasik Müzik ve Tiyatro
 
 Almanya ve Avusturya coğrafyası, klasik müziğin ve modern sahne sanatlarının en büyük başyapıtlarına can vermiştir:  
 👉 *Ayrıntılı monografiler:* [Alman Klasik Müziği ve Opera](docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md) ve [Alman Edebiyatı ve Tiyatrosu](docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md)
-
-* **Johann Sebastian Bach:** Füg ve polifoninin matematiksel kusursuzluğu (*Das Wohltemperierte Klavier*).
-* **Ludwig van Beethoven:** Klasik formdan Romantik başkaldırıya geçiş (3. Eroica, 5. Kader ve 9. Senfoni).
-* **Richard Wagner:** *Gesamtkunstwerk* (Bütünsel Sanat Eseri), Leitmotif sistemi ve *Der Ring des Nibelungen*.
-* **Bertolt Brecht:** Aristotelesçi katharsisi reddeden **Epik Tiyatro** ve Yabancılaştırma Efekti (*Verfremdungseffekt*).
 
 ---
 
@@ -220,13 +165,6 @@ Almanya ve Avusturya coğrafyası, klasik müziğin ve modern sahne sanatların�
 Almanya'nın küresel teknoloji ve üretim liderliğinin arkasındaki yapısal faktörler:  
 👉 *Ayrıntılı monografiler:* [Alman Bilim Devrimi ve Humboldt Modeli](docs/07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md), [Alman Otomotiv ve Ağır Sanayi](docs/07_bilim_teknoloji_ve_sanayi/alman_otomotiv_ve_agir_sanayi_tarihi.md), [Mittelstand ve DIN Standartları](docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md) ve [Bauhaus Tasarım Devrimi](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
 
-* **Humboldt Üniversitesi Modeli:** Araştırma ve eğitimin birliği (*Einheit von Forschung und Lehre*).
-* **Fizik Devrimi:** Max Planck (Kuantum Sabiti), Albert Einstein (İzafiyet), Werner Heisenberg (Belirsizlik İlkesi).
-* **Kimya ve Harp Endüstrisi:** Haber-Bosch süreci ile havadan amonyak ve azotlu gübre üretimi, BASF, Bayer.
-* **Otomotivin Doğuşu:** Karl Benz (1886 Patent-Motorwagen), Gottlieb Daimler, Rudolf Diesel motoru.
-* **Ruhr Havzası ve Ağır Sanayi:** Krupp topları, Thyssen dökümhaneleri, Siemens elektrik devrimi.
-* **Mittelstand:** Dünya lideri niş KOBİ'ler (*Hidden Champions*) ve İkili Mesleki Eğitim (*Duale Ausbildung*).
-
 ---
 
 ## 8. Hukuk Devleti, Grundgesetz ve Sosyal Piyasa Ekonomisi
@@ -234,63 +172,44 @@ Almanya'nın küresel teknoloji ve üretim liderliğinin arkasındaki yapısal f
 Savaş sonrası Almanya'nın demokratik ve iktisadi yeniden inşasının temelleri:  
 👉 *Ayrıntılı monografiler:* [Grundgesetz ve Hukuk Devleti](docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md) ve [Sosyal Piyasa Ekonomisi ve Ordoliberalizm](docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md)
 
-* **Grundgesetz (1949):** Madde 1 *"İnsan onuru dokunulmazdır"* (*Die Würde des Menschen ist unantastbar*), değiştirilemez Sonsuzluk Maddesi (*Ewigkeitsklausel*).
-* **Streitbare Demokratie (Savunan Demokrasi):** Demokrasiyi yok etmek isteyen aşırı odaklara karşı özgürlük tanımayan militan anayasal düzen.
-* **Federal Anayasa Mahkemesi (*BVerfG*):** Karlsruhe'deki bağımsız anayasa yargısı.
-* **Soziale Marktwirtschaft (Sosyal Piyasa):** Walter Eucken ve Freiburg Okulu'nun Ordoliberalizm kuramı; Ludwig Erhard ile 1948 para reformu ve *Wirtschaftswunder* (Ekonomik Mucize).
-* **Mitbestimmung (Ortak Yönetim):** Büyük şirketlerin Denetim Kurullarında işçilere ve sendikalara %50 temsil hakkı.
+---
+
+## 9. Jeopolitik, Avrupa Birliği ve Dış Politika
+
+Almanya'nın savaş sonrası uluslararası sisteme yeniden entegrasyonu ve Avrupa liderliği dinamiği:  
+👉 *Ayrıntılı monografiler:* [Almanya, Avrupa Birliği ve İsteksiz Hegemonya](docs/09_jeopolitik_ve_dis_politika/almanya_avrupa_birligi_ve_hegemonya.md) ve [Ostpolitik ve Doğu Avrupa Stratejisi](docs/09_jeopolitik_ve_dis_politika/ostpolitik_ve_dogu_avrupa_stratejisi.md)
+
+* **Westbindung:** Konrad Adenauer'in Batı İttifakı'na bağlılık doktrini ve 1963 Élysée Antlaşması.
+* **Ostpolitik:** Willy Brandt'ın Varşova Diz Çöküşü (*Kniefall*) ve Doğu Bloku ile barışçıl yumuşama süreci.
+* **İsteksiz Hegemon (*Reluctant Hegemon*):** AB içinde mali liderlik ile askeri çekingenlik arasındaki gerilim.
+* **Zeitenwende:** 2022 Rusya-Ukrayna savaşı sonrası savunma, enerji ve jeopolitik doktrin değişimi.
 
 ---
 
-## 9. 21. Yüzyılda Almanya: Sanayi 4.0, Energiewende ve Zeitenwende
+## 10. Mitoloji, Epos ve Grimm Folklor Geleneği
 
-21. yüzyılda Almanya'nın karşılaştığı üç büyük stratejik sınav:
+Antik inançlardan Romantik halkbilimine uzanan kültürel bilinçdışı:  
+👉 *Ayrıntılı monografi:* [Germen Mitolojisi ve Grimm Masalları](docs/10_mitoloji_ve_folklor/germen_mitolojisi_ve_folklor_gelenegi.md)
 
-```text
-21. Yüzyıl Alman Dönüşüm Üçgeni:
-┌────────────────────────────────────────────────────────┐
-│ 1. INDUSTRIE 4.0:                                      │
-│ Siber-fiziksel sistemler, akıllı fabrikalar ve IoT.    │
-├────────────────────────────────────────────────────────┤
-│ 2. ENERGIEWENDE:                                       │
-│ Nükleerden çıkış (Atomausstieg) ve yeşil enerji.       │
-├────────────────────────────────────────────────────────┤
-│ 3. ZEITENWENDE (Dönüm Noktası):                         │
-│ 100 milyar Euro'luk savunma hamlesi ve ordu revizyonu. │
-└────────────────────────────────────────────────────────┘
-```
+* **Proto-Germen Panteonu:** Wotan (Odin), Donar (Thor), Ziu (Tyr) ve haftanın günlerine verdikleri isimler.
+* **Nibelungenlied:** Siegfried efsanesi, ejderha kanı, Hagen von Tronje'nin pususu ve *Nibelungentreue*.
+* **Grimm Kardeşler:** *Kinder- und Hausmärchen* ile halk hafızasının derlenmesi ve milli dil harcı.
+* **Faust Miti:** Şeytan'la (Mephistopheles) sözleşme yapan simyacı efsanesinden evrensel başyapıta evrim.
 
 ---
 
-## 10. Seçkin Düşünür ve Şairler Antolojisi
+## 11. Toplum Yapısı, Göç ve Çokkültürlülük
 
-> *"Hier stehe ich, ich kann nicht anders. Gott helfe mir, Amen."*  
-> *(Burada duruyorum, başka türlüsünü yapamam. Tanrı yardımcım olsun, Âmin.)*  
-> — **Martin Luther**, *Worms Meclisi* (1521)
+Almanya'nın homojen ulus devletten küresel göç ülkesine (*Einwanderungsland*) dönüşümü:  
+👉 *Ayrıntılı monografi:* [Alman Toplum Yapısı ve Göç Dinamikleri](docs/11_sosyoloji_ve_zihniyet_analizi/alman_toplum_yapisi_ve_goc_dinamikleri.md)
 
-> *"Es bildet ein Talent sich in der Stille, sich ein Charakter in dem Strom der Welt."*  
-> *(Yetenek sessizlikte gelişir, karakter ise dünyanın akıntısı içinde.)*  
-> — **Johann Wolfgang von Goethe**, *Torquato Tasso* (1790)
-
-> *"Zwei Dinge erfüllen das Gemüt mit Ehrfurcht: der bestirnte Himmel über mir und das moralische Gesetz in mir."*  
-> *(İki şey zihnimi saygıyla doldurur: Üzerimdeki yıldızlı gökyüzü ve içimdeki ahlak yasası.)*  
-> — **Immanuel Kant**, *Kritik der praktischen Vernunft* (1788)
-
-> *"Die Philosophen haben die Welt nur verschieden interpretiert; es kömmt aber darauf an, sie zu verändern."*  
-> *(Filozoflar dünyayı yalnızca farklı biçimlerde yorumladılar; asıl mesele ise onu değiştirmektir.)*  
-> — **Karl Marx**, *Thesen über Feuerbach* (1845)
-
-> *"Wer ein Warum zu leben hat, erträgt fast jedes Wie."*  
-> *(Yaşamak için bir nedeni olan, hemen her nasıla katlanabilir.)*  
-> — **Friedrich Nietzsche**, *Götzen-Dämmerung* (1889)
-
-> *"Dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen."*  
-> *(Kitapların yakıldığı yerde, sonunda insanlar da yakılır.)*  
-> — **Heinrich Heine**, *Almansor* (1821)
+* **Misafir İşçiler (*Gastarbeiter*):** 1961 Türkiye-Almanya İşgücü Anlaşması ve Türk toplumunun entegrasyonu.
+* **Kafalardaki Duvar (*Mauer im Kopf*):** 1990 birleşmesi sonrasında Doğu (*Ossi*) ve Batı (*Wessi*) arasındaki psikolojik sınır ve *Ostalgie*.
+* **Leitkultur Tartışmaları:** Anayasal değerler, çoğulculuk ve yaşlanan nüfusun (*Überalterung*) işgücü reformları.
 
 ---
 
-## 11. Kronolojik Matris: Antik Çağ'dan Günümüze
+## 12. Kronolojik Matris: Antik Çağ'dan Günümüze
 
 | Yıl / Eşik | Tarihsel Olay | Kültürel ve Jeopolitik Kırılma |
 | :--- | :--- | :--- |
@@ -307,6 +226,7 @@ Savaş sonrası Almanya'nın demokratik ve iktisadi yeniden inşasının temelle
 | **1740–1786** | II. Friedrich (Büyük Friedrich) | Prusya'nın büyük askeri güce dönüşmesi |
 | **1806** | Kutsal Roma'nın Lağvı | Napolyon işgali ve son imparator II. Franz'ın çekilmesi |
 | **1810** | Berlin Üniversitesi Kuruluşu | Wilhelm von Humboldt araştırma-eğitim reformu |
+| **1812** | Grimm Kardeşler Masalları | Halkbilim ve milli hafıza derlemesinin başlangıcı |
 | **1834** | Zollverein (Alman Gümrük Birliği) | Siyasetten önce ekonomik birleşmenin tamamlanması |
 | **1848** | Paulskirche Meclisi | Başarısız liberal devrim ve anayasa girişimi |
 | **1866** | Königgrätz Muharebesi | Avusturya'nın elenmesi ve Küçük Almanya (*Kleindeutschland*) |
@@ -322,24 +242,25 @@ Savaş sonrası Almanya'nın demokratik ve iktisadi yeniden inşasının temelle
 | **1945** | Sıfır Saati (*Stunde Null*) | Almanya'nın dört Müttefik bölgesine bölünmesi |
 | **1948** | D-Mark Reformu ve Erhard | Sosyal piyasa ekonomisinin ve mucizenin başlangıcı |
 | **1949** | Grundgesetz ve İki Almanya | BRD (Batı) ve DDR (Doğu) anayasal bölünmesi |
-| **1961** | Berlin Duvarı'nın İnşası | Soğuk Savaş'ın somut beton sembolü |
-| **1969–1972** | Willy Brandt ve Ostpolitik | "Wandel durch Annäherung" ve Doğu ile uzlaşma |
+| **1961** | Berlin Duvarı ve Türk İşgücü | Soğuk Savaş duvarı ve Türkiye ile İşgücü Anlaşması |
+| **1963** | Élysée Antlaşması | Franko-Alman dostluğunun ve AB motorunun tesisi |
+| **1970** | Willy Brandt'ın Diz Çöküşü | Ostpolitik, Varşova Gettosu Anıtı ve Doğu ile barış |
 | **1989** | Berlin Duvarı'nın Yıkılışı | 9 Kasım gecesi barışçıl devrim ve halkın zaferi |
 | **1990** | Yeniden Birleşme (*Wiedervereinigung*)| 2+4 Antlaşması ve 3 Ekim Birleşmesi |
 | **2022–...** | Zeitenwende ve Yeni Jeopolitik | Enerji krizi, yeniden silahlanma ve AB liderliği |
 
 ---
 
-## 12. Dizin Yapısı ve Külliyat Modülleri
+## 13. Dizin Yapısı ve Külliyat Modülleri
 
 ```text
 alman-kulliyati/
-├── index.html                                 <-- İnteraktif Web Ansiklopedisi
+├── index.html                                 <-- İnteraktif Web Ansiklopedisi & Bilgi Ağı
 ├── CONTRIBUTING.md                            <-- Katkı ve yazım ilkeleri rehberi
 ├── LICENSE                                    <-- MIT Lisansı
 ├── README.md                                  <-- Ana dizin ve başvuru belgesi
 ├── docs/
-│   ├── sozluk_ve_kavramlar.md                 <-- A'dan Z'ye 100+ terim sözlüğü
+│   ├── sozluk_ve_kavramlar.md                 <-- A'dan Z'ye 110+ terim sözlüğü
 │   ├── kaynakca_ve_okuma_rehberi.md           <-- Akademik kaynakça atlası
 │   ├── alman_kulliyati_tum_metinler.md        <-- Bütünleşik tek parça e-kitap metni
 │   ├── 01_antik_ve_orta_cag/
@@ -370,11 +291,18 @@ alman-kulliyati/
 │   ├── 07_bilim_teknoloji_ve_sanayi/
 │   │   ├── alman_bilim_devrimi_ve_humboldt_modeli.md
 │   │   └── alman_otomotiv_ve_agir_sanayi_tarihi.md
-│   └── 08_hukuk_devlet_ve_ekonomi/
-│       ├── sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md
-│       └── grundgesetz_ve_hukuk_devleti.md
+│   ├── 08_hukuk_devlet_ve_ekonomi/
+│   │   ├── sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md
+│   │   └── grundgesetz_ve_hukuk_devleti.md
+│   ├── 09_jeopolitik_ve_dis_politika/
+│   │   ├── almanya_avrupa_birligi_ve_hegemonya.md
+│   │   └── ostpolitik_ve_dogu_avrupa_stratejisi.md
+│   ├── 10_mitoloji_ve_folklor/
+│   │   └── germen_mitolojisi_ve_folklor_gelenegi.md
+│   └── 11_sosyoloji_ve_zihniyet_analizi/
+│       └── alman_toplum_yapisi_ve_goc_dinamikleri.md
 ├── scripts/
-│   ├── kulliyat.py                            <-- CLI, arama, istatistik, quiz & export
+│   ├── kulliyat.py                            <-- CLI, arama, istatistik, quiz, flashcards, reader & export
 │   └── verify_integrity.py                   <-- Bütünlük ve link test aracı
 └── .github/workflows/
     └── ci.yml                                 <-- GitHub Actions CI iş akışı
@@ -382,7 +310,7 @@ alman-kulliyati/
 
 ---
 
-## 13. CLI Araçları ve Kullanım Kılavuzu
+## 14. CLI Araçları ve Kullanım Kılavuzu
 
 Külliyat içindeki Python araç setini terminalden kolayca çalıştırabilirsiniz:
 
@@ -396,16 +324,22 @@ python scripts/kulliyat.py --stats
 # 3. İnteraktif terminal bilgi yarışmasını (Quiz) başlat
 python scripts/kulliyat.py --quiz
 
-# 4. Tüm külliyatı tek bir derlenmiş e-kitap / Markdown dosyasına aktar
+# 4. İnteraktif terminal öğrenme kartlarını (Flashcards) başlat
+python scripts/kulliyat.py --flashcards
+
+# 5. Belirli bir monografiyi doğrudan terminalde oku
+python scripts/kulliyat.py --read "ostpolitik"
+
+# 6. Tüm külliyatı tek bir derlenmiş e-kitap / Markdown dosyasına aktar
 python scripts/kulliyat.py --export
 
-# 5. Tüm bağlantıların ve Markdown dosyalarının bütünlüğünü test et
+# 7. Tüm bağlantıların ve Markdown dosyalarının bütünlüğünü test et
 python scripts/verify_integrity.py
 ```
 
 ---
 
-## 14. Katkı ve Katılım
+## 15. Katkı ve Katılım
 
 Külliyatın zenginleşmesi için tarihsel dokümanlar, akademik analizler ve sosyolojik çalışmalar ekleyebilirsiniz. Detaylı rehber ve ilkeler için lütfen [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını inceleyiniz.
 
@@ -415,6 +349,6 @@ Külliyatın zenginleşmesi için tarihsel dokümanlar, akademik analizler ve so
 
 ---
 
-## 15. Lisans
+## 16. Lisans
 
 Bu külliyat [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak yayımlanmaktadır.

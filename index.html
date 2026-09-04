@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alman Külliyatı | İnteraktif Dijital Ansiklopedi</title>
-  <meta name="description" content="Germen kabilelerinden modern sanayi, felsefe, müzik, hukuk ve askeri doktrinlere kapsamlı açık kaynaklı başvuru külliyatı.">
+  <title>Alman Külliyatı | İnteraktif Dijital Ansiklopedi & Bilgi Portalı</title>
+  <meta name="description" content="Germen kabilelerinden modern sanayi, felsefe, müzik, hukuk, jeopolitik ve askeri doktrinlere kapsamlı açık kaynaklı dijital külliyat.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -97,8 +97,9 @@
 
     .nav-links {
       display: flex;
-      gap: 1.5rem;
+      gap: 1.25rem;
       align-items: center;
+      flex-wrap: wrap;
     }
     .nav-links a {
       color: var(--text-secondary);
@@ -146,7 +147,7 @@
     }
 
     .hero-subtitle {
-      max-width: 800px;
+      max-width: 850px;
       margin: 0 auto 2rem;
       font-size: 1.15rem;
       color: var(--text-secondary);
@@ -218,7 +219,7 @@
       background: none;
       border: none;
       padding: 0.75rem 1.5rem;
-      font-size: 1rem;
+      font-size: 0.95rem;
       font-weight: 600;
       color: var(--text-secondary);
       cursor: pointer;
@@ -229,6 +230,29 @@
       background: var(--bg-secondary);
       color: var(--accent-gold);
       border: 1px solid var(--border-color);
+    }
+
+    /* Category Filter Bar */
+    .cat-filters {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+    .cat-btn {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 0.35rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .cat-btn.active, .cat-btn:hover {
+      background: var(--accent-gold);
+      color: #000;
+      border-color: var(--accent-gold);
+      font-weight: 600;
     }
 
     /* Module Grid */
@@ -247,7 +271,6 @@
       flex-direction: column;
       justify-content: space-between;
       transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-      position: relative;
     }
     .doc-card:hover {
       transform: translateY(-4px);
@@ -292,9 +315,67 @@
       color: var(--accent-blue);
       text-decoration: none;
       font-weight: 600;
+      cursor: pointer;
     }
     .doc-link:hover {
       text-decoration: underline;
+    }
+
+    /* Graph Canvas Area */
+    .graph-container {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    #networkCanvas {
+      width: 100%;
+      height: 520px;
+      border-radius: 8px;
+      background: var(--bg-primary);
+      cursor: grab;
+    }
+
+    /* Flashcard */
+    .flashcard-box {
+      max-width: 600px;
+      margin: 0 auto;
+      perspective: 1000px;
+      min-height: 280px;
+      cursor: pointer;
+    }
+    .flashcard-inner {
+      position: relative;
+      width: 100%;
+      min-height: 280px;
+      text-align: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+    .flashcard-inner.flipped {
+      transform: rotateY(180deg);
+    }
+    .flashcard-front, .flashcard-back {
+      position: absolute;
+      width: 100%;
+      min-height: 280px;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--card-bg);
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    }
+    .flashcard-back {
+      transform: rotateY(180deg);
+      background: var(--bg-tertiary);
+      border-color: var(--accent-gold);
     }
 
     /* Timeline */
@@ -437,6 +518,75 @@
       display: none;
     }
 
+    /* Reader Modal */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+    .modal-content {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      width: 100%;
+      max-width: 900px;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+    .modal-header {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-body {
+      padding: 2rem;
+      overflow-y: auto;
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--text-primary);
+    }
+    .modal-body pre {
+      background: var(--bg-tertiary);
+      padding: 1rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 1rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+    }
+    .modal-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+    }
+    .modal-body th, .modal-body td {
+      border: 1px solid var(--border-color);
+      padding: 0.75rem;
+      text-align: left;
+    }
+    .modal-body th {
+      background: var(--bg-tertiary);
+      color: var(--accent-gold);
+    }
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .modal-close:hover { color: var(--accent-red); }
+
     /* Footer */
     footer {
       border-top: 1px solid var(--border-color);
@@ -461,6 +611,8 @@
     </a>
     <div class="nav-links">
       <a href="#moduller" onclick="switchTab('moduller')">Modüller</a>
+      <a href="#graph" onclick="switchTab('graph')">Kavram Ağı</a>
+      <a href="#flashcards" onclick="switchTab('flashcards')">Öğrenme Kartları</a>
       <a href="#kronoloji" onclick="switchTab('kronoloji')">Kronoloji</a>
       <a href="#sozluk" onclick="switchTab('sozluk')">Sözlük</a>
       <a href="#antoloji" onclick="switchTab('antoloji')">Antoloji</a>
@@ -471,25 +623,27 @@
 
   <header class="hero">
     <div class="hero-badges">
-      <span class="badge">📖 22+ Kapsamlı Monografi</span>
+      <span class="badge">📖 27 Kapsamlı Monografi</span>
       <span class="badge">🏛️ Felsefe, Tarih & Sanayi</span>
-      <span class="badge">⚖️ Grundgesetz & Ordoliberalizm</span>
-      <span class="badge">🌐 Açık Kaynak Külliyat</span>
+      <span class="badge">🌐 İnteraktif Bilgi Ağı</span>
+      <span class="badge">⚖️ Hukuk, Jeopolitik & Kültür</span>
     </div>
     <h1 class="hero-title">ALMAN KÜLLİYATI</h1>
     <p class="hero-subtitle">
-      Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, müzik, hukuk ve 20. yüzyılın en büyük jeopolitik çöküşlerine uzanan açık kaynaklı dijital ansiklopedi.
+      Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, müzik, hukuk, jeopolitik ve 20. yüzyılın en büyük kırılmalarına uzanan açık kaynaklı dijital ansiklopedi.
     </p>
 
     <div class="search-container">
       <span class="search-icon">🔍</span>
-      <input type="text" id="globalSearch" class="search-input" placeholder="Külliyatta ara (Örn: Bismarck, Kant, Wagner, Ordoliberalizm, Blitzkrieg)..." oninput="handleSearch()">
+      <input type="text" id="globalSearch" class="search-input" placeholder="Külliyatta ara (Örn: Bismarck, Kant, Wagner, Ordoliberalizm, Ostpolitik, Mitoloji)..." oninput="handleSearch()">
     </div>
   </header>
 
   <main class="container">
     <div class="tabs-nav">
       <button class="tab-btn active" id="tab-moduller" onclick="switchTab('moduller')">📚 Tüm Dokümanlar & Modüller</button>
+      <button class="tab-btn" id="tab-graph" onclick="switchTab('graph')">🕸️ İnteraktif Kavram Ağı</button>
+      <button class="tab-btn" id="tab-flashcards" onclick="switchTab('flashcards')">🗂️ Öğrenme Kartları (Flashcards)</button>
       <button class="tab-btn" id="tab-kronoloji" onclick="switchTab('kronoloji')">⏳ Tarihsel Kronoloji</button>
       <button class="tab-btn" id="tab-sozluk" onclick="switchTab('sozluk')">📖 Temel Kavramlar Sözlüğü</button>
       <button class="tab-btn" id="tab-antoloji" onclick="switchTab('antoloji')">📜 Düşünür & Şairler Antolojisi</button>
@@ -498,12 +652,61 @@
 
     <!-- TAB 1: MODÜLLER -->
     <section id="sec-moduller">
+      <div class="cat-filters" id="catFilters">
+        <button class="cat-btn active" onclick="filterCategory('all', this)">Tümü (27)</button>
+        <button class="cat-btn" onclick="filterCategory('Antik', this)">01. Antik & Orta Çağ</button>
+        <button class="cat-btn" onclick="filterCategory('Prusya', this)">02. Prusya & II. Reich</button>
+        <button class="cat-btn" onclick="filterCategory('20. Yüzyıl', this)">03. 20. Yüzyıl & Savaş</button>
+        <button class="cat-btn" onclick="filterCategory('Halklar', this)">04. Halklar & Dil</button>
+        <button class="cat-btn" onclick="filterCategory('Felsefe', this)">05. Felsefe & Zihniyet</button>
+        <button class="cat-btn" onclick="filterCategory('Kültür', this)">06. Kültür & Müzik</button>
+        <button class="cat-btn" onclick="filterCategory('Bilim', this)">07. Bilim & Sanayi</button>
+        <button class="cat-btn" onclick="filterCategory('Hukuk', this)">08. Hukuk & Ekonomi</button>
+        <button class="cat-btn" onclick="filterCategory('Jeopolitik', this)">09. Jeopolitik & AB</button>
+        <button class="cat-btn" onclick="filterCategory('Mitoloji', this)">10. Mitoloji & Folklor</button>
+        <button class="cat-btn" onclick="filterCategory('Sosyoloji', this)">11. Toplum & Göç</button>
+      </div>
       <div class="modules-grid" id="modulesContainer">
         <!-- Javascript renders doc cards -->
       </div>
     </section>
 
-    <!-- TAB 2: KRONOLOJİ -->
+    <!-- TAB 2: KAVRAM AĞI -->
+    <section id="sec-graph" style="display:none;">
+      <h2 style="font-family: var(--font-serif); margin-bottom: 0.5rem; color: var(--accent-gold);">İnteraktif Kavram ve Şahsiyetler Ağı</h2>
+      <p style="color:var(--text-secondary); margin-bottom:1.5rem;">Düğümleri sürükleyebilir veya üzerine tıklayarak ilgili felsefi ve tarihsel bağlantıları inceleyebilirsiniz.</p>
+      <div class="graph-container">
+        <canvas id="networkCanvas" width="1100" height="520"></canvas>
+      </div>
+    </section>
+
+    <!-- TAB 3: FLASHCARDS -->
+    <section id="sec-flashcards" style="display:none;">
+      <h2 style="font-family: var(--font-serif); margin-bottom: 0.5rem; color: var(--accent-gold); text-align:center;">Almanca Kavram & Terminoloji Kartları</h2>
+      <p style="color:var(--text-secondary); margin-bottom:2rem; text-align:center;">Karta tıklayarak Türkçe anlamını, telaffuzunu ve tarihsel bağlamını görüntüleyin.</p>
+      <div class="flashcard-box" onclick="flipFlashcard()">
+        <div class="flashcard-inner" id="flashcardInner">
+          <div class="flashcard-front">
+            <span class="badge" style="margin-bottom:1rem;" id="fcCategory">Kavram</span>
+            <h2 style="font-size:2rem; color:var(--accent-gold); margin-bottom:0.5rem;" id="fcTerm">Auftragstaktik</h2>
+            <p style="font-family:var(--font-mono); color:var(--text-secondary);" id="fcPhonetic">[ˈaʊ̯fˌtʁaːks.takˌtiːk]</p>
+            <p style="margin-top:1.5rem; font-size:0.85rem; color:var(--text-secondary);">🔄 Ters çevirmek için tıklayın</p>
+          </div>
+          <div class="flashcard-back">
+            <h3 style="color:var(--accent-gold); margin-bottom:1rem;" id="fcBackTitle">Görev Odaklı Komuta</h3>
+            <p style="font-size:1.05rem; line-height:1.7;" id="fcBackDesc">Prusya-Alman askeri doktrininde komutanın hedefi verip yöntemi sahadaki subayın inisiyatifine bıraktığı liderlik felsefesi.</p>
+            <p style="margin-top:1.5rem; font-size:0.85rem; color:var(--text-secondary);">🔄 Ön yüze dönmek için tıklayın</p>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:center; gap:1rem; margin-top:2rem;">
+        <button class="tab-btn" style="background:var(--bg-secondary); border:1px solid var(--border-color);" onclick="prevFlashcard()">◀ Önceki Kart</button>
+        <span style="display:flex; align-items:center; color:var(--text-secondary); font-family:var(--font-mono);" id="fcIndex">1 / 10</span>
+        <button class="tab-btn" style="background:var(--bg-secondary); border:1px solid var(--border-color);" onclick="nextFlashcard()">Sonraki Kart ▶</button>
+      </div>
+    </section>
+
+    <!-- TAB 4: KRONOLOJİ -->
     <section id="sec-kronoloji" style="display:none;">
       <h2 style="font-family: var(--font-serif); margin-bottom: 1.5rem; color: var(--accent-gold);">Tarihsel Kırılma Matrisi</h2>
       <div class="timeline" id="timelineContainer">
@@ -511,7 +714,7 @@
       </div>
     </section>
 
-    <!-- TAB 3: SÖZLÜK -->
+    <!-- TAB 5: SÖZLÜK -->
     <section id="sec-sozluk" style="display:none;">
       <h2 style="font-family: var(--font-serif); margin-bottom: 1.5rem; color: var(--accent-gold);">A'dan Z'ye Alman Terminolojisi</h2>
       <div class="modules-grid" id="dictContainer">
@@ -519,7 +722,7 @@
       </div>
     </section>
 
-    <!-- TAB 4: ANTOLOJİ -->
+    <!-- TAB 6: ANTOLOJİ -->
     <section id="sec-antoloji" style="display:none;">
       <h2 style="font-family: var(--font-serif); margin-bottom: 1.5rem; color: var(--accent-gold);">Dichter und Denker Alıntılar Duvarı</h2>
       <div class="quotes-grid" id="quotesContainer">
@@ -527,7 +730,7 @@
       </div>
     </section>
 
-    <!-- TAB 5: QUIZ -->
+    <!-- TAB 7: QUIZ -->
     <section id="sec-quiz" style="display:none;">
       <div class="quiz-box">
         <div style="display: flex; justify-content: space-between; margin-bottom: 1rem; color: var(--text-secondary); font-size: 0.9rem;">
@@ -542,12 +745,26 @@
     </section>
   </main>
 
+  <!-- Modal Reader -->
+  <div class="modal-overlay" id="readerModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle" style="color:var(--accent-gold); font-family:var(--font-serif);">Doküman Başlığı</h3>
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <p>Doküman yükleniyor...</p>
+      </div>
+    </div>
+  </div>
+
   <footer>
     <p>🇩🇪 <strong>Alman Külliyatı</strong> — MIT Lisansı ile açık kaynak olarak sunulmaktadır.</p>
     <p style="margin-top: 0.5rem; font-size: 0.85rem;">
       <a href="https://github.com/arch-yunus/alman-kulliyati" target="_blank">GitHub Deposu</a> &bull;
       <a href="docs/sozluk_ve_kavramlar.md">Kavramlar Sözlüğü</a> &bull;
-      <a href="docs/kaynakca_ve_okuma_rehberi.md">Akademik Kaynakça</a>
+      <a href="docs/kaynakca_ve_okuma_rehberi.md">Akademik Kaynakça</a> &bull;
+      <a href="docs/alman_kulliyati_tum_metinler.md">Bütünleşik Metin</a>
     </p>
   </footer>
 
@@ -570,12 +787,16 @@
       { cat: "05. Felsefe & Zihniyet", title: "Nietzsche ve Varoluşçuluk", desc: "Böyle Buyurdu Zerdüşt, Üstinsan, Güç İstenci ve Schopenhauer karamsarlığı.", file: "docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md", time: "8 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Bauhaus Tasarım Devrimi", desc: "Walter Gropius, Mies van der Rohe, işlevsellik ve modern mimarinin doğuşu.", file: "docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md", time: "7 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Mittelstand ve DIN Standartları", desc: "Gizli Şampiyonlar (Hidden Champions), Dual Ausbildung ve mühendislik disiplini.", file: "docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md", time: "7 dk" },
-      { cat: "06. Kültür & Edebiyat", title: "Alman Klasik Müziği ve Opera", desc: "Bach'ın polifonisi, Beethoven'ın kahramanlığı ve Wagner'in Gesamtkunstwerk'i.", file: "docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md", time: "8 dk" },
-      { cat: "06. Kültür & Edebiyat", title: "Alman Edebiyatı ve Tiyatrosu", desc: "Goethe (Faust), Schiller, Heinrich Heine, Thomas Mann, Kafka ve Brecht.", file: "docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md", time: "8 dk" },
+      { cat: "06. Kültür & Müzik", title: "Alman Klasik Müziği ve Opera", desc: "Bach'ın polifonisi, Beethoven'ın kahramanlığı ve Wagner'in Gesamtkunstwerk'i.", file: "docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md", time: "8 dk" },
+      { cat: "06. Kültür & Müzik", title: "Alman Edebiyatı ve Tiyatrosu", desc: "Goethe (Faust), Schiller, Heinrich Heine, Thomas Mann, Kafka ve Brecht.", file: "docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md", time: "8 dk" },
       { cat: "07. Bilim & Sanayi", title: "Alman Bilim Devrimi & Humboldt Modeli", desc: "Kuantum fiziği (Planck, Heisenberg), İzafiyet (Einstein) ve Haber-Bosch süreci.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md", time: "8 dk" },
       { cat: "07. Bilim & Sanayi", title: "Alman Otomotiv ve Ağır Sanayi", desc: "Karl Benz, Gottlieb Daimler, Diesel motoru, Krupp, Siemens ve Ruhr havzası.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_otomotiv_ve_agir_sanayi_tarihi.md", time: "8 dk" },
       { cat: "08. Hukuk & Ekonomi", title: "Sosyal Piyasa Ekonomisi & Ordoliberalizm", desc: "Ludwig Erhard, Walter Eucken, Wirtschaftswunder ve Mitbestimmung (Ortak Yönetim).", file: "docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md", time: "8 dk" },
-      { cat: "08. Hukuk & Ekonomi", title: "Grundgesetz ve Hukuk Devleti", desc: "İnsan onuru dokunulmazlığı, Savunan Demokrasi ve Federal Anayasa Mahkemesi.", file: "docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md", time: "7 dk" }
+      { cat: "08. Hukuk & Ekonomi", title: "Grundgesetz ve Hukuk Devleti", desc: "İnsan onuru dokunulmazlığı, Savunan Demokrasi ve Federal Anayasa Mahkemesi.", file: "docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md", time: "7 dk" },
+      { cat: "09. Jeopolitik & AB", title: "Almanya, Avrupa Birliği ve İsteksiz Hegemonya", desc: "AKÇT'den Euro krizine, Élysée Antlaşması ve Franko-Alman liderlik dinamiği.", file: "docs/09_jeopolitik_ve_dis_politika/almanya_avrupa_birligi_ve_hegemonya.md", time: "8 dk" },
+      { cat: "09. Jeopolitik & AB", title: "Ostpolitik ve Doğu Avrupa Stratejisi", desc: "Willy Brandt'ın Varşova Diz Çöküşü, Wandel durch Annäherung ve Zeitenwende kırılması.", file: "docs/09_jeopolitik_ve_dis_politika/ostpolitik_ve_dogu_avrupa_stratejisi.md", time: "8 dk" },
+      { cat: "10. Mitoloji & Folklor", title: "Germen Mitolojisi ve Grimm Masalları", desc: "Wotan, Donar, Nibelungenlied trajedisi, Siegfried ve halk masallarının bilinçdışı hafızası.", file: "docs/10_mitoloji_ve_folklor/germen_mitolojisi_ve_folklor_gelenegi.md", time: "8 dk" },
+      { cat: "11. Toplum & Göç", title: "Alman Toplum Yapısı ve Göç Dinamikleri", desc: "1961 Türk işgücü anlaşması, Gastarbeiter mirası, Kafalardaki Duvar ve Leitkultur.", file: "docs/11_sosyoloji_ve_zihniyet_analizi/alman_toplum_yapisi_ve_goc_dinamikleri.md", time: "8 dk" }
     ];
 
     const TIMELINE_DATA = [
@@ -587,9 +808,24 @@
       { year: "1886", title: "İlk Otomobil Patenti", desc: "Karl Benz Mannheim'da benzinli motorlu arabasını tescilledi." },
       { year: "1919", title: "Weimar Cumhuriyeti & Bauhaus", desc: "İlk demokrasi tecrübesi ve modern tasarım devrimi başladı." },
       { year: "1949", title: "Grundgesetz ve İki Almanya", desc: "Bonn'da Temel Yasa ilan edildi; BRD ve DDR kuruldu." },
+      { year: "1963", title: "Élysée Antlaşması", desc: "Adenauer ve De Gaulle tarihi Franko-Alman barışını mühürledi." },
+      { year: "1970", title: "Willy Brandt'ın Diz Çöküşü", desc: "Varşova'da af dileme ve Ostpolitik yumuşama diplomasisinin zirvesi." },
       { year: "1989", title: "Berlin Duvarı'nın Yıkılışı", desc: "9 Kasım gecesi Doğu ve Batı Berlinliler duvarı aştı." },
       { year: "1990", title: "Yeniden Birleşme (3 Ekim)", desc: "2+4 Antlaşması ile tek ve egemen Federal Almanya kuruldu." },
       { year: "2022", title: "Zeitenwende İlanı", desc: "Ukrayna savaşı sonrası güvenlik, enerji ve savunmada köklü doktrin değişimi." }
+    ];
+
+    const FLASHCARDS = [
+      { cat: "Askeri Doktrin", term: "Auftragstaktik", phonetic: "[ˈaʊ̯fˌtʁaːks.takˌtiːk]", title: "Görev Odaklı Komuta", desc: "Prusya-Alman ordu geleneğinde hedefin üst komutanlıkça verilip, yöntemin sahadaki subayın tam inisiyatifine bırakıldığı esnek liderlik doktrini." },
+      { cat: "Hukuk & Anayasa", term: "Streitbare Demokratie", phonetic: "[ˈʃtʁaɪ̯tbaːʁə demo.kʁaˈtiː]", title: "Savunan / Militan Demokrasi", desc: "Demokrasinin kendisini içeriden yok etmek isteyen faşist veya totaliter düşmanlarına karşı hoşgörüsüz olma ve kapatma hakkı." },
+      { cat: "İktisat & Sanayi", term: "Soziale Marktwirtschaft", phonetic: "[zoˈtsi̯aːlə ˈmaʁktˌvɪʁtʃaft]", title: "Sosyal Piyasa Ekonomisi", desc: "Walter Eucken ve Ludwig Erhard'ın serbest piyasa rekabetini güçlü bir sosyal refah devleti ağıyla dengeleyen Alman ekonomi modeli." },
+      { cat: "Opera & Estetik", term: "Gesamtkunstwerk", phonetic: "[ɡəˈzamtˌkʊnstvɛʁk]", title: "Bütünsel Sanat Eseri", desc: "Richard Wagner'in müzik, dram, şiir, tiyatro ve mitolojiyi tek bir organik başyapıtta birleştirdiği sanat kuramı." },
+      { cat: "Tarihyazımı", term: "Sonderweg", phonetic: "[ˈzɔndɐˌveːk]", title: "Özel Yol Tezi", desc: "Almanya'nın Batı tipi demokratik burjuva devrimi yerine otokratik Junker aristokrasisi vesayetinde sanayileşerek Nazizme sapan yolu." },
+      { cat: "Sosyoloji", term: "Verfassungspatriotismus", phonetic: "[fɛɐ̯ˈfasʊŋs.patʁi.oˌtɪsmʊs]", title: "Anayasal Yurtseverlik", desc: "Jürgen Habermas'ın etnik köken veya kan bağı yerine yalnızca demokratik hukuk devleti ilkelerine duyulan aidiyet tezi." },
+      { cat: "Zihniyet & Sanayi", term: "Mittelstand", phonetic: "[ˈmɪtl̩ˌʃtant]", title: "Gizli Şampiyonlar (KOBİ)", desc: "Alman ekonomisinin omurgasını oluşturan, çoğu aile şirketi kökenli ve küresel niş pazarlarda dünya lideri olan yüksek teknolojili KOBİ'ler." },
+      { cat: "Dış Politika", term: "Ostpolitik", phonetic: "[ˈɔstpoliˌtiːk]", title: "Yeni Doğu Politikası", desc: "Willy Brandt ve Egon Bahr'ın Soğu Savaş'ta Doğu Bloku ile diyaloğu başlatan 'Yakınlaşma Yoluyla Değişim' doktrini." },
+      { cat: "Mitoloji", term: "Nibelungentreue", phonetic: "[ˈniːbə.lʊŋənˌtʁɔʏ̯ə]", title: "Nibelung Sadakati", desc: "Sonu mutlak ölüm ve yıkım getireceğini bilse bile liderine ve yoldaşına gösterilen trajik ve körü körüne sadakat erdemi." },
+      { cat: "Sosyoloji & Göç", term: "Mauer im Kopf", phonetic: "[ˈmaʊ̯ɐ ɪm kɔp͡f]", title: "Kafalardaki Duvar", desc: "1990 birleşmesi sonrasında Doğu (Ossi) ve Batı (Wessi) Almanlar arasında zihinsel ve sosyo-kültürel düzeyde süregelen görünmez bariyer." }
     ];
 
     const QUOTES_DATA = [
@@ -600,6 +836,7 @@
       { orig: "Wer ein Warum zu leben hat, erträgt fast jedes Wie.", tr: "Yaşamak için bir nedeni olan, hemen her nasıla katlanabilir.", author: "Friedrich Nietzsche (1889)" },
       { orig: "Die Würde des Menschen ist unantastbar.", tr: "İnsan onuru dokunulmazdır.", author: "Grundgesetz Madde 1 (1949)" },
       { orig: "Wohlstand für Alle!", tr: "Herkes İçin Refah!", author: "Ludwig Erhard (1957)" },
+      { orig: "Wir riefen Arbeitskräfte, und es kamen Menschen.", tr: "Biz işgücü çağırmıştık, ama gelenler insandı.", author: "Max Frisch (1965)" },
       { orig: "Dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.", tr: "Kitapların yakıldığı yerde, sonunda insanlar da yakılır.", author: "Heinrich Heine (1821)" }
     ];
 
@@ -611,7 +848,9 @@
       { term: "Streitbare Demokratie", desc: "Savunan Demokrasi: Kendisini yok etmek isteyen düşmanlarına karşı özgürlük tanımayan anayasal ilke." },
       { term: "Sonderweg", desc: "Almanya'nın Batı tipi burjuva devrimi yerine feodal-otokratik modernleştiğini savunan Özel Yol tezi." },
       { term: "Mittelstand", desc: "Alman ekonomisinin omurgası olan, küresel niş pazar lideri yüksek teknolojili aile KOBİ'leri." },
-      { term: "Verfassungspatriotismus", desc: "Jürgen Habermas'ın etnik milliyetçilik yerine demokratik anayasal ilkelere bağlılık tezi." }
+      { term: "Verfassungspatriotismus", desc: "Jürgen Habermas'ın etnik milliyetçilik yerine demokratik anayasal ilkelere bağlılık tezi." },
+      { term: "Westbindung", desc: "Konrad Adenauer'in Batı Almanya'yı NATO ve Avrupa Topluluğu'na geri dönülemez şekilde entegre etme politikası." },
+      { term: "Leitkultur", desc: "Alman toplumunda göçmenlerin uyum sağlaması beklenen temel demokratik değerler ve kültürel uzlaşı çerçevesi." }
     ];
 
     const QUIZ_QUESTIONS = [
@@ -619,20 +858,25 @@
       { q: "1871'de Alman Birliğini 'Demir ve Kan' doktriniyle kuran Şansölye kimdir?", opts: ["Helmuth von Moltke", "Friedrich Ebert", "Otto von Bismarck", "Wilhelm I"], ans: 2, exp: "Bismarck, II. Reich'ı ilan eden Demir Şansölye'dir." },
       { q: "Grundgesetz Anayasası'nın 1. Maddesi neyi dokunulmaz kılar?", opts: ["Özel mülkiyeti", "İnsan onurunu", "Eyalet sınırlarını", "Orduyu"], ans: 1, exp: "'Die Würde des Menschen ist unantastbar' (İnsan onuru dokunulmazdır)." },
       { q: "Ludwig Erhard tarafından uygulanan ve Wirtschaftswunder'i doğuran ekonomi modeli nedir?", opts: ["Sosyal Piyasa Ekonomisi (Ordoliberalizm)", "Keynesyenizm", "Merkantilizm", "Merkezi Planlama"], ans: 0, exp: "Sosyal Piyasa Ekonomisi, rekabet ile sosyal adaleti dengeler." },
-      { q: "Richard Wagner'in tüm sanatları birleştirdiği opera kavramı nedir?", opts: ["Leitmotif", "Verfremdungseffekt", "Gesamtkunstwerk", "Weltanschauung"], ans: 2, exp: "Gesamtkunstwerk, Bütünsel Sanat Eseri anlamına gelir." }
+      { q: "Richard Wagner'in tüm sanatları birleştirdiği opera kavramı nedir?", opts: ["Leitmotif", "Verfremdungseffekt", "Gesamtkunstwerk", "Weltanschauung"], ans: 2, exp: "Gesamtkunstwerk, Bütünsel Sanat Eseri anlamına gelir." },
+      { q: "7 Aralık 1970'te Varşova Gettosu Anıtı önünde diz çökerek af dileyen ve Ostpolitik'i başlatan Şansölye kimdir?", opts: ["Konrad Adenauer", "Helmut Schmidt", "Willy Brandt", "Helmut Kohl"], ans: 2, exp: "Willy Brandt'ın Kniefall von Warschau eylemi 1971 Nobel Barış Ödülü'nü getirmiştir." }
     ];
 
     let currentQ = 0;
     let score = 0;
+    let currentFC = 0;
+    let activeCategoryFilter = "all";
 
     function renderDocs(filter = "") {
       const container = document.getElementById("modulesContainer");
       container.innerHTML = "";
-      const filtered = DOCS_DATA.filter(d => 
-        d.title.toLowerCase().includes(filter.toLowerCase()) || 
-        d.desc.toLowerCase().includes(filter.toLowerCase()) ||
-        d.cat.toLowerCase().includes(filter.toLowerCase())
-      );
+      const filtered = DOCS_DATA.filter(d => {
+        const matchesSearch = d.title.toLowerCase().includes(filter.toLowerCase()) || 
+                              d.desc.toLowerCase().includes(filter.toLowerCase()) ||
+                              d.cat.toLowerCase().includes(filter.toLowerCase());
+        const matchesCat = (activeCategoryFilter === "all") || d.cat.toLowerCase().includes(activeCategoryFilter.toLowerCase());
+        return matchesSearch && matchesCat;
+      });
       
       filtered.forEach(d => {
         const card = document.createElement("div");
@@ -645,11 +889,140 @@
           </div>
           <div class="doc-meta">
             <span>⏱️ ${d.time} okuma</span>
-            <a href="${d.file}" class="doc-link" target="_blank">Metni Oku ➔</a>
+            <span class="doc-link" onclick="openDocModal('${d.title}', '${d.desc}', '${d.file}')">Monografiyi İncele ➔</span>
           </div>
         `;
         container.appendChild(card);
       });
+    }
+
+    function filterCategory(cat, btn) {
+      activeCategoryFilter = cat;
+      document.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderDocs(document.getElementById("globalSearch").value);
+    }
+
+    function openDocModal(title, desc, filePath) {
+      document.getElementById("modalTitle").innerText = title;
+      document.getElementById("modalBody").innerHTML = `
+        <div style="background:var(--bg-tertiary); padding:1rem; border-radius:8px; margin-bottom:1.5rem; border-left:4px solid var(--accent-gold);">
+          <strong>Özet:</strong> ${desc}
+        </div>
+        <p>Bu monografi külliyat dizininde <code>${filePath}</code> altında yer almaktadır.</p>
+        <p style="margin-top:1rem;">Tam akademik metne, referans tablolarına ve orijinal kaynaklara doğrudan erişmek için aşağıdaki bağlantıyı kullanabilirsiniz:</p>
+        <div style="margin-top:1.5rem; text-align:center;">
+          <a href="${filePath}" target="_blank" class="quiz-next-btn" style="display:inline-block; text-decoration:none; padding:0.75rem 2rem;">Markdown Metnini Aç / İndir ➔</a>
+        </div>
+      `;
+      document.getElementById("readerModal").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("readerModal").style.display = "none";
+    }
+
+    // Flashcard Functions
+    function renderFlashcard() {
+      const fc = FLASHCARDS[currentFC];
+      document.getElementById("fcCategory").innerText = fc.cat;
+      document.getElementById("fcTerm").innerText = fc.term;
+      document.getElementById("fcPhonetic").innerText = fc.phonetic;
+      document.getElementById("fcBackTitle").innerText = fc.title;
+      document.getElementById("fcBackDesc").innerText = fc.desc;
+      document.getElementById("fcIndex").innerText = `${currentFC + 1} / ${FLASHCARDS.length}`;
+      document.getElementById("flashcardInner").classList.remove("flipped");
+    }
+
+    function flipFlashcard() {
+      document.getElementById("flashcardInner").classList.toggle("flipped");
+    }
+
+    function nextFlashcard() {
+      currentFC = (currentFC + 1) % FLASHCARDS.length;
+      renderFlashcard();
+    }
+
+    function prevFlashcard() {
+      currentFC = (currentFC - 1 + FLASHCARDS.length) % FLASHCARDS.length;
+      renderFlashcard();
+    }
+
+    // Knowledge Graph Network Canvas
+    function initKnowledgeGraph() {
+      const canvas = document.getElementById("networkCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      
+      const nodes = [
+        { id: "Arminius", x: 120, y: 120, r: 24, label: "Arminius", color: "#e5a93c" },
+        { id: "Luther", x: 260, y: 80, r: 26, label: "Martin Luther", color: "#58a6ff" },
+        { id: "Kant", x: 420, y: 140, r: 28, label: "Immanuel Kant", color: "#da3633" },
+        { id: "Hegel", x: 580, y: 100, r: 26, label: "G.W.F. Hegel", color: "#da3633" },
+        { id: "Bismarck", x: 740, y: 160, r: 28, label: "Otto v. Bismarck", color: "#e5a93c" },
+        { id: "Bach", x: 260, y: 240, r: 26, label: "J. S. Bach", color: "#2ea043" },
+        { id: "Beethoven", x: 420, y: 260, r: 28, label: "Beethoven", color: "#2ea043" },
+        { id: "Wagner", x: 580, y: 270, r: 26, label: "Richard Wagner", color: "#2ea043" },
+        { id: "Benz", x: 740, y: 300, r: 26, label: "Karl Benz", color: "#e5a93c" },
+        { id: "Planck", x: 900, y: 220, r: 26, label: "Max Planck", color: "#58a6ff" },
+        { id: "Erhard", x: 720, y: 430, r: 26, label: "Ludwig Erhard", color: "#58a6ff" },
+        { id: "Brandt", x: 500, y: 420, r: 26, label: "Willy Brandt", color: "#da3633" },
+        { id: "Adenauer", x: 320, y: 410, r: 26, label: "Konrad Adenauer", color: "#e5a93c" },
+        { id: "Grundgesetz", x: 180, y: 340, r: 28, label: "Grundgesetz", color: "#e5a93c" }
+      ];
+
+      const links = [
+        { from: "Arminius", to: "Luther" },
+        { from: "Luther", to: "Kant" },
+        { from: "Kant", to: "Hegel" },
+        { from: "Hegel", to: "Bismarck" },
+        { from: "Bach", to: "Beethoven" },
+        { from: "Beethoven", to: "Wagner" },
+        { from: "Kant", to: "Beethoven" },
+        { from: "Hegel", to: "Wagner" },
+        { from: "Bismarck", to: "Benz" },
+        { from: "Benz", to: "Planck" },
+        { from: "Bismarck", to: "Adenauer" },
+        { from: "Adenauer", to: "Erhard" },
+        { from: "Adenauer", to: "Brandt" },
+        { from: "Adenauer", to: "Grundgesetz" }
+      ];
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Draw links
+        ctx.strokeStyle = "rgba(139, 148, 158, 0.35)";
+        ctx.lineWidth = 2;
+        links.forEach(l => {
+          const n1 = nodes.find(n => n.id === l.from);
+          const n2 = nodes.find(n => n.id === l.to);
+          if (n1 && n2) {
+            ctx.beginPath();
+            ctx.moveTo(n1.x, n1.y);
+            ctx.lineTo(n2.x, n2.y);
+            ctx.stroke();
+          }
+        });
+
+        // Draw nodes
+        nodes.forEach(n => {
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, 2 * Math.PI);
+          ctx.fillStyle = n.color;
+          ctx.shadowColor = n.color;
+          ctx.shadowBlur = 10;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+
+          ctx.fillStyle = "#ffffff";
+          ctx.font = "bold 12px Inter, sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText(n.label, n.x, n.y + n.r + 16);
+        });
+      }
+
+      draw();
     }
 
     function renderTimeline() {
@@ -750,11 +1123,16 @@
     }
 
     function switchTab(tabId) {
-      ["moduller", "kronoloji", "sozluk", "antoloji", "quiz"].forEach(t => {
-        document.getElementById(`sec-${t}`).style.display = (t === tabId) ? "block" : "none";
+      ["moduller", "graph", "flashcards", "kronoloji", "sozluk", "antoloji", "quiz"].forEach(t => {
+        const sec = document.getElementById(`sec-${t}`);
+        if (sec) sec.style.display = (t === tabId) ? "block" : "none";
         const btn = document.getElementById(`tab-${t}`);
         if (btn) btn.classList.toggle("active", t === tabId);
       });
+
+      if (tabId === "graph") {
+        setTimeout(initKnowledgeGraph, 50);
+      }
     }
 
     function handleSearch() {
@@ -769,11 +1147,15 @@
       const current = document.documentElement.getAttribute("data-theme");
       const next = current === "light" ? "dark" : "light";
       document.documentElement.setAttribute("data-theme", next);
+      if (document.getElementById("sec-graph").style.display !== "none") {
+        initKnowledgeGraph();
+      }
     }
 
     // Init
     document.addEventListener("DOMContentLoaded", () => {
       renderDocs();
+      renderFlashcard();
       renderTimeline();
       renderDictionary();
       renderQuotes();

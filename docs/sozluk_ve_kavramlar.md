@@ -4,7 +4,7 @@
   <img src="../assets/images/banner_dichter_und_denker.jpg" alt="Alman Kavramlar Sözlüğü" width="100%">
 </p>
 
-Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşüncesini, hukuk sistemini ve toplumsal zihniyet kodlarını anlamak için gerekli temel kavramları, etimolojik kökenleri ve bağlamlarıyla bir araya getirir.
+Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşüncesini, hukuk sistemini, mitolojisini ve toplumsal zihniyet kodlarını anlamak için gerekli temel kavramları, etimolojik kökenleri ve bağlamlarıyla bir araya getirir.
 
 ---
 
@@ -42,6 +42,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Eisen und Blut:** *"Demir ve Kan".* Otto von Bismarck'ın 1862'de Alman birliğinin ancak askeri güç ve sanayi ile kurulabileceğini vurguladığı ünlü ifadesi.
 * **Energiewende:** Almanya'nın nükleer enerjiyi terk edip fosil yakıtlardan yenilenebilir enerjiye (rüzgar, güneş) geçiş politikası.
 * **Entzauberung der Welt:** Max Weber'in "Dünyanın Büyüsünün Bozulması" tezi; rasyonelleşme ve bilimin mistik inançların yerini alması.
+* **Erbfeindschaft:** Fransa ile Almanya arasında yüzyıllar süren ve 1963 Élysée Antlaşması ile sona eren "Ezeli Düşmanlık" algısı.
 * **Ewigkeitsklausel:** "Sonsuzluk Maddesi". Grundgesetz Madde 79(3) uyarınca insan onuru, federal yapı ve demokrasi ilkelerinin hiçbir yasa değişikliğiyle kaldırılamayacağını öngören kural.
 
 ### F-G
@@ -65,19 +66,25 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Kategorischer Imperativ:** Immanuel Kant'ın "Koşulsuz Buyruk" ahlak yasası: *"Yalnızca aynı zamanda genel bir yasa olmasını isteyebileceğin bir maksime göre hareket et."*
 * **Kleindeutsche Lösung:** "Küçük Almanya Çözümü". Avusturya'nın hariç tutulduğu, Prusya liderliğinde birleşme modeli (1871'de gerçekleşen model).
 * **Kleinstaaterei:** 1871 öncesi Almanya'sında yüzlerce bağımsız prenslik, dükalık ve şehir devletinden oluşan aşırı parçalı siyasal yapı.
+* **Kniefall von Warschau:** 7 Aralık 1970'te Şansölye Willy Brandt'ın Varşova Gettosu Anıtı önünde diz çökerek af dilemesi.
 * **Kulturkampf:** Bismarck'ın 1870'lerde Katolik Kilisesi'nin siyasal etkisini kırmak ve devleti laikleştirmek için yürüttüğü "Kültür Mücadelesi".
 
 ### L-M
 * **Lebensraum:** "Hayat Alanı". Nazi Almanyası'nın Doğu Avrupa ve Rusya topraklarını ele geçirip Alman kolonizasyonuna açmayı hedefleyen emperyalist yayılma dogması.
+* **Leitkultur:** "Öncü Kültür". Göçmenlerin uyum sağlaması beklenen temel demokratik, anayasal ve toplumsal değerler bütünü.
 * **Leitmotif:** Richard Wagner'in bir karaktere, duyguya veya nesneye bağladığı karakteristik melodik müzik motifi.
 * **Limes Germanicus:** Antik Roma İmparatorluğu'nun Ren ve Tuna nehirleri boyunca Germen kabilelerine karşı kurduğu sınır tahkimatı ve duvarı.
+* **Mauer im Kopf:** "Kafalardaki Duvar". Berlin Duvarı yıkıldıktan sonra Doğu (*Ossi*) ve Batı (*Wessi*) Almanlar arasında devam eden psikolojik ve sosyolojik ayrışma.
+* **Migrationshintergrund:** Göçmen kökenli; kendisi veya en az bir ebeveyni Alman vatandaşlığına sonradan geçmiş kişileri tanımlayan sosyolojik terim.
 * **Mittelstand:** Alman ekonomisinin omurgası olan, çoğunlukla aile şirketi kökenli ve kendi niş alanlarında dünya lideri olan yüksek teknolojili KOBİ'ler.
 * **Mitbestimmung:** Büyük Alman şirketlerinin Denetim Kurullarında (*Aufsichtsrat*) işçilere ve sendikalara %50 temsil hakkı tanıyan kurumsal ortak yönetim modeli.
 
 ### N-O
 * **Nibelungenlied:** 13. yüzyıl başlarına ait, Siegfried, Kriemhild ve ejderha mitolojisini anlatan anonim Germen kahramanlık destanı.
+* **Nibelungentreue:** Sonu felaket ve ölümle biteceğini bilse dahi müttefikine veya liderine gösterilen sarsılmaz, sorgusuz ve trajik sadakat.
 * **Ordoliberalizm:** Walter Eucken ve Freiburg Okulu'nun geliştirdiği, devletin serbest rekabeti kartellere karşı koruduğu ve bağımsız merkez bankasını savunan iktisat teorisi.
 * **Ordnung muss sein:** *"Düzen şarttır / Düzen olmalıdır."* Alman kurumsal ve gündelik hayatının sistemli işleyiş kuralı.
+* **Ostalgie:** Doğu Almanya (DDR) döneminin gündelik yaşamına, toplumsal güvenliğine ve tüketim kültürüne duyulan nostaljik özlem.
 * **Ostpolitik:** Willy Brandt'ın 1969'dan itibaren Doğu Bloku ve Doğu Almanya (DDR) ile ilişkileri yumuşatmak için yürüttüğü *"Yakınlaşma Yoluyla Değişim"* (*Wandel durch Annäherung*) politikası.
 
 ### P-R
@@ -87,10 +94,12 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Realpolitik:** Otto von Bismarck'ın idealist doktrinler yerine somut güç dengelerine, pragmatizme ve devlet çıkarına (*Staatsräson*) dayalı dış politika doktrini.
 * **Reichstag:** Kutsal Roma'da İmparatorluk Meclisi; II. Reich ve Weimar döneminde ise Parlamento binası ve organı.
 * **Reine Vernunft (Saf Akıl):** Immanuel Kant'ın duyusal deneyimden bağımsız, a priori çalışan akıl yetisi.
+* **Reluctant Hegemon:** "İsteksiz Hegemon". Almanya'nın AB'deki devasa ekonomik gücüne rağmen askeri ve jeopolitik liderlikten kaçınma durumu.
 
 ### S
 * **Schadenfreude:** Başkasının talihsizliğinden veya başarısızlığından duyulan gizli sevinç (Almancaya özgü psikolojik kavram).
 * **Schlieffen Planı:** Alman Genelkurmayı'nın I. Dünya Savaşı öncesinde iki cepheli savaşı önlemek için Fransa'yı 6 haftada ezip sonra Rusya'ya dönmeyi öngören planı.
+* **Solidaritätszuschlag:** Yeniden birleşme sonrası Doğu eyaletlerinin altyapısını kalkındırmak için toplanan "Dayanışma Vergisi" (*Soli*).
 * **Soziale Marktwirtschaft:** Sosyal Piyasa Ekonomisi. Rekabetçi piyasa ilkelerini kapsamlı sosyal adalet ve refah devleti mekanizmalarıyla dengeleyen Alman ekonomi modeli.
 * **Sonderweg:** "Özel Yol Tezi". Almanya'nın Batı tipi demokratik burjuva devrimi yaşamayarak feodal-otokratik bir yoldan modernleştiğini savunan tarih tezi.
 * **Streitbare Demokratie:** "Savunan / Militan Demokrasi". Demokrasinin, kendisini ortadan kaldırmaya çalışan kişi ve partilere karşı özgürlük tanımama ve kapatma hakkı.
@@ -98,6 +107,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 
 ### T-U
 * **Thing (Ting):** Antik Germen kabilelerinin hukuki kararlar aldığı, savaş ve barışı oyladığı açık hava halk meclisi.
+* **Überalterung:** Alman toplumunun düşük doğum oranları ve uzayan yaşam süresi nedeniyle karşılaştığı aşırı yaşlanma demografik krizi.
 * **Übermensch:** Friedrich Nietzsche'nin geliştirdiği; sürü ahlakını ve geleneksel tabuları aşarak kendi değerlerini yaratan "Üstinsan" kavramı.
 * **Urgermanisch:** Hint-Avrupa dil ailesinden ayrılan ve tüm modern Germen dillerinin atası olan Proto-Germen dili.
 
@@ -106,9 +116,11 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Verfassungspatriotismus:** Jürgen Habermas'ın "Anayasal Yurtseverlik" kavramı; etnik köken veya kan bağı yerine demokratik anayasal ilkelere bağlılık.
 * **Vorsprung durch Technik:** "Teknoloji ile Bir Adım Önde". Alman mühendisliğinin inovasyon ve kalite mottosu.
 * **Wandel durch Annäherung:** Willy Brandt ve Egon Bahr'ın Doğu Bloku ile diyaloğu savunan "Yakınlaşma Yoluyla Değişim" doktrini.
+* **Wandel durch Handel:** 1990–2022 arasında Rusya ile ticari ve enerji bağları kurarak barış sağlama teorisi (*Ticaret Yoluyla Değişim*).
 * **Weimar Klasiği:** Goethe ve Schiller'in Weimar'da Antik Yunan hümanizmi ve Aydınlanma idealleriyle kurdukları edebi zirve dönemi.
 * **Weltanschauung:** Dünya Görüşü; bireyin veya toplumun evreni, tarihi ve varoluşu anlamlandırma çerçevesi.
 * **Weltpolitik:** II. Wilhelm'in 1890 sonrası Bismarck'ın denge politikasını terk ederek deniz aşırı koloniler ve donanma gücüyle dünya liderliği arayışı.
+* **Westbindung:** Konrad Adenauer'in Batı Almanya'yı NATO, AET ve Batı demokrasilerine geri dönülemez şekilde bağlama stratejisi.
 * **Wirtschaftswunder:** II. Dünya Savaşı sonrasında Batı Almanya'da gerçekleşen "Ekonomik Mucize".
 
 ### Z

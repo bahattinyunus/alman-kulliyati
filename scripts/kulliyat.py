@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """
 Alman Külliyatı - CLI & Yönetim Aracı
-Külliyat içi arama, istatistik analizi, interaktif bilgi testi (quiz)
-ve tüm metinleri tek parça birleşik dokümana derleme desteği sunar.
+Külliyat içi arama, istatistik analizi, interaktif bilgi testi (quiz),
+öğrenme kartları (flashcards), terminal doküman okuyucu ve e-kitap derleyici.
 """
 
 import os
@@ -11,6 +11,7 @@ import sys
 import re
 import argparse
 import random
+import json
 from pathlib import Path
 
 # Windows console encoding fix
@@ -67,11 +68,22 @@ QUIZ_QUESTIONS = [
         "explanation": "Gesamtkunstwerk; müzik, dram, şiir ve sahne sanatlarının tek eserde kaynaşmasıdır."
     },
     {
-        "question": "Havadaki azottan sentetik amonyak üreterek hem tarım gübresi devrimini hem de harp kimyasını başlatan süreç kimlerin adını taşır?",
-        "options": ["A) Planck-Heisenberg", "B) Haber-Bosch", "C) Liebig-Virchow", "D) Benz-Daimler"],
-        "answer": "B",
-        "explanation": "Fritz Haber ve Carl Bosch, amonyak sentezleyerek modern tarım ve kimya sanayisini kurmuştur."
+        "question": "7 Aralık 1970'te Varşova Gettosu Anıtı önünde diz çökerek af dileyen ve Ostpolitik'i başlatan Şansölye kimdir?",
+        "options": ["A) Konrad Adenauer", "B) Helmut Schmidt", "C) Willy Brandt", "D) Helmut Kohl"],
+        "answer": "C",
+        "explanation": "Willy Brandt'ın Kniefall von Warschau eylemi 1971 Nobel Barış Ödülü'nü getirmiştir."
     }
+]
+
+FLASHCARDS = [
+    {"term": "Auftragstaktik", "ipa": "[ˈaʊ̯fˌtʁaːks.takˌtiːk]", "tr": "Görev Odaklı Komuta", "desc": "Hedefin üst komutanca belirlendiği, yöntemin ise sahadaki subayın inisiyatifine bırakıldığı Prusya harp doktrini."},
+    {"term": "Streitbare Demokratie", "ipa": "[ˈʃtʁaɪ̯tbaːʁə demo.kʁaˈtiː]", "tr": "Savunan / Militan Demokrasi", "desc": "Demokrasiyi ortadan kaldırmak isteyen totaliter odaklara karşı özgürlük tanımayan Grundgesetz ilkesi."},
+    {"term": "Soziale Marktwirtschaft", "ipa": "[zoˈtsi̯aːlə ˈmaʁktˌvɪʁtʃaft]", "tr": "Sosyal Piyasa Ekonomisi", "desc": "Piyasa rekabeti ile sosyal adaleti dengeleyen Ordoliberalizm kökenli Alman ekonomi modeli."},
+    {"term": "Gesamtkunstwerk", "ipa": "[ɡəˈzamtˌkʊnstvɛʁk]", "tr": "Bütünsel Sanat Eseri", "desc": "Wagner'in müziği, şiiri, dramı ve sahne sanatlarını birleştiren opera kuramı."},
+    {"term": "Sonderweg", "ipa": "[ˈzɔndɐˌveːk]", "tr": "Özel Yol Tezi", "desc": "Almanya'nın burjuva devrimi olmaksızın feodal aristokrasi vesayetinde modernleştiği tezi."},
+    {"term": "Mittelstand", "ipa": "[ˈmɪtl̩ˌʃtant]", "tr": "Gizli Şampiyonlar (KOBİ)", "desc": "Alman sanayisinin omurgası olan, küresel niş pazarlarda dünya lideri aile KOBİ'leri."},
+    {"term": "Ostpolitik", "ipa": "[ˈɔstpoliˌtiːk]", "tr": "Yeni Doğu Politikası", "desc": "Willy Brandt'ın Soğuk Savaş'ta Doğu Bloku ile diyaloğu başlatan 'Yakınlaşma Yoluyla Değişim' doktrini."},
+    {"term": "Mauer im Kopf", "ipa": "[ˈmaʊ̯ɐ ɪm kɔp͡f]", "tr": "Kafalardaki Duvar", "desc": "1990 birleşmesi sonrasında Doğu ve Batı Almanlar arasındaki süregelen zihinsel bariyer."}
 ]
 
 def search_corpus(query: str):
@@ -136,18 +148,18 @@ def show_stats():
         
         doc_data.append((md_file.relative_to(ROOT_DIR), len(lines), words, reading_time_min))
         
-    print(f"{'DOKÜMAN':<48} | {'SATIR':>6} | {'KELİME':>7} | {'OKUMA SÜRESİ':>12}")
-    print("-" * 75)
+    print(f"{'DOKÜMAN':<50} | {'SATIR':>6} | {'KELİME':>7} | {'OKUMA SÜRESİ':>12}")
+    print("-" * 80)
     for path, lines, words, rtime in doc_data:
-        print(f"{str(path):<48} | {lines:>6} | {words:>7} | ~{rtime:>2} dakika")
+        print(f"{str(path):<50} | {lines:>6} | {words:>7} | ~{rtime:>2} dakika")
         
-    print("=" * 75)
+    print("=" * 80)
     print(f"Toplam Doküman Sayısı : {len(doc_data)} dosya")
     print(f"Toplam Satır Sayısı    : {total_lines:,} satır")
     print(f"Toplam Kelime Sayısı   : {total_words:,} kelime")
     print(f"Toplam Karakter Sayısı : {total_chars:,} karakter")
     print(f"Tahmini Külliyat Okuma : ~{round(total_words / 200)} dakika (~{round(total_words / 200 / 60, 1)} saat)")
-    print("=" * 75 + "\n")
+    print("=" * 80 + "\n")
 
 def run_quiz():
     print("\n[QUIZ] ALMAN KÜLLİYATI - İNTERAKTİF BİLGİ YARIŞMASI")
@@ -187,11 +199,53 @@ def run_quiz():
     else:
         print("Külliyat dokümanlarını inceleyerek bilginizi pekiştirebilirsiniz.\n")
 
+def run_flashcards():
+    print("\n[FLASHCARDS] ALMAN KÜLLİYATI ÖĞRENME KARTLARI")
+    print("=" * 70)
+    print("Kartın arka yüzünü görmek için Enter'a basın. Sonraki karta geçmek için tekrar Enter'a basın.")
+    print("Çıkmak için 'q' yazabilirsiniz.\n")
+    
+    cards = list(FLASHCARDS)
+    random.shuffle(cards)
+    
+    for i, card in enumerate(cards, 1):
+        print(f"--- KART {i}/{len(cards)} ---")
+        print(f"Almanca Terim : {card['term']}")
+        print(f"Telaffuz (IPA): {card['ipa']}")
+        cmd = input("\n[Anlamı görmek için Enter]").strip().lower()
+        if cmd == 'q':
+            break
+        print(f"Türkçe Karşılık : {card['tr']}")
+        print(f"Açıklama        : {card['desc']}")
+        print("-" * 70)
+        cmd2 = input("[Sonraki kart için Enter]").strip().lower()
+        if cmd2 == 'q':
+            break
+        print()
+
+def read_document(query: str):
+    matched_file = None
+    for md_file in ROOT_DIR.glob("**/*.md"):
+        if ".git" in md_file.parts or md_file.name == "alman_kulliyati_tum_metinler.md":
+            continue
+        if query.lower() in md_file.stem.lower():
+            matched_file = md_file
+            break
+            
+    if not matched_file:
+        print(f"❌ '{query}' ile eşleşen bir monografi bulunamadı.")
+        return
+        
+    print(f"\n📖 [OKUYUCU] {matched_file.name}\n" + "=" * 70 + "\n")
+    try:
+        with open(matched_file, "r", encoding="utf-8") as f:
+            print(f.read())
+    except Exception as e:
+        print(f"Okuma hatası: {e}")
+    print("\n" + "=" * 70 + "\n")
+
 def sanitize_links_for_dossier(content: str) -> str:
-    # Convert relative file markdown links to internal anchor links or keep text
-    # e.g. [Teutoburg Ormanı](teutoburg_ormani.md) -> **Teutoburg Ormanı**
     content = re.sub(r'\[([^\]]+)\]\((?:\.\.\/|[a-zA-Z0-9_\-\/]+\/)?([a-zA-Z0-9_\-]+)\.md(?:#[^)]*)?\)', r'**\1**', content)
-    # Remove HTML image tags that use relative paths
     content = re.sub(r'<p align="center">[\s\S]*?<\/p>', '', content)
     return content
 
@@ -207,11 +261,14 @@ def export_dossier(output_path: Path):
         ("Kültür, Müzik ve Edebiyat", DOCS_DIR / "06_kultur_ve_sanat"),
         ("Bilim, Teknoloji ve Ağır Sanayi", DOCS_DIR / "07_bilim_teknoloji_ve_sanayi"),
         ("Hukuk, Devlet ve Ekonomi", DOCS_DIR / "08_hukuk_devlet_ve_ekonomi"),
+        ("Jeopolitik ve Dış Politika", DOCS_DIR / "09_jeopolitik_ve_dis_politika"),
+        ("Mitoloji ve Folklor", DOCS_DIR / "10_mitoloji_ve_folklor"),
+        ("Sosyoloji ve Toplum Yapısı", DOCS_DIR / "11_sosyoloji_ve_zihniyet_analizi"),
     ]
     
     dossier_content = []
     dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni\n\n")
-    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe ve Askeri Doktrinlere Kapsamlı Başvuru Eseri*\n\n")
+    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik ve Askeri Doktrinlere Kapsamlı Başvuru Eseri*\n\n")
     dossier_content.append("---\n\n## İçindekiler\n\n")
     
     collected_files = []
@@ -256,6 +313,8 @@ def main():
     parser.add_argument("-s", "--search", type=str, help="Külliyat içerisinde tam metin arama yap")
     parser.add_argument("--stats", action="store_true", help="Külliyat hacim ve istatistik analizi")
     parser.add_argument("-q", "--quiz", action="store_true", help="İnteraktif bilgi yarışmasını başlat")
+    parser.add_argument("-f", "--flashcards", action="store_true", help="Terminal öğrenme kartları (flashcards) modunu başlat")
+    parser.add_argument("-r", "--read", type=str, help="Belirtilen monografiyi terminalde oku")
     parser.add_argument("-e", "--export", nargs="?", const=str(DOCS_DIR / "alman_kulliyati_tum_metinler.md"), help="Tüm külliyatı tek bir Markdown dosyasına derle")
     
     args = parser.parse_args()
@@ -266,6 +325,10 @@ def main():
         show_stats()
     elif args.quiz:
         run_quiz()
+    elif args.flashcards:
+        run_flashcards()
+    elif args.read:
+        read_document(args.read)
     elif args.export:
         export_dossier(Path(args.export))
     else:
