@@ -28,6 +28,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Bundesrat:** 16 federal eyalet hükümetlerinin temsilcilerinden oluşan Federal Konsey (Alman Parlamentosu'nun üst kanadı).
 * **Bundestag:** Doğrudan halk oyuyla seçilen Federal Meclis (Alman Parlamentosu'nun alt kanadı).
 * **Bundesverfassungsgericht (BVerfG):** Karlsruhe'de bulunan, anayasal düzenin ve temel hakların en üst koruyucusu olan Federal Anayasa Mahkemesi.
+* **Bürgerliches Gesetzbuch (BGB):** 1 Ocak 1900'de yürürlüğe giren, pandekt hukuk teorisine dayanan ve dünyadaki medeni kanunları derinden etkileyen Alman Medeni Kanunu.
 
 ### C-D
 * **Clausewitz Doktrini:** Carl von Clausewitz'in *"Savaş, politikanın başka araçlarla sürdürülmesidir"* (*Der Krieg ist eine bloße Fortsetzung der Politik mit anderen Mitteln*) ilkesi.
@@ -59,6 +60,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Historikerstreit:** 1986–1989 yılları arasında Ernst Nolte ile Jürgen Habermas arasında patlak veren, Holokost'un tekilliği üzerine ünlü "Tarihçiler Kavgası".
 * **Hochdeutsch:** Martin Luther'in İncil çevirisiyle standartlaşan Ortak/Yüksek Almanca.
 * **Industrie 4.0:** Siber-fiziksel sistemler, akıllı fabrikalar ve IoT'nin imalat sanayisine entegrasyonunu tanımlayan Alman stratejisi.
+* **Innere Führung:** Federal Ordu'nun (Bundeswehr) "Üniformalı Yurttaş" ve vicdani sorumluluk temelli anayasal liderlik doktrini.
 
 ### J-K
 * **Junker:** Prusya'nın doğu eyaletlerinde (Ostelbien) devasa toprakları olan, orduyu ve yüksek bürokrasiyi kontrol eden aristokratik feodal toprak sahipleri sınıfı.
@@ -67,9 +69,11 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Kleindeutsche Lösung:** "Küçük Almanya Çözümü". Avusturya'nın hariç tutulduğu, Prusya liderliğinde birleşme modeli (1871'de gerçekleşen model).
 * **Kleinstaaterei:** 1871 öncesi Almanya'sında yüzlerce bağımsız prenslik, dükalık ve şehir devletinden oluşan aşırı parçalı siyasal yapı.
 * **Kniefall von Warschau:** 7 Aralık 1970'te Şansölye Willy Brandt'ın Varşova Gettosu Anıtı önünde diz çökerek af dilemesi.
+* **Kulturindustrie:** Frankfurt Okulu'nun (Adorno & Horkheimer) kitle iletişim araçlarıyla üretilen standartlaştırılmış popüler kültürü tanımlamak için kullandığı "Kültür Endüstrisi" kavramı.
 * **Kulturkampf:** Bismarck'ın 1870'lerde Katolik Kilisesi'nin siyasal etkisini kırmak ve devleti laikleştirmek için yürüttüğü "Kültür Mücadelesi".
 
 ### L-M
+* **Länderfinanzausgleich:** Zengin eyaletlerin daha az gelirli eyaletlere kaynak aktararak yaşam standartlarını dengelediği anayasal mali dayanışma sistemi.
 * **Lebensraum:** "Hayat Alanı". Nazi Almanyası'nın Doğu Avrupa ve Rusya topraklarını ele geçirip Alman kolonizasyonuna açmayı hedefleyen emperyalist yayılma dogması.
 * **Leitkultur:** "Öncü Kültür". Göçmenlerin uyum sağlaması beklenen temel demokratik, anayasal ve toplumsal değerler bütünü.
 * **Leitmotif:** Richard Wagner'in bir karaktere, duyguya veya nesneye bağladığı karakteristik melodik müzik motifi.
@@ -104,6 +108,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Sonderweg:** "Özel Yol Tezi". Almanya'nın Batı tipi demokratik burjuva devrimi yaşamayarak feodal-otokratik bir yoldan modernleştiğini savunan tarih tezi.
 * **Streitbare Demokratie:** "Savunan / Militan Demokrasi". Demokrasinin, kendisini ortadan kaldırmaya çalışan kişi ve partilere karşı özgürlük tanımama ve kapatma hakkı.
 * **Sturm und Drang:** "Fırtına ve Coşku". 18. yüzyıl sonunda rasyonalizme karşı coşkuyu, bireysel dehayı ve doğayı öne çıkaran edebiyat akımı.
+* **Subsidiaritätsprinzip:** Subsidiarite (Hizmette Yerellik) İlkesi; kararların yurttaşa en yakın idari birim (belediye, eyalet) tarafından alınması prensibi.
 
 ### T-U
 * **Thing (Ting):** Antik Germen kabilelerinin hukuki kararlar aldığı, savaş ve barışı oyladığı açık hava halk meclisi.
@@ -114,6 +119,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 ### V-W
 * **Vergangenheitsbewältigung:** "Geçmişle Yüzleşme ve Hesaplaşma". Almanya'nın Nasyonal Sosyalizm ve Holokost suçlarıyla yüzleşmek için yürüttüğü ahlaki, pedagojik ve toplumsal süreç.
 * **Verfassungspatriotismus:** Jürgen Habermas'ın "Anayasal Yurtseverlik" kavramı; etnik köken veya kan bağı yerine demokratik anayasal ilkelere bağlılık.
+* **Verfremdungseffekt (V-Effekt):** Bertolt Brecht'in Epik Tiyatro'da seyircinin illüzyona kapılmasını engelleyip rasyonel düşünmesini sağlayan "Yabancılaştırma Efekti".
 * **Vorsprung durch Technik:** "Teknoloji ile Bir Adım Önde". Alman mühendisliğinin inovasyon ve kalite mottosu.
 * **Wandel durch Annäherung:** Willy Brandt ve Egon Bahr'ın Doğu Bloku ile diyaloğu savunan "Yakınlaşma Yoluyla Değişim" doktrini.
 * **Wandel durch Handel:** 1990–2022 arasında Rusya ile ticari ve enerji bağları kurarak barış sağlama teorisi (*Ticaret Yoluyla Değişim*).

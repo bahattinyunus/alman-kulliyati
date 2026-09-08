@@ -84,3 +84,24 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 * **Bassam Tibi:** *Europa ohne Identität: Leitkultur oder Wertebeliebigkeit*, Siedler Verlag, 1998.
 * **Faruk Şen:** *Almanya'da Türkler: Göçün 50 Yılı*, Say Yayınları.
 * **Hermann Simon:** *Hidden Champions: Lessons from 500 of the World's Best Unknown Companies*, Harvard Business School Press.
+
+---
+
+## 7. Eleştirel Teori, Weimar Kültürü, Sinema ve Epik Tiyatro
+
+* **Max Horkheimer & Theodor W. Adorno:** *Dialektik der Aufklärung (Aydınlanmanın Diyalektiği)*, 1947.
+* **Jürgen Habermas:** *Theorie des kommunikativen Handelns (İletişimsel Eylem Kuramı)*, Suhrkamp, 1981.
+* **Walter Benjamin:** *Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit*, 1936.
+* **Siegfried Kracauer:** *From Caligari to Hitler: A Psychological History of the German Film*, Princeton University Press, 1947.
+* **Bertolt Brecht:** *Schriften zum Theater*, Suhrkamp Verlag, 1957.
+* **Peter Gay:** *Weimar Culture: The Outsider as Insider*, W. W. Norton, 1968.
+
+---
+
+## 8. Havacılık, Teknoloji Tarihi ve Federal Yapı
+
+* **Michael J. Neufeld:** *The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era*, The Free Press, 1995.
+* **Wernher von Braun & Frederick I. Ordway:** *History of Rocketry & Space Travel*, Thomas Y. Crowell, 1966.
+* **Arthur B. Gunlicks:** *The Länder and German Federalism*, Manchester University Press, 2003.
+* **Arthur Benz:** *Kooperativer Föderalismus in Deutschland*, Springer VS, 2020.
+

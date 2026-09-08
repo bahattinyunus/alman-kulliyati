@@ -623,19 +623,19 @@
 
   <header class="hero">
     <div class="hero-badges">
-      <span class="badge">📖 27 Kapsamlı Monografi</span>
-      <span class="badge">🏛️ Felsefe, Tarih & Sanayi</span>
-      <span class="badge">🌐 İnteraktif Bilgi Ağı</span>
-      <span class="badge">⚖️ Hukuk, Jeopolitik & Kültür</span>
+      <span class="badge">📖 32 Kapsamlı Monografi</span>
+      <span class="badge">🏛️ 12 Tematik Modül</span>
+      <span class="badge">🌐 İnteraktif Bilgi & Kavram Ağı</span>
+      <span class="badge">⚖️ Hukuk, Havacılık, Sinema & Federalizm</span>
     </div>
     <h1 class="hero-title">ALMAN KÜLLİYATI</h1>
     <p class="hero-subtitle">
-      Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, müzik, hukuk, jeopolitik ve 20. yüzyılın en büyük kırılmalarına uzanan açık kaynaklı dijital ansiklopedi.
+      Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, müzik, hukuk, jeopolitik, sinema ve federal yapıya uzanan açık kaynaklı dijital ansiklopedi.
     </p>
 
     <div class="search-container">
       <span class="search-icon">🔍</span>
-      <input type="text" id="globalSearch" class="search-input" placeholder="Külliyatta ara (Örn: Bismarck, Kant, Wagner, Ordoliberalizm, Ostpolitik, Mitoloji)..." oninput="handleSearch()">
+      <input type="text" id="globalSearch" class="search-input" placeholder="Külliyatta ara (Örn: Bismarck, Kant, Adorno, Brecht, Lilienthal, Federalizm, Zeitenwende)..." oninput="handleSearch()">
     </div>
   </header>
 
@@ -653,18 +653,19 @@
     <!-- TAB 1: MODÜLLER -->
     <section id="sec-moduller">
       <div class="cat-filters" id="catFilters">
-        <button class="cat-btn active" onclick="filterCategory('all', this)">Tümü (27)</button>
+        <button class="cat-btn active" onclick="filterCategory('all', this)">Tümü (32)</button>
         <button class="cat-btn" onclick="filterCategory('Antik', this)">01. Antik & Orta Çağ</button>
         <button class="cat-btn" onclick="filterCategory('Prusya', this)">02. Prusya & II. Reich</button>
         <button class="cat-btn" onclick="filterCategory('20. Yüzyıl', this)">03. 20. Yüzyıl & Savaş</button>
         <button class="cat-btn" onclick="filterCategory('Halklar', this)">04. Halklar & Dil</button>
         <button class="cat-btn" onclick="filterCategory('Felsefe', this)">05. Felsefe & Zihniyet</button>
-        <button class="cat-btn" onclick="filterCategory('Kültür', this)">06. Kültür & Müzik</button>
-        <button class="cat-btn" onclick="filterCategory('Bilim', this)">07. Bilim & Sanayi</button>
+        <button class="cat-btn" onclick="filterCategory('Kültür', this)">06. Kültür & Sinema</button>
+        <button class="cat-btn" onclick="filterCategory('Bilim', this)">07. Bilim & Havacılık</button>
         <button class="cat-btn" onclick="filterCategory('Hukuk', this)">08. Hukuk & Ekonomi</button>
-        <button class="cat-btn" onclick="filterCategory('Jeopolitik', this)">09. Jeopolitik & AB</button>
+        <button class="cat-btn" onclick="filterCategory('Jeopolitik', this)">09. Jeopolitik & NATO</button>
         <button class="cat-btn" onclick="filterCategory('Mitoloji', this)">10. Mitoloji & Folklor</button>
         <button class="cat-btn" onclick="filterCategory('Sosyoloji', this)">11. Toplum & Göç</button>
+        <button class="cat-btn" onclick="filterCategory('Federalizm', this)">12. Coğrafya & Eyaletler</button>
       </div>
       <div class="modules-grid" id="modulesContainer">
         <!-- Javascript renders doc cards -->
@@ -785,18 +786,23 @@
       { cat: "04. Halklar & Dil", title: "Felemenk ve İskandinav İlişkisi", desc: "Hollandaca, Flamanca, Afrikaans ve Eski Nors dilleriyle akrabalık bağları.", file: "docs/04_germen_halklari_ve_dil/felemenk_ve_iskandinav_iliskisi.md", time: "6 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Kant, Hegel ve Alman İdealizmi", desc: "Saf Aklın Eleştirisi, Kategorik Buyruk, Geist ve Hegelci diyalektik motor.", file: "docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md", time: "8 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Nietzsche ve Varoluşçuluk", desc: "Böyle Buyurdu Zerdüşt, Üstinsan, Güç İstenci ve Schopenhauer karamsarlığı.", file: "docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md", time: "8 dk" },
+      { cat: "05. Felsefe & Zihniyet", title: "Frankfurt Okulu ve Eleştirel Teori", desc: "Horkheimer, Adorno, Aydınlanmanın Diyalektiği, Kültür Endüstrisi ve Habermas.", file: "docs/05_felsefe_sanat_ve_sanayi/frankfurt_okulu_ve_elestirel_teori.md", time: "8 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Bauhaus Tasarım Devrimi", desc: "Walter Gropius, Mies van der Rohe, işlevsellik ve modern mimarinin doğuşu.", file: "docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md", time: "7 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Mittelstand ve DIN Standartları", desc: "Gizli Şampiyonlar (Hidden Champions), Dual Ausbildung ve mühendislik disiplini.", file: "docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md", time: "7 dk" },
-      { cat: "06. Kültür & Müzik", title: "Alman Klasik Müziği ve Opera", desc: "Bach'ın polifonisi, Beethoven'ın kahramanlığı ve Wagner'in Gesamtkunstwerk'i.", file: "docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md", time: "8 dk" },
-      { cat: "06. Kültür & Müzik", title: "Alman Edebiyatı ve Tiyatrosu", desc: "Goethe (Faust), Schiller, Heinrich Heine, Thomas Mann, Kafka ve Brecht.", file: "docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md", time: "8 dk" },
-      { cat: "07. Bilim & Sanayi", title: "Alman Bilim Devrimi & Humboldt Modeli", desc: "Kuantum fiziği (Planck, Heisenberg), İzafiyet (Einstein) ve Haber-Bosch süreci.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md", time: "8 dk" },
-      { cat: "07. Bilim & Sanayi", title: "Alman Otomotiv ve Ağır Sanayi", desc: "Karl Benz, Gottlieb Daimler, Diesel motoru, Krupp, Siemens ve Ruhr havzası.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_otomotiv_ve_agir_sanayi_tarihi.md", time: "8 dk" },
+      { cat: "06. Kültür & Sinema", title: "Alman Klasik Müziği ve Opera", desc: "Bach'ın polifonisi, Beethoven'ın kahramanlığı ve Wagner'in Gesamtkunstwerk'i.", file: "docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md", time: "8 dk" },
+      { cat: "06. Kültür & Sinema", title: "Alman Edebiyatı ve Tiyatrosu", desc: "Goethe (Faust), Schiller, Heinrich Heine, Thomas Mann ve Franz Kafka.", file: "docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md", time: "8 dk" },
+      { cat: "06. Kültür & Sinema", title: "Weimar Dışavurumcu Sineması & Epik Tiyatro", desc: "Caligari, Metropolis, Nosferatu, Bertolt Brecht ve Yabancılaştırma Efekti (V-Effekt).", file: "docs/06_kultur_ve_sanat/alman_disavurumcu_sinemasi_ve_tiyatrosu.md", time: "8 dk" },
+      { cat: "07. Bilim & Havacılık", title: "Alman Bilim Devrimi & Humboldt Modeli", desc: "Kuantum fiziği (Planck, Heisenberg), İzafiyet (Einstein) ve Haber-Bosch süreci.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md", time: "8 dk" },
+      { cat: "07. Bilim & Havacılık", title: "Alman Otomotiv ve Ağır Sanayi", desc: "Karl Benz, Gottlieb Daimler, Diesel motoru, Krupp, Siemens ve Ruhr havzası.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_otomotiv_ve_agir_sanayi_tarihi.md", time: "8 dk" },
+      { cat: "07. Bilim & Havacılık", title: "Alman Havacılık ve Roket Mühendisliği", desc: "Otto Lilienthal, Zeppelin, Me 262 Jet, Peenemünde V-2 ve Apollo Saturn V mirası.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_havacilik_ve_roket_muhendisligi.md", time: "8 dk" },
       { cat: "08. Hukuk & Ekonomi", title: "Sosyal Piyasa Ekonomisi & Ordoliberalizm", desc: "Ludwig Erhard, Walter Eucken, Wirtschaftswunder ve Mitbestimmung (Ortak Yönetim).", file: "docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md", time: "8 dk" },
       { cat: "08. Hukuk & Ekonomi", title: "Grundgesetz ve Hukuk Devleti", desc: "İnsan onuru dokunulmazlığı, Savunan Demokrasi ve Federal Anayasa Mahkemesi.", file: "docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md", time: "7 dk" },
-      { cat: "09. Jeopolitik & AB", title: "Almanya, Avrupa Birliği ve İsteksiz Hegemonya", desc: "AKÇT'den Euro krizine, Élysée Antlaşması ve Franko-Alman liderlik dinamiği.", file: "docs/09_jeopolitik_ve_dis_politika/almanya_avrupa_birligi_ve_hegemonya.md", time: "8 dk" },
-      { cat: "09. Jeopolitik & AB", title: "Ostpolitik ve Doğu Avrupa Stratejisi", desc: "Willy Brandt'ın Varşova Diz Çöküşü, Wandel durch Annäherung ve Zeitenwende kırılması.", file: "docs/09_jeopolitik_ve_dis_politika/ostpolitik_ve_dogu_avrupa_stratejisi.md", time: "8 dk" },
+      { cat: "09. Jeopolitik & NATO", title: "Almanya, Avrupa Birliği ve İsteksiz Hegemonya", desc: "AKÇT'den Euro krizine, Élysée Antlaşması ve Franko-Alman liderlik dinamiği.", file: "docs/09_jeopolitik_ve_dis_politika/almanya_avrupa_birligi_ve_hegemonya.md", time: "8 dk" },
+      { cat: "09. Jeopolitik & NATO", title: "Ostpolitik ve Doğu Avrupa Stratejisi", desc: "Willy Brandt'ın Varşova Diz Çöküşü, Wandel durch Annäherung ve Doğu diplomasisi.", file: "docs/09_jeopolitik_ve_dis_politika/ostpolitik_ve_dogu_avrupa_stratejisi.md", time: "8 dk" },
+      { cat: "09. Jeopolitik & NATO", title: "Transatlantik İttifakı, NATO & Savunma", desc: "Fulda Boşluğu, Innere Führung, 2+4 silahsızlanması ve 2022 Zeitenwende devrimi.", file: "docs/09_jeopolitik_ve_dis_politika/transatlantik_ve_nato_guvenlik_mimarisi.md", time: "8 dk" },
       { cat: "10. Mitoloji & Folklor", title: "Germen Mitolojisi ve Grimm Masalları", desc: "Wotan, Donar, Nibelungenlied trajedisi, Siegfried ve halk masallarının bilinçdışı hafızası.", file: "docs/10_mitoloji_ve_folklor/germen_mitolojisi_ve_folklor_gelenegi.md", time: "8 dk" },
-      { cat: "11. Toplum & Göç", title: "Alman Toplum Yapısı ve Göç Dinamikleri", desc: "1961 Türk işgücü anlaşması, Gastarbeiter mirası, Kafalardaki Duvar ve Leitkultur.", file: "docs/11_sosyoloji_ve_zihniyet_analizi/alman_toplum_yapisi_ve_goc_dinamikleri.md", time: "8 dk" }
+      { cat: "11. Toplum & Göç", title: "Alman Toplum Yapısı ve Göç Dinamikleri", desc: "1961 Türk işgücü anlaşması, Gastarbeiter mirası, Kafalardaki Duvar ve Leitkultur.", file: "docs/11_sosyoloji_ve_zihniyet_analizi/alman_toplum_yapisi_ve_goc_dinamikleri.md", time: "8 dk" },
+      { cat: "12. Coğrafya & Eyaletler", title: "Almanya'nın 16 Eyaleti ve Federalizm", desc: "Freistaat statüleri, Hansa şehirleri, Bundesrat mekanizması ve mali denge sistemi.", file: "docs/12_cografya_ve_federal_yapi/16_eyalet_ve_bolgesel_farkliliklar.md", time: "8 dk" }
     ];
 
     const TIMELINE_DATA = [
@@ -806,12 +812,16 @@
       { year: "1648", title: "Vestfalya Barışı", desc: "Otuz Yıl Savaşları bitti; egemen ulus-devletler düzeni doğdu." },
       { year: "1871", title: "II. Reich'ın İlanı", desc: "Bismarck önderliğinde Versay Aynalı Salonu'nda Almanya birleşti." },
       { year: "1886", title: "İlk Otomobil Patenti", desc: "Karl Benz Mannheim'da benzinli motorlu arabasını tescilledi." },
+      { year: "1900", title: "BGB Yürürlüğe Girdi", desc: "Alman Medeni Kanunu yürürlüğe girdi; kıta hukuku standartlaştı." },
       { year: "1919", title: "Weimar Cumhuriyeti & Bauhaus", desc: "İlk demokrasi tecrübesi ve modern tasarım devrimi başladı." },
+      { year: "1927", title: "Metropolis & Dışavurumculuk", desc: "Fritz Lang'ın sinema başyapıtı bilimkurgunun temelini attı." },
+      { year: "1942", title: "V-2 Uzay Sınırını Aştı", desc: "Peenemünde'de ilk balistik füze uzay irtifasına erişti." },
       { year: "1949", title: "Grundgesetz ve İki Almanya", desc: "Bonn'da Temel Yasa ilan edildi; BRD ve DDR kuruldu." },
+      { year: "1955", title: "Bundeswehr & NATO Katılımı", desc: "Batı Almanya NATO'ya girdi; Innere Führung liderlik doktrini kabul edildi." },
       { year: "1963", title: "Élysée Antlaşması", desc: "Adenauer ve De Gaulle tarihi Franko-Alman barışını mühürledi." },
       { year: "1970", title: "Willy Brandt'ın Diz Çöküşü", desc: "Varşova'da af dileme ve Ostpolitik yumuşama diplomasisinin zirvesi." },
       { year: "1989", title: "Berlin Duvarı'nın Yıkılışı", desc: "9 Kasım gecesi Doğu ve Batı Berlinliler duvarı aştı." },
-      { year: "1990", title: "Yeniden Birleşme (3 Ekim)", desc: "2+4 Antlaşması ile tek ve egemen Federal Almanya kuruldu." },
+      { year: "1990", title: "Yeniden Birleşme (3 Ekim)", desc: "2+4 Antlaşması ile 16 eyaletli tek ve egemen Federal Almanya kuruldu." },
       { year: "2022", title: "Zeitenwende İlanı", desc: "Ukrayna savaşı sonrası güvenlik, enerji ve savunmada köklü doktrin değişimi." }
     ];
 
@@ -819,13 +829,18 @@
       { cat: "Askeri Doktrin", term: "Auftragstaktik", phonetic: "[ˈaʊ̯fˌtʁaːks.takˌtiːk]", title: "Görev Odaklı Komuta", desc: "Prusya-Alman ordu geleneğinde hedefin üst komutanlıkça verilip, yöntemin sahadaki subayın tam inisiyatifine bırakıldığı esnek liderlik doktrini." },
       { cat: "Hukuk & Anayasa", term: "Streitbare Demokratie", phonetic: "[ˈʃtʁaɪ̯tbaːʁə demo.kʁaˈtiː]", title: "Savunan / Militan Demokrasi", desc: "Demokrasinin kendisini içeriden yok etmek isteyen faşist veya totaliter düşmanlarına karşı hoşgörüsüz olma ve kapatma hakkı." },
       { cat: "İktisat & Sanayi", term: "Soziale Marktwirtschaft", phonetic: "[zoˈtsi̯aːlə ˈmaʁktˌvɪʁtʃaft]", title: "Sosyal Piyasa Ekonomisi", desc: "Walter Eucken ve Ludwig Erhard'ın serbest piyasa rekabetini güçlü bir sosyal refah devleti ağıyla dengeleyen Alman ekonomi modeli." },
+      { cat: "Felsefe & Eleştiri", term: "Kulturindustrie", phonetic: "[kʊlˈtuːɐ̯.ɪndʊsˌtʁiː]", title: "Kültür Endüstrisi", desc: "Frankfurt Okulu'nun (Adorno & Horkheimer) kitleleri pasif tüketicilere indirgeyen metalaşmış popüler kültürü tanımlama kavramı." },
+      { cat: "Tiyatro & Sinema", term: "Verfremdungseffekt", phonetic: "[fɛɐ̯ˈfʁɛmdʊŋs.ʔɛˌfɛkt]", title: "Yabancılaştırma Efekti", desc: "Bertolt Brecht'in Epik Tiyatro'da seyircinin illüzyona kapılmasını önleyip rasyonel ve eleştirel düşünmesini sağlayan yöntemi." },
+      { cat: "Askeri Etik", term: "Innere Führung", phonetic: "[ˈɪnəʁə ˈfyːʁʊŋ]", title: "İçsel Liderlik", desc: "Bundeswehr'in askeri körü körüne emre itaat eden bir nesne değil, anayasa bilincine sahip 'üniformalı yurttaş' gören doktrini." },
+      { cat: "Federal Hukuk", term: "Länderfinanzausgleich", phonetic: "[ˈlɛndɐ.fiˌnants.aʊ̯sˌɡlaɪ̯ç]", title: "Eyaletler Arası Mali Dengeleme", desc: "Zengin sanayi eyaletlerinin daha düşük gelirli eyaletlere kaynak aktararak yaşam koşullarını eşitlediği anayasal dayanışma sistemi." },
       { cat: "Opera & Estetik", term: "Gesamtkunstwerk", phonetic: "[ɡəˈzamtˌkʊnstvɛʁk]", title: "Bütünsel Sanat Eseri", desc: "Richard Wagner'in müzik, dram, şiir, tiyatro ve mitolojiyi tek bir organik başyapıtta birleştirdiği sanat kuramı." },
       { cat: "Tarihyazımı", term: "Sonderweg", phonetic: "[ˈzɔndɐˌveːk]", title: "Özel Yol Tezi", desc: "Almanya'nın Batı tipi demokratik burjuva devrimi yerine otokratik Junker aristokrasisi vesayetinde sanayileşerek Nazizme sapan yolu." },
       { cat: "Sosyoloji", term: "Verfassungspatriotismus", phonetic: "[fɛɐ̯ˈfasʊŋs.patʁi.oˌtɪsmʊs]", title: "Anayasal Yurtseverlik", desc: "Jürgen Habermas'ın etnik köken veya kan bağı yerine yalnızca demokratik hukuk devleti ilkelerine duyulan aidiyet tezi." },
       { cat: "Zihniyet & Sanayi", term: "Mittelstand", phonetic: "[ˈmɪtl̩ˌʃtant]", title: "Gizli Şampiyonlar (KOBİ)", desc: "Alman ekonomisinin omurgasını oluşturan, çoğu aile şirketi kökenli ve küresel niş pazarlarda dünya lideri olan yüksek teknolojili KOBİ'ler." },
-      { cat: "Dış Politika", term: "Ostpolitik", phonetic: "[ˈɔstpoliˌtiːk]", title: "Yeni Doğu Politikası", desc: "Willy Brandt ve Egon Bahr'ın Soğu Savaş'ta Doğu Bloku ile diyaloğu başlatan 'Yakınlaşma Yoluyla Değişim' doktrini." },
+      { cat: "Dış Politika", term: "Ostpolitik", phonetic: "[ˈɔstpoliˌtiːk]", title: "Yeni Doğu Politikası", desc: "Willy Brandt ve Egon Bahr'ın Soğuk Savaş'ta Doğu Bloku ile diyaloğu başlatan 'Yakınlaşma Yoluyla Değişim' doktrini." },
       { cat: "Mitoloji", term: "Nibelungentreue", phonetic: "[ˈniːbə.lʊŋənˌtʁɔʏ̯ə]", title: "Nibelung Sadakati", desc: "Sonu mutlak ölüm ve yıkım getireceğini bilse bile liderine ve yoldaşına gösterilen trajik ve körü körüne sadakat erdemi." },
-      { cat: "Sosyoloji & Göç", term: "Mauer im Kopf", phonetic: "[ˈmaʊ̯ɐ ɪm kɔp͡f]", title: "Kafalardaki Duvar", desc: "1990 birleşmesi sonrasında Doğu (Ossi) ve Batı (Wessi) Almanlar arasında zihinsel ve sosyo-kültürel düzeyde süregelen görünmez bariyer." }
+      { cat: "Sosyoloji & Göç", term: "Mauer im Kopf", phonetic: "[ˈmaʊ̯ɐ ɪm kɔp͡f]", title: "Kafalardaki Duvar", desc: "1990 birleşmesi sonrasında Doğu (Ossi) ve Batı (Wessi) Almanlar arasında zihinsel ve sosyo-kültürel düzeyde süregelen görünmez bariyer." },
+      { cat: "Jeopolitik", term: "Zeitenwende", phonetic: "[ˈtsaɪ̯tn̩ˌvɛndə]", title: "Dönüm Noktası", desc: "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi." }
     ];
 
     const QUOTES_DATA = [
@@ -837,20 +852,26 @@
       { orig: "Die Würde des Menschen ist unantastbar.", tr: "İnsan onuru dokunulmazdır.", author: "Grundgesetz Madde 1 (1949)" },
       { orig: "Wohlstand für Alle!", tr: "Herkes İçin Refah!", author: "Ludwig Erhard (1957)" },
       { orig: "Wir riefen Arbeitskräfte, und es kamen Menschen.", tr: "Biz işgücü çağırmıştık, ama gelenler insandı.", author: "Max Frisch (1965)" },
-      { orig: "Dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.", tr: "Kitapların yakıldığı yerde, sonunda insanlar da yakılır.", author: "Heinrich Heine (1821)" }
+      { orig: "Dort wo man Bücher verbrennt, verbrennt man auch am Ende Menschen.", tr: "Kitapların yakıldığı yerde, sonunda insanlar da yakılır.", author: "Heinrich Heine (1821)" },
+      { orig: "Die Kunst ist nicht ein Spiegel, den man der Wirklichkeit vorhält, sondern ein Hammer, mit dem man sie gestaltet.", tr: "Sanat dünyayı yansıtan bir ayna değil, onu şekillendiren bir çekiçtir.", author: "Bertolt Brecht" }
     ];
 
     const TERMS_DATA = [
       { term: "Auftragstaktik", desc: "Prusya-Alman ordu doktrininde 'Görev Odaklı Komuta'. Sahadaki subayın yöntemi belirlemedeki tam inisiyatifi." },
+      { term: "Bürgerliches Gesetzbuch (BGB)", desc: "1 Ocak 1900'de yürürlüğe giren ve dünyadaki medeni kanunları derinden etkileyen Alman Medeni Kanunu." },
       { term: "Duale Ausbildung", desc: "Teorik okul eğitimi ile pratik işyeri çıraklığını birleştiren mesleki eğitim sistemi." },
       { term: "Gesamtkunstwerk", desc: "Richard Wagner'in opera, dram, müzik ve şiiri tek eserde kaynaştıran Bütünsel Sanat Eseri kuramı." },
+      { term: "Innere Führung", desc: "Bundeswehr'in 'Üniformalı Yurttaş' ve anayasa bilinci temelli askeri liderlik doktrini." },
+      { term: "Kulturindustrie", desc: "Adorno ve Horkheimer'ın kitleleri edilgen kılan standartlaştırılmış popüler kültürü tanımlama kavramı." },
+      { term: "Länderfinanzausgleich", desc: "Zengin eyaletlerin daha az gelirli eyaletlere kaynak aktardığı anayasal mali denge sistemi." },
       { term: "Ordoliberalizm", desc: "Freiburg Okulu'nun devletin rekabeti koruduğu Sosyal Piyasa Ekonomisi kuramı." },
       { term: "Streitbare Demokratie", desc: "Savunan Demokrasi: Kendisini yok etmek isteyen düşmanlarına karşı özgürlük tanımayan anayasal ilke." },
       { term: "Sonderweg", desc: "Almanya'nın Batı tipi burjuva devrimi yerine feodal-otokratik modernleştiğini savunan Özel Yol tezi." },
       { term: "Mittelstand", desc: "Alman ekonomisinin omurgası olan, küresel niş pazar lideri yüksek teknolojili aile KOBİ'leri." },
       { term: "Verfassungspatriotismus", desc: "Jürgen Habermas'ın etnik milliyetçilik yerine demokratik anayasal ilkelere bağlılık tezi." },
+      { term: "Verfremdungseffekt (V-Effekt)", desc: "Bertolt Brecht'in Epik Tiyatro'da seyircinin eleştirel analiz yapmasını sağlayan Yabancılaştırma Efekti." },
       { term: "Westbindung", desc: "Konrad Adenauer'in Batı Almanya'yı NATO ve Avrupa Topluluğu'na geri dönülemez şekilde entegre etme politikası." },
-      { term: "Leitkultur", desc: "Alman toplumunda göçmenlerin uyum sağlaması beklenen temel demokratik değerler ve kültürel uzlaşı çerçevesi." }
+      { term: "Zeitenwende", desc: "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi." }
     ];
 
     const QUIZ_QUESTIONS = [
@@ -858,7 +879,9 @@
       { q: "1871'de Alman Birliğini 'Demir ve Kan' doktriniyle kuran Şansölye kimdir?", opts: ["Helmuth von Moltke", "Friedrich Ebert", "Otto von Bismarck", "Wilhelm I"], ans: 2, exp: "Bismarck, II. Reich'ı ilan eden Demir Şansölye'dir." },
       { q: "Grundgesetz Anayasası'nın 1. Maddesi neyi dokunulmaz kılar?", opts: ["Özel mülkiyeti", "İnsan onurunu", "Eyalet sınırlarını", "Orduyu"], ans: 1, exp: "'Die Würde des Menschen ist unantastbar' (İnsan onuru dokunulmazdır)." },
       { q: "Ludwig Erhard tarafından uygulanan ve Wirtschaftswunder'i doğuran ekonomi modeli nedir?", opts: ["Sosyal Piyasa Ekonomisi (Ordoliberalizm)", "Keynesyenizm", "Merkantilizm", "Merkezi Planlama"], ans: 0, exp: "Sosyal Piyasa Ekonomisi, rekabet ile sosyal adaleti dengeler." },
-      { q: "Richard Wagner'in tüm sanatları birleştirdiği opera kavramı nedir?", opts: ["Leitmotif", "Verfremdungseffekt", "Gesamtkunstwerk", "Weltanschauung"], ans: 2, exp: "Gesamtkunstwerk, Bütünsel Sanat Eseri anlamına gelir." },
+      { q: "Max Horkheimer ve Theodor W. Adorno'nun Aydınlanma eleştirisi sundukları 1947 ortak eseri hangisidir?", opts: ["Minima Moralia", "Dialektik der Aufklärung", "Tarihsel Materyalizm", "Sein und Zeit"], ans: 1, exp: "Aydınlanmanın Diyalektiği (Dialektik der Aufklärung), Eleştirel Teori'nin temel başyapıtıdır." },
+      { q: "Bertolt Brecht'in Epik Tiyatro'da seyircinin rasyonel düşünmesini sağlayan yabancılaştırma yönteminin adı nedir?", opts: ["Katarsis", "Verfremdungseffekt (V-Effekt)", "Mimesis", "Leitmotif"], ans: 1, exp: "Verfremdungseffekt, seyirciyi büyünün dışına çıkararak eleştirel gözlemci kılan tekniktir." },
+      { q: "1942'de Peenemünde'de geliştirilen ve uzay sınırını aşan ilk insan yapımı sıvı yakıtlı balistik füze hangisidir?", opts: ["V-1", "A-4 / V-2", "Me 262", "He 178"], ans: 1, exp: "Wernher von Braun yönetimindeki V-2 roketi uzay irtifasına ulaşan ilk füzedir." },
       { q: "7 Aralık 1970'te Varşova Gettosu Anıtı önünde diz çökerek af dileyen ve Ostpolitik'i başlatan Şansölye kimdir?", opts: ["Konrad Adenauer", "Helmut Schmidt", "Willy Brandt", "Helmut Kohl"], ans: 2, exp: "Willy Brandt'ın Kniefall von Warschau eylemi 1971 Nobel Barış Ödülü'nü getirmiştir." }
     ];
 
@@ -906,13 +929,13 @@
     function openDocModal(title, desc, filePath) {
       document.getElementById("modalTitle").innerText = title;
       document.getElementById("modalBody").innerHTML = `
-        <div style="background:var(--bg-tertiary); padding:1rem; border-radius:8px; margin-bottom:1.5rem; border-left:4px solid var(--accent-gold);">
-          <strong>Özet:</strong> ${desc}
+        <div style="background:var(--bg-tertiary); padding:1.25rem; border-radius:8px; margin-bottom:1.5rem; border-left:4px solid var(--accent-gold);">
+          <strong style="color:var(--accent-gold);">Akademik Özet:</strong> ${desc}
         </div>
         <p>Bu monografi külliyat dizininde <code>${filePath}</code> altında yer almaktadır.</p>
-        <p style="margin-top:1rem;">Tam akademik metne, referans tablolarına ve orijinal kaynaklara doğrudan erişmek için aşağıdaki bağlantıyı kullanabilirsiniz:</p>
+        <p style="margin-top:1rem; color:var(--text-secondary);">Tam akademik metne, tarihsel kırılma tablolarına, birincil alıntılara ve kaynakçaya doğrudan erişmek için aşağıdaki butona tıklayabilirsiniz:</p>
         <div style="margin-top:1.5rem; text-align:center;">
-          <a href="${filePath}" target="_blank" class="quiz-next-btn" style="display:inline-block; text-decoration:none; padding:0.75rem 2rem;">Markdown Metnini Aç / İndir ➔</a>
+          <a href="${filePath}" target="_blank" class="quiz-next-btn" style="display:inline-block; text-decoration:none; padding:0.75rem 2rem;">Markdown Metnini İncele / Aç ➔</a>
         </div>
       `;
       document.getElementById("readerModal").style.display = "flex";
@@ -955,37 +978,50 @@
       const ctx = canvas.getContext("2d");
       
       const nodes = [
-        { id: "Arminius", x: 120, y: 120, r: 24, label: "Arminius", color: "#e5a93c" },
-        { id: "Luther", x: 260, y: 80, r: 26, label: "Martin Luther", color: "#58a6ff" },
-        { id: "Kant", x: 420, y: 140, r: 28, label: "Immanuel Kant", color: "#da3633" },
-        { id: "Hegel", x: 580, y: 100, r: 26, label: "G.W.F. Hegel", color: "#da3633" },
-        { id: "Bismarck", x: 740, y: 160, r: 28, label: "Otto v. Bismarck", color: "#e5a93c" },
-        { id: "Bach", x: 260, y: 240, r: 26, label: "J. S. Bach", color: "#2ea043" },
-        { id: "Beethoven", x: 420, y: 260, r: 28, label: "Beethoven", color: "#2ea043" },
-        { id: "Wagner", x: 580, y: 270, r: 26, label: "Richard Wagner", color: "#2ea043" },
-        { id: "Benz", x: 740, y: 300, r: 26, label: "Karl Benz", color: "#e5a93c" },
-        { id: "Planck", x: 900, y: 220, r: 26, label: "Max Planck", color: "#58a6ff" },
-        { id: "Erhard", x: 720, y: 430, r: 26, label: "Ludwig Erhard", color: "#58a6ff" },
-        { id: "Brandt", x: 500, y: 420, r: 26, label: "Willy Brandt", color: "#da3633" },
-        { id: "Adenauer", x: 320, y: 410, r: 26, label: "Konrad Adenauer", color: "#e5a93c" },
-        { id: "Grundgesetz", x: 180, y: 340, r: 28, label: "Grundgesetz", color: "#e5a93c" }
+        { id: "Arminius", x: 100, y: 100, r: 24, label: "Arminius", color: "#e5a93c" },
+        { id: "Luther", x: 230, y: 70, r: 26, label: "Martin Luther", color: "#58a6ff" },
+        { id: "Kant", x: 380, y: 130, r: 28, label: "Immanuel Kant", color: "#da3633" },
+        { id: "Hegel", x: 530, y: 90, r: 26, label: "G.W.F. Hegel", color: "#da3633" },
+        { id: "Adorno", x: 680, y: 60, r: 26, label: "T. W. Adorno", color: "#da3633" },
+        { id: "Habermas", x: 840, y: 70, r: 26, label: "Jürgen Habermas", color: "#58a6ff" },
+        { id: "Bismarck", x: 700, y: 180, r: 28, label: "Otto v. Bismarck", color: "#e5a93c" },
+        { id: "Bach", x: 230, y: 230, r: 26, label: "J. S. Bach", color: "#2ea043" },
+        { id: "Beethoven", x: 380, y: 250, r: 28, label: "Beethoven", color: "#2ea043" },
+        { id: "Wagner", x: 530, y: 260, r: 26, label: "Richard Wagner", color: "#2ea043" },
+        { id: "Brecht", x: 380, y: 370, r: 26, label: "Bertolt Brecht", color: "#da3633" },
+        { id: "Lang", x: 230, y: 360, r: 26, label: "Fritz Lang", color: "#2ea043" },
+        { id: "Lilienthal", x: 860, y: 200, r: 26, label: "Otto Lilienthal", color: "#e5a93c" },
+        { id: "Braun", x: 980, y: 280, r: 26, label: "W. von Braun", color: "#58a6ff" },
+        { id: "Benz", x: 700, y: 310, r: 26, label: "Karl Benz", color: "#e5a93c" },
+        { id: "Planck", x: 870, y: 320, r: 26, label: "Max Planck", color: "#58a6ff" },
+        { id: "Erhard", x: 740, y: 440, r: 26, label: "Ludwig Erhard", color: "#58a6ff" },
+        { id: "Brandt", x: 540, y: 430, r: 26, label: "Willy Brandt", color: "#da3633" },
+        { id: "Adenauer", x: 340, y: 460, r: 26, label: "Konrad Adenauer", color: "#e5a93c" },
+        { id: "Grundgesetz", x: 140, y: 440, r: 28, label: "Grundgesetz", color: "#e5a93c" }
       ];
 
       const links = [
         { from: "Arminius", to: "Luther" },
         { from: "Luther", to: "Kant" },
         { from: "Kant", to: "Hegel" },
+        { from: "Hegel", to: "Adorno" },
+        { from: "Adorno", to: "Habermas" },
         { from: "Hegel", to: "Bismarck" },
         { from: "Bach", to: "Beethoven" },
         { from: "Beethoven", to: "Wagner" },
         { from: "Kant", to: "Beethoven" },
         { from: "Hegel", to: "Wagner" },
+        { from: "Wagner", to: "Brecht" },
+        { from: "Brecht", to: "Lang" },
         { from: "Bismarck", to: "Benz" },
+        { from: "Benz", to: "Lilienthal" },
+        { from: "Lilienthal", to: "Braun" },
         { from: "Benz", to: "Planck" },
         { from: "Bismarck", to: "Adenauer" },
         { from: "Adenauer", to: "Erhard" },
         { from: "Adenauer", to: "Brandt" },
-        { from: "Adenauer", to: "Grundgesetz" }
+        { from: "Adenauer", to: "Grundgesetz" },
+        { from: "Habermas", to: "Grundgesetz" }
       ];
 
       function draw() {

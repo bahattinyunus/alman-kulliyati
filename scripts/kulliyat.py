@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Alman Külliyatı - CLI & Yönetim Aracı
+Alman Külliyatı - CLI & Yönetim Aracı (v3.0)
 Külliyat içi arama, istatistik analizi, interaktif bilgi testi (quiz),
-öğrenme kartları (flashcards), terminal doküman okuyucu ve e-kitap derleyici.
+öğrenme kartları (flashcards), terminal doküman okuyucu, JSON API ve e-kitap derleyici.
 """
 
 import os
@@ -72,6 +72,36 @@ QUIZ_QUESTIONS = [
         "options": ["A) Konrad Adenauer", "B) Helmut Schmidt", "C) Willy Brandt", "D) Helmut Kohl"],
         "answer": "C",
         "explanation": "Willy Brandt'ın Kniefall von Warschau eylemi 1971 Nobel Barış Ödülü'nü getirmiştir."
+    },
+    {
+        "question": "Max Horkheimer ve Theodor W. Adorno'nun Aydınlanma'nın araçsal akla dönüşerek tahakküm kurduğunu savundukları 1947 tarihli ortak başyapıtı nedir?",
+        "options": ["A) Minima Moralia", "B) Dialektik der Aufklärung", "C) Zur Kritik der Gewalt", "D) Sein und Zeit"],
+        "answer": "B",
+        "explanation": "Dialektik der Aufklärung (Aydınlanmanın Diyalektiği), Eleştirel Teori'nin kurucu metnidir."
+    },
+    {
+        "question": "Bertolt Brecht'in tiyatroda seyircinin illüzyona kapılmasını engelleyip eleştirel düşünmesini sağlayan yabancılaştırma yönteminin adı nedir?",
+        "options": ["A) Katarsis", "B) Verfremdungseffekt (V-Effekt)", "C) Mimesis", "D) Leitmotif"],
+        "answer": "B",
+        "explanation": "Verfremdungseffekt, Epik Tiyatro'da seyirciyi gözlemci kılıp rasyonel analize sevk eden yöntemdir."
+    },
+    {
+        "question": "1942'de Peenemünde'de uzay sınırını aşan tarihin ilk sıvı yakıtlı balistik füzesi hangisidir?",
+        "options": ["A) V-1", "B) A-4 / V-2", "C) Me 262", "D) He 178"],
+        "answer": "B",
+        "explanation": "Wernher von Braun yönetiminde geliştirilen V-2 füzesi uzay sınırını aşan ilk insan yapımı nesnedir."
+    },
+    {
+        "question": "Federal Ordu'nun (Bundeswehr) askerleri 'Üniformalı Yurttaş' olarak tanımlayan ve insan onuruna aykırı emirleri reddetme hakkı tanıyan anayasal liderlik felsefesi nedir?",
+        "options": ["A) Innere Führung", "B) Befehl ist Befehl", "C) Blitzkrieg", "D) Gleichschaltung"],
+        "answer": "A",
+        "explanation": "Innere Führung (İçsel Liderlik), Bundeswehr'in vicdani ve anayasal liderlik doktrinidir."
+    },
+    {
+        "question": "Almanya'da zengin eyaletlerin daha düşük gelirli eyaletlere gelir transferi yaparak yaşam şartlarını eşitlemesini sağlayan anayasal sistem nedir?",
+        "options": ["A) Solidaritätszuschlag", "B) Länderfinanzausgleich", "C) Marshall Planı", "D) Schuldenbremse"],
+        "answer": "B",
+        "explanation": "Länderfinanzausgleich, federal eyaletler arasındaki mali dengeleme mekanizmasıdır."
     }
 ]
 
@@ -83,7 +113,11 @@ FLASHCARDS = [
     {"term": "Sonderweg", "ipa": "[ˈzɔndɐˌveːk]", "tr": "Özel Yol Tezi", "desc": "Almanya'nın burjuva devrimi olmaksızın feodal aristokrasi vesayetinde modernleştiği tezi."},
     {"term": "Mittelstand", "ipa": "[ˈmɪtl̩ˌʃtant]", "tr": "Gizli Şampiyonlar (KOBİ)", "desc": "Alman sanayisinin omurgası olan, küresel niş pazarlarda dünya lideri aile KOBİ'leri."},
     {"term": "Ostpolitik", "ipa": "[ˈɔstpoliˌtiːk]", "tr": "Yeni Doğu Politikası", "desc": "Willy Brandt'ın Soğuk Savaş'ta Doğu Bloku ile diyaloğu başlatan 'Yakınlaşma Yoluyla Değişim' doktrini."},
-    {"term": "Mauer im Kopf", "ipa": "[ˈmaʊ̯ɐ ɪm kɔp͡f]", "tr": "Kafalardaki Duvar", "desc": "1990 birleşmesi sonrasında Doğu ve Batı Almanlar arasındaki süregelen zihinsel bariyer."}
+    {"term": "Mauer im Kopf", "ipa": "[ˈmaʊ̯ɐ ɪm kɔp͡f]", "tr": "Kafalardaki Duvar", "desc": "1990 birleşmesi sonrasında Doğu ve Batı Almanlar arasındaki süregelen zihinsel bariyer."},
+    {"term": "Kulturindustrie", "ipa": "[kʊlˈtuːɐ̯.ɪndʊsˌtʁiː]", "tr": "Kültür Endüstrisi", "desc": "Adorno ve Horkheimer'ın kitleleri pasif tüketicilere dönüştüren meta odaklı popüler kültürü tanımlama kavramı."},
+    {"term": "Innere Führung", "ipa": "[ˈɪnəʁə ˈfyːʁʊŋ]", "tr": "İçsel Liderlik", "desc": "Bundeswehr'in askeri körü körüne itaat eden biri değil, anayasa bilincine sahip 'üniformalı yurttaş' gören doktrini."},
+    {"term": "Verfremdungseffekt", "ipa": "[fɛɐ̯ˈfʁɛmdʊŋs.ʔɛˌfɛkt]", "tr": "Yabancılaştırma Efekti", "desc": "Bertolt Brecht'in Epik Tiyatro'da seyircinin eleştirel mesafesini korumasını sağlayan dramatik teknik."},
+    {"term": "Zeitenwende", "ipa": "[ˈtsaɪ̯tn̩ˌvɛndə]", "tr": "Dönüm Noktası", "desc": "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi."}
 ]
 
 def search_corpus(query: str):
@@ -148,23 +182,23 @@ def show_stats():
         
         doc_data.append((md_file.relative_to(ROOT_DIR), len(lines), words, reading_time_min))
         
-    print(f"{'DOKÜMAN':<50} | {'SATIR':>6} | {'KELİME':>7} | {'OKUMA SÜRESİ':>12}")
-    print("-" * 80)
+    print(f"{'DOKÜMAN':<55} | {'SATIR':>6} | {'KELİME':>7} | {'OKUMA SÜRESİ':>12}")
+    print("-" * 85)
     for path, lines, words, rtime in doc_data:
-        print(f"{str(path):<50} | {lines:>6} | {words:>7} | ~{rtime:>2} dakika")
+        print(f"{str(path):<55} | {lines:>6} | {words:>7} | ~{rtime:>2} dakika")
         
-    print("=" * 80)
+    print("=" * 85)
     print(f"Toplam Doküman Sayısı : {len(doc_data)} dosya")
     print(f"Toplam Satır Sayısı    : {total_lines:,} satır")
     print(f"Toplam Kelime Sayısı   : {total_words:,} kelime")
     print(f"Toplam Karakter Sayısı : {total_chars:,} karakter")
     print(f"Tahmini Külliyat Okuma : ~{round(total_words / 200)} dakika (~{round(total_words / 200 / 60, 1)} saat)")
-    print("=" * 80 + "\n")
+    print("=" * 85 + "\n")
 
 def run_quiz():
     print("\n[QUIZ] ALMAN KÜLLİYATI - İNTERAKTİF BİLGİ YARIŞMASI")
     print("=" * 70)
-    print("Germen tarihi, felsefesi, askeri doktrinleri ve anayasa hukuku testi.")
+    print("Germen tarihi, felsefesi, askeri doktrinleri, sinema, bilim ve anayasa hukuku testi.")
     print("Çıkmak için 'q' yazabilirsiniz.\n")
     
     questions = list(QUIZ_QUESTIONS)
@@ -244,6 +278,64 @@ def read_document(query: str):
         print(f"Okuma hatası: {e}")
     print("\n" + "=" * 70 + "\n")
 
+def interactive_reader():
+    print("\n" + "=" * 70)
+    print("📚 ALMAN KÜLLİYATI - İNTERAKTİF TERMİNAL KÜTÜPHANESİ")
+    print("=" * 70)
+    
+    md_files = [
+        f for f in sorted(DOCS_DIR.glob("**/*.md"))
+        if f.name != "alman_kulliyati_tum_metinler.md"
+    ]
+    
+    for idx, f in enumerate(md_files, 1):
+        rel = f.relative_to(DOCS_DIR)
+        print(f"[{idx:2d}] {str(rel)}")
+        
+    print("\nOkumak istediğiniz doküman numarasını girin (Çıkış: q):")
+    choice = input("Seçiminiz: ").strip()
+    if choice.lower() == 'q':
+        return
+    try:
+        c_idx = int(choice) - 1
+        if 0 <= c_idx < len(md_files):
+            read_document(md_files[c_idx].stem)
+        else:
+            print("Geçersiz numara.")
+    except ValueError:
+        print("Geçersiz giriş.")
+
+def export_json(output_path: Path):
+    print(f"\n[JSON DIŞA AKTARIM] Külliyat JSON API formatına derleniyor...")
+    corpus_data = {
+        "title": "Alman Külliyatı",
+        "description": "Germen kabilelerinden modern çağa kapsamlı açık kaynaklı dijital ansiklopedi",
+        "version": "3.0",
+        "documents": []
+    }
+    
+    for md_file in sorted(DOCS_DIR.glob("**/*.md")):
+        if md_file.name == "alman_kulliyati_tum_metinler.md":
+            continue
+        try:
+            with open(md_file, "r", encoding="utf-8") as f:
+                content = f.read()
+            first_line = content.splitlines()[0].replace("#", "").strip() if content else md_file.stem
+            corpus_data["documents"].append({
+                "path": str(md_file.relative_to(ROOT_DIR)).replace("\\", "/"),
+                "filename": md_file.name,
+                "title": first_line,
+                "category": md_file.parent.name,
+                "content": content
+            })
+        except Exception as e:
+            print(f"Okuma hatası {md_file}: {e}")
+            
+    with open(output_path, "w", encoding="utf-8") as out:
+        json.dump(corpus_data, out, ensure_ascii=False, indent=2)
+        
+    print(f"[BAŞARILI] JSON API dosyası oluşturuldu: {output_path} ({len(corpus_data['documents'])} doküman)\n")
+
 def sanitize_links_for_dossier(content: str) -> str:
     content = re.sub(r'\[([^\]]+)\]\((?:\.\.\/|[a-zA-Z0-9_\-\/]+\/)?([a-zA-Z0-9_\-]+)\.md(?:#[^)]*)?\)', r'**\1**', content)
     content = re.sub(r'<p align="center">[\s\S]*?<\/p>', '', content)
@@ -264,11 +356,12 @@ def export_dossier(output_path: Path):
         ("Jeopolitik ve Dış Politika", DOCS_DIR / "09_jeopolitik_ve_dis_politika"),
         ("Mitoloji ve Folklor", DOCS_DIR / "10_mitoloji_ve_folklor"),
         ("Sosyoloji ve Toplum Yapısı", DOCS_DIR / "11_sosyoloji_ve_zihniyet_analizi"),
+        ("Coğrafya, Eyaletler ve Federalizm", DOCS_DIR / "12_cografya_ve_federal_yapi"),
     ]
     
     dossier_content = []
-    dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni\n\n")
-    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik ve Askeri Doktrinlere Kapsamlı Başvuru Eseri*\n\n")
+    dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni (v3.0)\n\n")
+    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik, Havacılık ve Federal Yapıya Kapsamlı Başvuru Eseri*\n\n")
     dossier_content.append("---\n\n## İçindekiler\n\n")
     
     collected_files = []
@@ -309,13 +402,15 @@ def export_dossier(output_path: Path):
     print(f"[BAŞARILI] Dosya oluşturuldu: {output_path} ({len(''.join(dossier_content))} karakter)\n")
 
 def main():
-    parser = argparse.ArgumentParser(description="Alman Külliyatı CLI ve Yönetim Aracı")
+    parser = argparse.ArgumentParser(description="Alman Külliyatı CLI ve Yönetim Aracı (v3.0)")
     parser.add_argument("-s", "--search", type=str, help="Külliyat içerisinde tam metin arama yap")
     parser.add_argument("--stats", action="store_true", help="Külliyat hacim ve istatistik analizi")
     parser.add_argument("-q", "--quiz", action="store_true", help="İnteraktif bilgi yarışmasını başlat")
     parser.add_argument("-f", "--flashcards", action="store_true", help="Terminal öğrenme kartları (flashcards) modunu başlat")
     parser.add_argument("-r", "--read", type=str, help="Belirtilen monografiyi terminalde oku")
+    parser.add_argument("-i", "--interactive", action="store_true", help="İnteraktif terminal kütüphane menüsünü aç")
     parser.add_argument("-e", "--export", nargs="?", const=str(DOCS_DIR / "alman_kulliyati_tum_metinler.md"), help="Tüm külliyatı tek bir Markdown dosyasına derle")
+    parser.add_argument("--json-export", nargs="?", const=str(ROOT_DIR / "kulliyat.json"), help="Tüm külliyatı JSON formatında dışa aktar")
     
     args = parser.parse_args()
     
@@ -329,8 +424,12 @@ def main():
         run_flashcards()
     elif args.read:
         read_document(args.read)
+    elif args.interactive:
+        interactive_reader()
     elif args.export:
         export_dossier(Path(args.export))
+    elif args.json_export:
+        export_json(Path(args.json_export))
     else:
         parser.print_help()
 
