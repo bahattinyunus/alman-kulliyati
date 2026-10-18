@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Alman Külliyatı - CLI & Yönetim Aracı (v3.0)
+Alman Külliyatı - CLI & Yönetim Aracı (v4.0)
 Külliyat içi arama, istatistik analizi, interaktif bilgi testi (quiz),
-öğrenme kartları (flashcards), terminal doküman okuyucu, JSON API ve e-kitap derleyici.
+öğrenme kartları (flashcards), 16 federal eyalet atlası, terminal doküman okuyucu,
+JSON API ve e-kitap derleyici.
 """
 
 import os
@@ -102,6 +103,48 @@ QUIZ_QUESTIONS = [
         "options": ["A) Solidaritätszuschlag", "B) Länderfinanzausgleich", "C) Marshall Planı", "D) Schuldenbremse"],
         "answer": "B",
         "explanation": "Länderfinanzausgleich, federal eyaletler arasındaki mali dengeleme mekanizmasıdır."
+    },
+    {
+        "question": "Hanse Birliği'nin Kuzey ve Baltık Denizi ticaretinde serbest şehir özerkliğini başlatan ve 'Hansa'nın Kraliçesi' sayılan başkenti neresidir?",
+        "options": ["A) Hamburg", "B) Lübeck", "C) Bremen", "D) Danzig"],
+        "answer": "B",
+        "explanation": "Lübeck, 1159'da kurulan ve Lübeck Hukuku ile 100'den fazla ticaret kentine önderlik eden Hansa başkentidir."
+    },
+    {
+        "question": "1866 Avusturya-Prusya Savaşı'nda (Bruderkrieg) Prusya'nın zafer kazanarak Avusturya'yı Almanya dışına ittiği belirleyici meydan savaşı hangisidir?",
+        "options": ["A) Sedan", "B) Leipzig", "C) Königgrätz (Sadowa)", "D) Jena"],
+        "answer": "C",
+        "explanation": "Helmuth von Moltke'nin sevk ettiği Prusya ordusu 3 Temmuz 1866'da Königgrätz'da Avusturya'yı mağlup etmiştir."
+    },
+    {
+        "question": "1946'da nasyonal sosyalizmin adaletsiz kurallarının yasa sayılamayacağını ve adaletsiz yasanın geçersizliğini formüle eden ünlü hukuk düşünürü kimdir?",
+        "options": ["A) Carl Schmitt", "B) Gustav Radbruch", "C) Hans Kelsen", "D) Friedrich Carl von Savigny"],
+        "answer": "B",
+        "explanation": "Radbruch Formülü, pozitif yasa ile adalet arasındaki çelişki dayanılmaz boyuta ulaştığında yasanın adaletsizliğe boyun eğmesi kuralıdır."
+    },
+    {
+        "question": "Modern sosyolojide Protestan Ahlakı, Rasyonelleşme ve Bürokrasi teorilerini kuran, dünyayı 'büyüsü bozulmuş' (Entzauberung) olarak tanımlayan Alman düşünür kimdir?",
+        "options": ["A) Max Weber", "B) Karl Marx", "C) Ferdinand Tönnies", "D) Georg Simmel"],
+        "answer": "A",
+        "explanation": "Max Weber, İdeal Tipler, Anlamacı Sosyoloji ve meşru egemenlik tipleriyle modern toplum biliminin kurucu babasıdır."
+    },
+    {
+        "question": "1962 Oberhausen Manifestosu ile 'Babaların Sineması Öldü' sloganıyla başlayıp Herzog, Fassbinder ve Wenders'i dünya sahnesine çıkaran sinema akımı nedir?",
+        "options": ["A) Weimar Dışavurumculuğu", "B) Yeni Alman Sineması (Neuer Deutscher Film)", "C) Kammerspielfilm", "D) Heimatfilm"],
+        "answer": "B",
+        "explanation": "Yeni Alman Sineması, 1960'lar ve 70'lerde geçmişle hesaplaşma (Vergangenheitsbewältigung) ve auteur yönetmen sinemasını yaratmıştır."
+    },
+    {
+        "question": "Almanya'nın 2000'de EEG yasasıyla başlattığı, 2011 Fukuşima sonrası hızlandırıp 2023'te tüm nükleer santralleri kapatarak tamamladığı ekolojik dönüşümün adı nedir?",
+        "options": ["A) Wirtschaftswunder", "B) Energiewende", "C) Zeitenwende", "D) Gleichschaltung"],
+        "answer": "B",
+        "explanation": "Energiewende (Enerji Dönüşümü), Almanya'nın nükleerden çıkıp elektriğini rüzgar, güneş ve yenilenebilir kaynaklardan sağlama stratejisidir."
+    },
+    {
+        "question": "Tarihçinin geçmişi ahlaken yargılamak yerine orijinal arşiv belgeleriyle 'gerçekte nasıl olmuşsa öyle' (wie es eigentlich gewesen) aktarması gerektiğini savunan bilimsel tarihyazımının kurucusu kimdir?",
+        "options": ["A) Theodor Mommsen", "B) Leopold von Ranke", "C) Oswald Spengler", "D) Johann Gottfried von Herder"],
+        "answer": "B",
+        "explanation": "Leopold von Ranke, birincil arşiv belgelerine ve Quellenkritik (kaynak tenkidi) ilkelerine dayanan bilimsel tarihyazımının öncüsüdür."
     }
 ]
 
@@ -117,7 +160,34 @@ FLASHCARDS = [
     {"term": "Kulturindustrie", "ipa": "[kʊlˈtuːɐ̯.ɪndʊsˌtʁiː]", "tr": "Kültür Endüstrisi", "desc": "Adorno ve Horkheimer'ın kitleleri pasif tüketicilere dönüştüren meta odaklı popüler kültürü tanımlama kavramı."},
     {"term": "Innere Führung", "ipa": "[ˈɪnəʁə ˈfyːʁʊŋ]", "tr": "İçsel Liderlik", "desc": "Bundeswehr'in askeri körü körüne itaat eden biri değil, anayasa bilincine sahip 'üniformalı yurttaş' gören doktrini."},
     {"term": "Verfremdungseffekt", "ipa": "[fɛɐ̯ˈfʁɛmdʊŋs.ʔɛˌfɛkt]", "tr": "Yabancılaştırma Efekti", "desc": "Bertolt Brecht'in Epik Tiyatro'da seyircinin eleştirel mesafesini korumasını sağlayan dramatik teknik."},
-    {"term": "Zeitenwende", "ipa": "[ˈtsaɪ̯tn̩ˌvɛndə]", "tr": "Dönüm Noktası", "desc": "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi."}
+    {"term": "Zeitenwende", "ipa": "[ˈtsaɪ̯tn̩ˌvɛndə]", "tr": "Dönüm Noktası", "desc": "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi."},
+    {"term": "Radbruchsche Formel", "ipa": "[ˈʁat.bʁʊx.ʃə ˈfɔʁ.ml̩]", "tr": "Radbruch Adalet Formülü", "desc": "Pozitif yasa ile adalet arasındaki çelişki dayanılmaz dereceye vardığında yasanın adaletsizliğe boyun eğmesi ve geçersiz olması kuralı."},
+    {"term": "Energiewende", "ipa": "[ʔenɛʁˈɡiːˌvɛndə]", "tr": "Enerji Dönüşümü", "desc": "Almanya'nın nükleer ve fosil yakıtlardan çıkıp yenilenebilir ve yeşil hidrojen enerjisine geçişini sağlayan ulusal strateji."},
+    {"term": "Deutscher Dualismus", "ipa": "[ˈdɔɪ̯t͡ʃɐ duaˈlɪsmʊs]", "tr": "Alman İkiliği", "desc": "1740–1866 arasında Almanca konuşan dünyanın liderliği için Protestan Prusya ile Katolik Avusturya arasında süren tarihi rekabet."},
+    {"term": "Atomausstieg", "ipa": "[aˈtoːmˌʔaʊ̯s.ʃtiːk]", "tr": "Nükleerden Kesin Çıkış", "desc": "15 Nisan 2023 gecesi son üç reaktörün kapatılmasıyla Almanya'nın nükleer enerjiyi tamamen sonlandırması kararı."},
+    {"term": "Lübisches Recht", "ipa": "[ˈlyːbɪʃəs ʁɛçt]", "tr": "Lübeck Şehir Hukuku", "desc": "Hanse Birliği'nin tüccar özerkliği ve deniz ticaret ilkelerini düzenleyen, 100'den fazla Baltık kentine yayılan tarihi hukuk düzeni."},
+    {"term": "Gemeinschaft und Gesellschaft", "ipa": "[ɡəˈmaɪ̯n.ʃaft ʊnt ɡəˈzɛl.ʃaft]", "tr": "Cemaat ve Cemiyet", "desc": "Ferdinand Tönnies'in organik duygusal bağlara dayalı 'Cemaat' ile modern sözleşmeli anonim 'Cemiyet' ayrımı."},
+    {"term": "Allgemeiner Teil", "ipa": "[ʔalɡəˈmaɪ̯nɐ taɪ̯l]", "tr": "Genel Kısım (BGB)", "desc": "Alman Medeni Kanunu'nun başında yer alan ve tüm özel hukuka uygulanan kuralları toplayan devrimci soyutlama mimarisi."},
+    {"term": "Wie es eigentlich gewesen", "ipa": "[viː ɛs ˈaɪ̯ɡŋ̩tlɪç ɡəˈveːzn̩]", "tr": "Gerçekte Nasıl Cereyan Ettiği", "desc": "Leopold von Ranke'nin bilimsel tarihyazımında ahlak dersi vermek yerine olayları belgelerle olduğu gibi aktarma ilkesi."}
+]
+
+FEDERAL_STATES = [
+    {"name": "Baden-Württemberg", "capital": "Stuttgart", "pop": "11.3M", "gdp": "570 Milyar €", "profile": "Otomotiv ve inovasyon kalbi (Mercedes, Porsche, Bosch, SAP), Kara Ormanlar."},
+    {"name": "Bayern (Bavyera)", "capital": "München", "pop": "13.4M", "gdp": "710 Milyar €", "profile": "Almanya'nın en büyük eyaleti; BMW, Siemens, Allianz, yüksek teknoloji ve Bavyera Alpleri."},
+    {"name": "Berlin", "capital": "Berlin", "pop": "3.8M", "gdp": "180 Milyar €", "profile": "Federal başkent, startup ve yaratıcı sanat merkezi, Soğuk Savaş tarihi ve Brandenburg Kapısı."},
+    {"name": "Brandenburg", "capital": "Potsdam", "pop": "2.6M", "gdp": "88 Milyar €", "profile": "Başkenti çevreleyen göller bölgesi; Sanssouci Sarayı, Tesla Gigafactory Berlin-Brandenburg."},
+    {"name": "Bremen", "capital": "Bremen", "pop": "0.7M", "gdp": "38 Milyar €", "profile": "İki şehirli kadim Hansa eyaleti (Bremen & Bremerhaven), denizcilik, havacılık ve liman sanayisi."},
+    {"name": "Hamburg", "capital": "Hamburg", "pop": "1.9M", "gdp": "145 Milyar €", "profile": "Avrupa'nın 3. büyük limanı, medya ve Airbus havacılık üssü, Elbphilharmonie."},
+    {"name": "Hessen", "capital": "Wiesbaden", "pop": "6.4M", "gdp": "325 Milyar €", "profile": "Kıta Avrupası'nın finans başkenti Frankfurt (EZB / ECB), devasa havalimanı ve kimya sanayisi."},
+    {"name": "Mecklenburg-Vorpommern", "capital": "Schwerin", "pop": "1.6M", "gdp": "53 Milyar €", "profile": "Baltık kıyıları, Rügen Adası, Hansa şehirleri (Rostock) ve tatil/turizm cenneti."},
+    {"name": "Niedersachsen", "capital": "Hannover", "pop": "8.1M", "gdp": "340 Milyar €", "profile": "Volkswagen merkezi (Wolfsburg), rüzgâr enerjisi, tarım ve Kuzey Denizi kıyıları."},
+    {"name": "Nordrhein-Westfalen (NRW)", "capital": "Düsseldorf", "pop": "18.1M", "gdp": "795 Milyar €", "profile": "En kalabalık eyalet ve ekonomik dev; Ruhr Havzası, Köln Katedrali, kimya ve çelik devleri."},
+    {"name": "Rheinland-Pfalz", "capital": "Mainz", "pop": "4.2M", "gdp": "165 Milyar €", "profile": "Gutenberg matbaası, Ren şarap bağları, Ludwigshafen kimya merkezi (BASF)."},
+    {"name": "Saarland", "capital": "Saarbrücken", "pop": "1.0M", "gdp": "38 Milyar €", "profile": "Fransa sınırında kömür ve çelik mirası, Völklinger Hütte UNESCO sanayi anıtı."},
+    {"name": "Sachsen", "capital": "Dresden", "pop": "4.1M", "gdp": "145 Milyar €", "profile": "'Silicon Saxony' mikroçip üssü, Leipzig kültür merkezi, Barok Dresden mimarisi."},
+    {"name": "Sachsen-Anhalt", "capital": "Magdeburg", "pop": "2.2M", "gdp": "70 Milyar €", "profile": "Martin Luther ve Reformasyon beşiği (Wittenberg), Bauhaus Dessau, kimya üçgeni."},
+    {"name": "Schleswig-Holstein", "capital": "Kiel", "pop": "3.0M", "gdp": "115 Milyar €", "profile": "Kuzey ve Baltık Denizi arası köprü; rüzgâr enerjisi lideri, Hansa kraliçesi Lübeck."},
+    {"name": "Thüringen", "capital": "Erfurt", "pop": "2.1M", "gdp": "71 Milyar €", "profile": "Almanya'nın yeşil kalbi; Weimar Klasiği (Goethe & Schiller), Wartburg Kalesi, optik sanayisi (Zeiss)."}
 ]
 
 def search_corpus(query: str):
@@ -154,7 +224,7 @@ def search_corpus(query: str):
     print(f"Toplam {matches_count} eşleşme bulundu.\n")
 
 def show_stats():
-    print("\n[İSTATİSTİK] ALMAN KÜLLİYATI HACİM VE ANALİZ RAPORU")
+    print("\n[İSTATİSTİK] ALMAN KÜLLİYATI HACİM VE ANALİZ RAPORU (v4.0)")
     print("=" * 75)
     
     total_words = 0
@@ -195,10 +265,19 @@ def show_stats():
     print(f"Tahmini Külliyat Okuma : ~{round(total_words / 200)} dakika (~{round(total_words / 200 / 60, 1)} saat)")
     print("=" * 85 + "\n")
 
+def show_states():
+    print("\n[FEDERAL YAPI] ALMANYA'NIN 16 FEDERAL EYALETİ (LÄNDER ATLASI)")
+    print("=" * 85)
+    print(f"{'EYALET':<24} | {'BAŞKENT':<12} | {'NÜFUS':<6} | {'GSYİH':<14} | {'EKONOMİK PROFİL'}")
+    print("-" * 85)
+    for s in FEDERAL_STATES:
+        print(f"{s['name']:<24} | {s['capital']:<12} | {s['pop']:<6} | {s['gdp']:<14} | {s['profile'][:40]}...")
+    print("=" * 85 + "\n")
+
 def run_quiz():
-    print("\n[QUIZ] ALMAN KÜLLİYATI - İNTERAKTİF BİLGİ YARIŞMASI")
+    print("\n[QUIZ] ALMAN KÜLLİYATI - İNTERAKTİF BİLGİ YARIŞMASI (v4.0)")
     print("=" * 70)
-    print("Germen tarihi, felsefesi, askeri doktrinleri, sinema, bilim ve anayasa hukuku testi.")
+    print("Germen tarihi, felsefesi, askeri doktrinleri, sinema, bilim, hukuk, sosyoloji ve Energiewende testi.")
     print("Çıkmak için 'q' yazabilirsiniz.\n")
     
     questions = list(QUIZ_QUESTIONS)
@@ -234,7 +313,7 @@ def run_quiz():
         print("Külliyat dokümanlarını inceleyerek bilginizi pekiştirebilirsiniz.\n")
 
 def run_flashcards():
-    print("\n[FLASHCARDS] ALMAN KÜLLİYATI ÖĞRENME KARTLARI")
+    print("\n[FLASHCARDS] ALMAN KÜLLİYATI ÖĞRENME KARTLARI (20 KART)")
     print("=" * 70)
     print("Kartın arka yüzünü görmek için Enter'a basın. Sonraki karta geçmek için tekrar Enter'a basın.")
     print("Çıkmak için 'q' yazabilirsiniz.\n")
@@ -309,8 +388,8 @@ def export_json(output_path: Path):
     print(f"\n[JSON DIŞA AKTARIM] Külliyat JSON API formatına derleniyor...")
     corpus_data = {
         "title": "Alman Külliyatı",
-        "description": "Germen kabilelerinden modern çağa kapsamlı açık kaynaklı dijital ansiklopedi",
-        "version": "3.0",
+        "description": "Germen kabilelerinden modern sanayi, hukuk, felsefe, mitoloji, jeopolitik, sinema, sosyoloji ve ekolojik dönüşüme kapsamlı açık kaynaklı dijital ansiklopedi",
+        "version": "4.0",
         "documents": []
     }
     
@@ -321,11 +400,16 @@ def export_json(output_path: Path):
             with open(md_file, "r", encoding="utf-8") as f:
                 content = f.read()
             first_line = content.splitlines()[0].replace("#", "").strip() if content else md_file.stem
+            words = len(re.findall(r'\b\w+\b', content))
+            reading_time_min = max(1, round(words / 200))
+            
             corpus_data["documents"].append({
                 "path": str(md_file.relative_to(ROOT_DIR)).replace("\\", "/"),
                 "filename": md_file.name,
                 "title": first_line,
                 "category": md_file.parent.name,
+                "words": words,
+                "reading_time_minutes": reading_time_min,
                 "content": content
             })
         except Exception as e:
@@ -360,8 +444,8 @@ def export_dossier(output_path: Path):
     ]
     
     dossier_content = []
-    dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni (v3.0)\n\n")
-    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik, Havacılık ve Federal Yapıya Kapsamlı Başvuru Eseri*\n\n")
+    dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni (v4.0)\n\n")
+    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik, Havacılık, Sinema, Sosyoloji ve Energiewende'ye Kapsamlı Başvuru Eseri*\n\n")
     dossier_content.append("---\n\n## İçindekiler\n\n")
     
     collected_files = []
@@ -402,9 +486,10 @@ def export_dossier(output_path: Path):
     print(f"[BAŞARILI] Dosya oluşturuldu: {output_path} ({len(''.join(dossier_content))} karakter)\n")
 
 def main():
-    parser = argparse.ArgumentParser(description="Alman Külliyatı CLI ve Yönetim Aracı (v3.0)")
+    parser = argparse.ArgumentParser(description="Alman Külliyatı CLI ve Yönetim Aracı (v4.0)")
     parser.add_argument("-s", "--search", type=str, help="Külliyat içerisinde tam metin arama yap")
     parser.add_argument("--stats", action="store_true", help="Külliyat hacim ve istatistik analizi")
+    parser.add_argument("--states", "--eyaletler", action="store_true", help="16 Federal Eyalet atlasını ve ekonomik profilini göster")
     parser.add_argument("-q", "--quiz", action="store_true", help="İnteraktif bilgi yarışmasını başlat")
     parser.add_argument("-f", "--flashcards", action="store_true", help="Terminal öğrenme kartları (flashcards) modunu başlat")
     parser.add_argument("-r", "--read", type=str, help="Belirtilen monografiyi terminalde oku")
@@ -418,6 +503,8 @@ def main():
         search_corpus(args.search)
     elif args.stats:
         show_stats()
+    elif args.states:
+        show_states()
     elif args.quiz:
         run_quiz()
     elif args.flashcards:

@@ -4,11 +4,11 @@
   <img src="../assets/images/banner_alman_kulliyati.jpg" alt="Kaynakca ve Okuma Rehberi" width="100%">
 </p>
 
-Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinleri, dış politikası, mitolojisi ve sosyolojisi alanındaki en yetkin uluslararası ve Türkçe akademik literatürü sınıflandırarak araştırmacılara sistematik bir yol haritası sunar.
+Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinleri, dış politikası, mitolojisi, sineması, sosyolojisi ve ekolojik dönüşümü alanındaki en yetkin uluslararası ve Türkçe akademik literatürü sınıflandırarak araştırmacılara sistematik bir yol haritası sunar.
 
 ---
 
-## 1. Antik Çağ, Orta Çağ ve Kutsal Roma İmparatorluğu
+## 1. Antik Çağ, Orta Çağ, Kutsal Roma İmparatorluğu ve Hanse Birliği
 
 ### Birincil Kaynaklar
 * **Tacitus, Cornelius:** *Germania (De Origine et Situ Germanorum)*, M.S. 98. *(Türkçe Çeviri: C. Cengiz Çevik, İş Bankası Kültür Yayınları)*.
@@ -21,10 +21,12 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 * **Peter H. Wilson:** *The Thirty Years War: Europe's Tragedy*, Harvard University Press, 2009.
 * **Geoffrey Parker:** *The Thirty Years' War*, Routledge, 1997.
 * **Diarmaid MacCulloch:** *The Reformation: A History*, Penguin Books, 2004.
+* **Philippe Dollinger:** *The German Hansa*, Stanford University Press, 1970.
+* **Rolf Hammel-Kiesow:** *Die Hanse*, C.H. Beck Wissen, München, 2014.
 
 ---
 
-## 2. Prusya Yükselişi, Bismarck ve II. Reich (1871–1918)
+## 2. Prusya Yükselişi, Alman Dualizmi, Bismarck ve II. Reich (1740–1918)
 
 ### Birincil Kaynaklar
 * **Clausewitz, Carl von:** *Vom Kriege (Savaş Üzerine)*, Berlin, 1832. *(Türkçe Çeviri: Fahri Çeliker, Doruk Yayını)*.
@@ -33,6 +35,8 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ### Modern Akademik Monografiler
 * **Christopher Clark:** *Iron Kingdom: The Rise and Downfall of Prussia, 1600–1947*, Harvard University Press, 2006. *(Prusya tarihinin başyapıtı).*
+* **Gordon A. Craig:** *The Battle of Königgrätz: Prussia's Victory Over Austria, 1866*, University of Pennsylvania Press, 2003.
+* **Geoffrey Wawro:** *The Austro-Prussian War: Austria's War with Prussia and Italy in 1866*, Cambridge University Press, 1996.
 * **Christopher Clark:** *The Sleepwalkers: How Europe Went to War in 1914*, Harper, 2013.
 * **Fritz Fischer:** *Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18*, Droste Verlag, 1961. *(Fischer Tezi'nin temel eseri).*
 * **Jonathan Steinberg:** *Bismarck: A Life*, Oxford University Press, 2011.
@@ -63,45 +67,55 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ---
 
-## 5. Felsefe, Mitoloji ve Sosyoloji
+## 5. Felsefe, Mitoloji, Bilimsel Tarih ve Sosyoloji
 
 ### Birincil Eserler
 * **Kant, Immanuel:** *Kritik der reinen Vernunft (Saf Aklın Eleştirisi)*, 1781.
-* **Kant, Immanuel:** *Kritik der praktischen Vernunft (Pratik Aklın Eleştirisi)*, 1788.
 * **Hegel, G. W. F.:** *Phänomenologie des Geistes (Tinin Görüngübilimi)*, 1807.
 * **Schopenhauer, Arthur:** *Die Welt als Wille und Vorstellung (İstenç ve Tasarım Olarak Dünya)*, 1818.
 * **Nietzsche, Friedrich:** *Also sprach Zarathustra (Böyle Buyurdu Zerdüşt)*, 1883–1885.
-* **Grimm, Jacob & Wilhelm:** *Kinder- und Hausmärchen (Çocuk ve Yuva Masalları)*, 1812–1815.
-* **Weber, Max:** *Die protestantische Ethik und der Geist des Kapitalismus (Protestan Ahlakı ve Kapitalizmin Ruhu)*, 1905.
-* **Habermas, Jürgen:** *Strukturwandel der Öffentlichkeit (Kamusallığın Yapısal Dönüşümü)*, 1962.
+* **Ranke, Leopold von:** *Geschichte der romanischen und germanischen Völker*, 1824. *(Bilimsel tarihyazımının kurucu metni).*
+* **Tönnies, Ferdinand:** *Gemeinschaft und Gesellschaft*, 1887.
+* **Weber, Max:** *Wirtschaft und Gesellschaft*, 1922 & *Die protestantische Ethik und der Geist des Kapitalismus*, 1905.
+* **Simmel, Georg:** *Philosophie des Geldes*, 1900 & *Die Großstädte und das Geistesleben*, 1903.
+* **Grimm, Jacob & Wilhelm:** *Kinder- und Hausmärchen*, 1812–1815.
 
 ---
 
-## 6. Göç, Toplum Yapısı ve Ekonomi Modeli
+## 6. Hukuk Felsefesi, Pandekt Hukuku ve Anayasa Yargısı
 
-* **Walter Eucken:** *Grundlagen der Nationalökonomie (İktisadın Temelleri)*, 1940.
-* **Ludwig Erhard:** *Wohlstand für Alle (Herkes İçin Refah)*, Econ Verlag, 1957.
-* **Bassam Tibi:** *Europa ohne Identität: Leitkultur oder Wertebeliebigkeit*, Siedler Verlag, 1998.
-* **Faruk Şen:** *Almanya'da Türkler: Göçün 50 Yılı*, Say Yayınları.
-* **Hermann Simon:** *Hidden Champions: Lessons from 500 of the World's Best Unknown Companies*, Harvard Business School Press.
+* **Friedrich Carl von Savigny:** *Vom Beruf unserer Zeit für Gesetzgebung und Rechtswissenschaft*, Mohr und Zimmer, 1814. *(Tarihçi Hukuk Okulu manifestosu).*
+* **Gustav Radbruch:** *Rechtsphilosophie (Hukuk Felsefesi)*, C.F. Müller, 2003. *(Radbruch Formülü).*
+* **Franz Wieacker:** *Privatrechtsgeschichte der Neuzeit*, Vandenhoeck & Ruprecht, 1967. *(Modern özel hukuk tarihi).*
+* **Bernhard Windscheid:** *Lehrbuch des Pandektenrechts*, 1862.
+* **Robert Alexy:** *Theorie der Grundrechte*, Suhrkamp, 1986. *(Temel Haklar Kuramı ve Orantılılık Testi).*
 
 ---
 
-## 7. Eleştirel Teori, Weimar Kültürü, Sinema ve Epik Tiyatro
+## 7. Eleştirel Teori, Weimar Kültürü, Tiyatro ve Sinema (Dışavurumculuk & Yeni Sinema)
 
 * **Max Horkheimer & Theodor W. Adorno:** *Dialektik der Aufklärung (Aydınlanmanın Diyalektiği)*, 1947.
 * **Jürgen Habermas:** *Theorie des kommunikativen Handelns (İletişimsel Eylem Kuramı)*, Suhrkamp, 1981.
 * **Walter Benjamin:** *Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit*, 1936.
 * **Siegfried Kracauer:** *From Caligari to Hitler: A Psychological History of the German Film*, Princeton University Press, 1947.
+* **Thomas Elsaesser:** *New German Cinema: A History*, Rutgers University Press, 1989.
+* **Werner Herzog:** *Jeder für sich und Gott gegen alle: Erinnerungen*, Hanser, 2022.
 * **Bertolt Brecht:** *Schriften zum Theater*, Suhrkamp Verlag, 1957.
-* **Peter Gay:** *Weimar Culture: The Outsider as Insider*, W. W. Norton, 1968.
 
 ---
 
-## 8. Havacılık, Teknoloji Tarihi ve Federal Yapı
+## 8. Havacılık, Ağır Sanayi, Teknoloji ve Federalizm
 
 * **Michael J. Neufeld:** *The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era*, The Free Press, 1995.
 * **Wernher von Braun & Frederick I. Ordway:** *History of Rocketry & Space Travel*, Thomas Y. Crowell, 1966.
 * **Arthur B. Gunlicks:** *The Länder and German Federalism*, Manchester University Press, 2003.
-* **Arthur Benz:** *Kooperativer Föderalismus in Deutschland*, Springer VS, 2020.
+* **Hermann Simon:** *Hidden Champions: Lessons from 500 of the World's Best Unknown Companies*, Harvard Business School Press.
 
+---
+
+## 9. Yeşil Hareket, Ekolojik Dönüşüm (*Energiewende*) ve Çevre Sosyolojisi
+
+* **Wolfgang Kraushaar:** *Die Protest-Chronik 1949–1959 / Die 68er-Bewegung*, Zweitausendeins, 1998.
+* **Claudia Kemfert:** *Das fossile Imperium schlägt zurück: Warum wir die Energiewende jetzt retten müssen*, Campus Verlag, 2017.
+* **Peter Hennicke et al.:** *Die Energiewende: Fakten, Mythen und Optionen*, Oekom Verlag, 2019.
+* **Georg Menz:** *The Political Economy of the New Germany*, Palgrave Macmillan, 2005.

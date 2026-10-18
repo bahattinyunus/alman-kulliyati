@@ -4,7 +4,7 @@
   <img src="../assets/images/banner_dichter_und_denker.jpg" alt="Alman Kavramlar Sözlüğü" width="100%">
 </p>
 
-Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşüncesini, hukuk sistemini, mitolojisini ve toplumsal zihniyet kodlarını anlamak için gerekli temel kavramları, etimolojik kökenleri ve bağlamlarıyla bir araya getirir.
+Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşüncesini, hukuk sistemini, mitolojisini, sinemasını ve toplumsal zihniyet kodlarını anlamak için gerekli temel kavramları, etimolojik kökenleri ve bağlamlarıyla bir araya getirir.
 
 ---
 
@@ -14,17 +14,23 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 ---
 
 ### A
+* **Allgemeiner Teil:** Alman Medeni Kanunu'nun (BGB) en başında yer alan ve tüm özel hukuka uygulanan kuralları (hak ehliyeti, irade beyanı, hukuki işlem) toplayan devrimci "Genel Kısım" mimarisi.
 * **Anschluss:** 12 Mart 1938'de Avusturya'nın Nazi Almanyası tarafından ilhak edilmesi.
+* **Atomausstieg:** Almanya'nın 2011 Fukuşima felaketi sonrası hızlandırıp 15 Nisan 2023'te son üç santrali kapatarak tamamladığı nükleer enerjiden kesin çıkış kararı.
 * **Aufklärung:** 18. yüzyıl Alman Aydınlanması. Kant'ın *"Aklını kendin kullanma cesaretini göster"* (*Sapere aude!*) şiarıyla özdeşleşir.
 * **Auftragstaktik:** Prusya-Alman ordu doktrininde "Görev Odaklı Komuta". Komutan hedefin "ne" olduğunu belirtir; "nasıl" yapılacağını sahadaki subayın inisiyatifine bırakır.
 * **Ausbildung (Duale Ausbildung):** Teorik okul eğitimi ile pratik fabrika/işyeri çıraklığını birleştiren Alman ikili mesleki eğitim sistemi.
 * **Autobahn:** 1930'larda hızla inşa edilen, günümüzde hız sınırı olmayan kısımlarıyla ünlü Alman federal otoyol ağı.
+* **Autorenkino (Auteur Sineması):** 1962 Oberhausen Manifestosu ile temelleri atılan; filmin sanatsal ve düşünsel yegâne yaratıcısının yönetmen olduğunu savunan sinema anlayışı.
 
 ### B
 * **Bauhaus:** 1919'da Walter Gropius tarafından kurulan; sanat, zanaat ve teknolojiyi "işlev formu takip eder" (*Form follows function*) ilkesiyle birleştiren modern tasarım okulu.
 * **Befehl ist Befehl:** *"Emir emirdir."* Prusya ordu disiplininde mutlak itaat anlayışı; sonraları Nürnberg Mahkemeleri'nde savaş suçlularının savunması olarak reddedilmiştir.
+* **Begriffsjurisprudenz:** "Kavram İçtihatçılığı". Pandekt hukukçularının (Puchta, Windscheid) hukuku saf kavramsal ve geometrik bir mantık piramidi olarak kurduğu ekol.
 * **Bildung:** Yalnızca mesleki eğitim değil, bireyin ahlaki, entelektüel ve estetik olarak bir bütün halinde kendini yetiştirmesi/olgunlaşması felsefesi.
+* **Blasiertheit:** Georg Simmel'in metropol insanının aşırı duyusal uyarımlar karşısında geliştirdiği "kayıtsızlık/bıkkınlık" savunma tavrı.
 * **Blitzkrieg:** "Yıldırım Savaşı". Tank birlikleri, motorize piyade ve hava kuvvetlerinin (Luftwaffe) eşgüdümüyle düşman cephesini dar bir noktadan yarıp derinlemesine kuşatma doktrini.
+* **Bruderkrieg:** "Kardeş Savaşı". 1866 yılında Avusturya ile Prusya arasında Alman liderliği için yapılan yedi haftalık savaş (Königgrätz).
 * **Bundesrat:** 16 federal eyalet hükümetlerinin temsilcilerinden oluşan Federal Konsey (Alman Parlamentosu'nun üst kanadı).
 * **Bundestag:** Doğrudan halk oyuyla seçilen Federal Meclis (Alman Parlamentosu'nun alt kanadı).
 * **Bundesverfassungsgericht (BVerfG):** Karlsruhe'de bulunan, anayasal düzenin ve temel hakların en üst koruyucusu olan Federal Anayasa Mahkemesi.
@@ -34,6 +40,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Clausewitz Doktrini:** Carl von Clausewitz'in *"Savaş, politikanın başka araçlarla sürdürülmesidir"* (*Der Krieg ist eine bloße Fortsetzung der Politik mit anderen Mitteln*) ilkesi.
 * **Cuius regio, eius religio:** *"Kimin hükümdarlığı ise onun dini geçerlidir."* 1555 Augsburg Barışı'nın getirdiği, prenslerin kendi tebaasının dinini belirleme hakkı.
 * **Dasein:** Martin Heidegger'in varoluş felsefesinde "Orada-Varlık", dünyaya fırlatılmış insan varoluşu.
+* **Deutscher Dualismus:** "Alman İkiliği". 1740–1866 arasında Orta Avrupa'nın liderliği için Katolik Habsburg (Viyana) ile Protestan Hohenzollern (Berlin) arasında süren tarihi rekabet.
 * **Dichter und Denker:** *"Şairler ve Düşünürler".* Jean Paul tarafından türetilen, Alman ulusunun kültürel ve felsefi kimliğini tanımlayan klasik unvan.
 * **DIN (Deutsches Institut für Normung):** 1917'de kurulan ve Alman mühendislik, üretim ve kağıt ebatlarını (A4 vb.) standartlaştıran enstitü.
 * **Dolchstoßlegende:** "Arkadan Bıçaklanma Efsanesi". I. Dünya Savaşı'nda ordunun cephede yenilmediği, arkadan solcular ve Yahudiler tarafından hançerlendiği şeklindeki aşırı sağcı komplo teorisi.
@@ -41,9 +48,10 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 ### E
 * **Einheit von Forschung und Lehre:** Wilhelm von Humboldt'un "Araştırma ve Eğitimin Birliği" üniversite reformu ilkesi.
 * **Eisen und Blut:** *"Demir ve Kan".* Otto von Bismarck'ın 1862'de Alman birliğinin ancak askeri güç ve sanayi ile kurulabileceğini vurguladığı ünlü ifadesi.
-* **Energiewende:** Almanya'nın nükleer enerjiyi terk edip fosil yakıtlardan yenilenebilir enerjiye (rüzgar, güneş) geçiş politikası.
+* **Energiewende:** Almanya'nın nükleer enerjiyi ve fosil yakıtları terk edip rüzgâr, güneş ve hidrojene geçişini öngören milli enerji dönüşümü doktrini.
 * **Entzauberung der Welt:** Max Weber'in "Dünyanın Büyüsünün Bozulması" tezi; rasyonelleşme ve bilimin mistik inançların yerini alması.
 * **Erbfeindschaft:** Fransa ile Almanya arasında yüzyıllar süren ve 1963 Élysée Antlaşması ile sona eren "Ezeli Düşmanlık" algısı.
+* **Erneuerbare-Energien-Gesetz (EEG):** 2000 yılında yürürlüğe giren ve 20 yıl garantili alım tarifesiyle (feed-in tariff) rüzgâr ve güneşte küresel devrim başlatan Alman yasası.
 * **Ewigkeitsklausel:** "Sonsuzluk Maddesi". Grundgesetz Madde 79(3) uyarınca insan onuru, federal yapı ve demokrasi ilkelerinin hiçbir yasa değişikliğiyle kaldırılamayacağını öngören kural.
 
 ### F-G
@@ -54,10 +62,13 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Gemeinschaft ve Gesellschaft:** Ferdinand Tönnies'in sosyolojik ayrımı: Cemaat (organik, samimi bağlar) ve Cemiyet (mekanik, rasyonel sözleşmeler toplumu).
 * **Gesamtkunstwerk:** Richard Wagner'in "Bütünsel Sanat Eseri" kuramı; müzik, tiyatro, şiir ve sahne sanatlarının tek bir organik eserde birleşmesi.
 * **Gleichschaltung:** 1933'te Nazi rejiminin tüm sivil kurumları, sendikaları, yargıyı ve eyalet yönetimlerini parti denetimi altına alarak tek tipleştirmesi.
+* **Großdeutsche Lösung:** "Büyük Almanya Çözümü". 1848 Frankfurt Meclisi'nde Avusturya'nın Almanca konuşan topraklarını da kapsayan, ancak çok uluslu yapısı nedeniyle uygulanamayan birleşme tezi.
 * **Grundgesetz:** 1949'da kabul edilen Almanya Federal Cumhuriyeti Anayasası (Temel Yasa).
 
 ### H-I
+* **Hanse (Hanseatic League):** 12–17. yüzyıllarda Kuzey Denizi ve Baltık'ta ticaret tekeli kuran, merkezi Lübeck olan egemen Alman ticaret şehirleri konfederasyonu.
 * **Historikerstreit:** 1986–1989 yılları arasında Ernst Nolte ile Jürgen Habermas arasında patlak veren, Holokost'un tekilliği üzerine ünlü "Tarihçiler Kavgası".
+* **Historische Rechtsschule:** Friedrich Carl von Savigny'nin hukukun kanun koyucu tarafından değil, halkın ruhundan (*Volksgeist*) organik olarak doğduğunu savunan Tarihçi Hukuk Okulu.
 * **Hochdeutsch:** Martin Luther'in İncil çevirisiyle standartlaşan Ortak/Yüksek Almanca.
 * **Industrie 4.0:** Siber-fiziksel sistemler, akıllı fabrikalar ve IoT'nin imalat sanayisine entegrasyonunu tanımlayan Alman stratejisi.
 * **Innere Führung:** Federal Ordu'nun (Bundeswehr) "Üniformalı Yurttaş" ve vicdani sorumluluk temelli anayasal liderlik doktrini.
@@ -69,6 +80,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Kleindeutsche Lösung:** "Küçük Almanya Çözümü". Avusturya'nın hariç tutulduğu, Prusya liderliğinde birleşme modeli (1871'de gerçekleşen model).
 * **Kleinstaaterei:** 1871 öncesi Almanya'sında yüzlerce bağımsız prenslik, dükalık ve şehir devletinden oluşan aşırı parçalı siyasal yapı.
 * **Kniefall von Warschau:** 7 Aralık 1970'te Şansölye Willy Brandt'ın Varşova Gettosu Anıtı önünde diz çökerek af dilemesi.
+* **Kontor:** Hanse Birliği'nin yabancı limanlarda (Londra Steelyard, Bergen Bryggen, Novgorod Peterhof, Brugge) kurduğu yarı-özerk ticaret kaleleri.
 * **Kulturindustrie:** Frankfurt Okulu'nun (Adorno & Horkheimer) kitle iletişim araçlarıyla üretilen standartlaştırılmış popüler kültürü tanımlamak için kullandığı "Kültür Endüstrisi" kavramı.
 * **Kulturkampf:** Bismarck'ın 1870'lerde Katolik Kilisesi'nin siyasal etkisini kırmak ve devleti laikleştirmek için yürüttüğü "Kültür Mücadelesi".
 
@@ -78,23 +90,29 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Leitkultur:** "Öncü Kültür". Göçmenlerin uyum sağlaması beklenen temel demokratik, anayasal ve toplumsal değerler bütünü.
 * **Leitmotif:** Richard Wagner'in bir karaktere, duyguya veya nesneye bağladığı karakteristik melodik müzik motifi.
 * **Limes Germanicus:** Antik Roma İmparatorluğu'nun Ren ve Tuna nehirleri boyunca Germen kabilelerine karşı kurduğu sınır tahkimatı ve duvarı.
+* **Lübisches Recht:** "Lübeck Hukuku". Tüccar özerkliği ve deniz ticaret normlarını içeren, 100'den fazla Baltık kentine yayılan tarihi şehir hukuku.
 * **Mauer im Kopf:** "Kafalardaki Duvar". Berlin Duvarı yıkıldıktan sonra Doğu (*Ossi*) ve Batı (*Wessi*) Almanlar arasında devam eden psikolojik ve sosyolojik ayrışma.
 * **Migrationshintergrund:** Göçmen kökenli; kendisi veya en az bir ebeveyni Alman vatandaşlığına sonradan geçmiş kişileri tanımlayan sosyolojik terim.
 * **Mittelstand:** Alman ekonomisinin omurgası olan, çoğunlukla aile şirketi kökenli ve kendi niş alanlarında dünya lideri olan yüksek teknolojili KOBİ'ler.
 * **Mitbestimmung:** Büyük Alman şirketlerinin Denetim Kurullarında (*Aufsichtsrat*) işçilere ve sendikalara %50 temsil hakkı tanıyan kurumsal ortak yönetim modeli.
 
 ### N-O
+* **Neuer Deutscher Film:** 1960'larda Oberhausen Manifestosu ile başlayan, Fassbinder, Herzog ve Wenders öncülüğünde geçmişle hesaplaşan auteur sinema akımı.
 * **Nibelungenlied:** 13. yüzyıl başlarına ait, Siegfried, Kriemhild ve ejderha mitolojisini anlatan anonim Germen kahramanlık destanı.
 * **Nibelungentreue:** Sonu felaket ve ölümle biteceğini bilse dahi müttefikine veya liderine gösterilen sarsılmaz, sorgusuz ve trajik sadakat.
+* **Oberhausener Manifest:** 28 Şubat 1962'de 26 genç sinemacının "Papas Kino"ya karşı yeni, bağımsız ve özgür bir sinema ilan ettiği tarihi manifesto.
 * **Ordoliberalizm:** Walter Eucken ve Freiburg Okulu'nun geliştirdiği, devletin serbest rekabeti kartellere karşı koruduğu ve bağımsız merkez bankasını savunan iktisat teorisi.
 * **Ordnung muss sein:** *"Düzen şarttır / Düzen olmalıdır."* Alman kurumsal ve gündelik hayatının sistemli işleyiş kuralı.
 * **Ostalgie:** Doğu Almanya (DDR) döneminin gündelik yaşamına, toplumsal güvenliğine ve tüketim kültürüne duyulan nostaljik özlem.
 * **Ostpolitik:** Willy Brandt'ın 1969'dan itibaren Doğu Bloku ve Doğu Almanya (DDR) ile ilişkileri yumuşatmak için yürüttüğü *"Yakınlaşma Yoluyla Değişim"* (*Wandel durch Annäherung*) politikası.
 
 ### P-R
-* **Pax Westphalica (Vestfalya Barışı):** 1648'de Otuz Yıl Savaşları'nı bitiren, ulus-devlet egemenliğini ve uluslararası hukukun temellerini atan antlaşmalar bütünü.
+* **Pandektenrecht:** Pandekt Hukuku. Roma hukuku metinlerinin 19. yüzyıl Alman düşünürlerince modern dogmatik kavramlar piramidi olarak yeniden işlenmesi.
+* **Papas Kino:** "Babaların Sineması". 1950'ler Batı Almanyası'nın geçmişi unutturan ticari Heimatfilm ve melodramlarını alaya alan terim.
 * **Paulskirche Parlamentosu:** 1848 devrimleri sırasında Frankfurt'ta toplanan ilk demokratik pan-Alman parlamentosu.
+* **Pax Westphalica (Vestfalya Barışı):** 1648'de Otuz Yıl Savaşları'nı bitiren, ulus-devlet egemenliğini ve uluslararası hukukun temellerini atan antlaşmalar bütünü.
 * **Pünktlichkeit:** Dakiklik; Alman iş ve toplum kültüründe verilen zamana riayet etmenin ahlaki ve profesyonel zorunluluğu.
+* **Radbruchsche Formel:** Gustav Radbruch'un 1946 tarihli adalet formülü: *"Pozitif yasa ile adalet arasındaki çelişki dayanılmaz bir dereceye ulaşırsa, yasa adaletsizliğe boyun eğmeli ve geçersiz sayılmalıdır."*
 * **Realpolitik:** Otto von Bismarck'ın idealist doktrinler yerine somut güç dengelerine, pragmatizme ve devlet çıkarına (*Staatsräson*) dayalı dış politika doktrini.
 * **Reichstag:** Kutsal Roma'da İmparatorluk Meclisi; II. Reich ve Weimar döneminde ise Parlamento binası ve organı.
 * **Reine Vernunft (Saf Akıl):** Immanuel Kant'ın duyusal deneyimden bağımsız, a priori çalışan akıl yetisi.
@@ -106,6 +124,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Solidaritätszuschlag:** Yeniden birleşme sonrası Doğu eyaletlerinin altyapısını kalkındırmak için toplanan "Dayanışma Vergisi" (*Soli*).
 * **Soziale Marktwirtschaft:** Sosyal Piyasa Ekonomisi. Rekabetçi piyasa ilkelerini kapsamlı sosyal adalet ve refah devleti mekanizmalarıyla dengeleyen Alman ekonomi modeli.
 * **Sonderweg:** "Özel Yol Tezi". Almanya'nın Batı tipi demokratik burjuva devrimi yaşamayarak feodal-otokratik bir yoldan modernleştiğini savunan tarih tezi.
+* **Städtehanse:** Tüccar loncalarının yerini egemen şehir meclislerinin (Lübeck, Hamburg, Bremen, Rostock vb.) aldığı Hansa'nın ikinci ve en güçlü dönemi.
 * **Streitbare Demokratie:** "Savunan / Militan Demokrasi". Demokrasinin, kendisini ortadan kaldırmaya çalışan kişi ve partilere karşı özgürlük tanımama ve kapatma hakkı.
 * **Sturm und Drang:** "Fırtına ve Coşku". 18. yüzyıl sonunda rasyonalizme karşı coşkuyu, bireysel dehayı ve doğayı öne çıkaran edebiyat akımı.
 * **Subsidiaritätsprinzip:** Subsidiarite (Hizmette Yerellik) İlkesi; kararların yurttaşa en yakın idari birim (belediye, eyalet) tarafından alınması prensibi.
@@ -120,6 +139,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Vergangenheitsbewältigung:** "Geçmişle Yüzleşme ve Hesaplaşma". Almanya'nın Nasyonal Sosyalizm ve Holokost suçlarıyla yüzleşmek için yürüttüğü ahlaki, pedagojik ve toplumsal süreç.
 * **Verfassungspatriotismus:** Jürgen Habermas'ın "Anayasal Yurtseverlik" kavramı; etnik köken veya kan bağı yerine demokratik anayasal ilkelere bağlılık.
 * **Verfremdungseffekt (V-Effekt):** Bertolt Brecht'in Epik Tiyatro'da seyircinin illüzyona kapılmasını engelleyip rasyonel düşünmesini sağlayan "Yabancılaştırma Efekti".
+* **Volksgeist:** Tarihçi Hukuk Okulu ve Romantizmde bir milletin dilini, hukukunu ve kültürünü zaman içinde organik olarak oluşturan "Halkın Ruhu / Ortak Bilinci".
 * **Vorsprung durch Technik:** "Teknoloji ile Bir Adım Önde". Alman mühendisliğinin inovasyon ve kalite mottosu.
 * **Wandel durch Annäherung:** Willy Brandt ve Egon Bahr'ın Doğu Bloku ile diyaloğu savunan "Yakınlaşma Yoluyla Değişim" doktrini.
 * **Wandel durch Handel:** 1990–2022 arasında Rusya ile ticari ve enerji bağları kurarak barış sağlama teorisi (*Ticaret Yoluyla Değişim*).
@@ -127,6 +147,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Weltanschauung:** Dünya Görüşü; bireyin veya toplumun evreni, tarihi ve varoluşu anlamlandırma çerçevesi.
 * **Weltpolitik:** II. Wilhelm'in 1890 sonrası Bismarck'ın denge politikasını terk ederek deniz aşırı koloniler ve donanma gücüyle dünya liderliği arayışı.
 * **Westbindung:** Konrad Adenauer'in Batı Almanya'yı NATO, AET ve Batı demokrasilerine geri dönülemez şekilde bağlama stratejisi.
+* **Wie es eigentlich gewesen:** Leopold von Ranke'nin bilimsel tarihyazımının temel ilkesi: Tarihçinin geçmişi ahlaken yargılamak yerine "gerçekte nasıl cereyan ettiğini" nesnel kaynaklarla göstermesi ilkesi.
 * **Wirtschaftswunder:** II. Dünya Savaşı sonrasında Batı Almanya'da gerçekleşen "Ekonomik Mucize".
 
 ### Z
