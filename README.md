@@ -5,9 +5,9 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Docs](https://img.shields.io/badge/Docs-38%20Monografi-blue.svg)](#14-dizin-yapısı-ve-külliyat-modülleri)
+[![Docs](https://img.shields.io/badge/Docs-42%20Monografi-blue.svg)](#14-dizin-yapısı-ve-külliyat-modülleri)
 [![Language](https://img.shields.io/badge/Dil-Türkçe%20%7C%20Almanca%20%7C%20Latince-red.svg)](README.md)
-[![Status](https://img.shields.io/badge/Sürüm-Bütünleşik%20Akademik%20Külliyat%20v4.0-brightgreen.svg)](README.md)
+[![Status](https://img.shields.io/badge/Sürüm-Bütünleşik%20Akademik%20Külliyat%20v5.0-brightgreen.svg)](README.md)
 [![Web App](https://img.shields.io/badge/Web%20App-İnteraktif%20Portal-gold.svg)](index.html)
 
 > *"Germania, omnis a Gallis Raetisque et Pannoniis Rheno et Danuvio fluminibus, a Sarmatis Dacisque mutuo metu aut montibus separatur."*  
@@ -28,12 +28,12 @@ Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, klasik müzik,
 
 ## 🌟 Öne Çıkan Özellikler ve Araçlar
 
-* 🌐 **[İnteraktif Web Portalı (index.html)](index.html):** Canlı metin arama, 23 düğümlü interaktif kavram ağı (Knowledge Graph), 20 öğrenme kartı (Flashcards), 16 Federal Eyalet Atlası, Almanca sesli telaffuz motoru (Web Speech API), kronolojik zaman tüneli, terimler sözlüğü, alıntılar duvarı ve 16 soruluk bilgi yarışması (Quiz).
-* 📖 **38 Kapsamlı Akademik Monografi:** Antik Çağ'dan Zeitenwende ve Atomausstieg'e, Hanse Birliği'nden 1866 Königgrätz'a, Frankfurt Okulu'ndan Peenemünde roketlerine, Radbruch Formülü'nden Yeni Alman Sineması'na 12 temel modülde derinlemesine akademik incelemeler.
+* 🌐 **[İnteraktif Web Portalı (index.html)](index.html):** Canlı metin arama, 23 düğümlü interaktif kavram ağı (Knowledge Graph), 25 öğrenme kartı (Flashcards), 16 Federal Eyalet Atlası, Almanca sesli telaffuz motoru (Web Speech API), kronolojik zaman tüneli, terimler sözlüğü, alıntılar duvarı ve 25 soruluk bilgi yarışması (Quiz).
+* 📖 **42 Kapsamlı Akademik Monografi:** Antik Çağ'dan Zeitenwende ve Atomausstieg'e, Hanse Birliği'nden 1866 Königgrätz'a, Jena Reformları ve Kurtuluş Savaşları'ndan Romantizme, Kölner Dom'dan Modernist Mimarlık Tarihi'ne, Friedrich List'ten Bismarck Sosyal Devlet Devrimi'ne 12 temel modülde derinlemesine akademik incelemeler.
 * 🏛️ **16 Federal Eyalet Atlası:** Almanya'nın 16 eyaletinin başkent, nüfus, GSYİH, sanayi omurgası ve anayasal rollerini inceleyen interaktif rehber ve CLI modülü.
-* 📚 **[A'dan Z'ye Kavramlar Sözlüğü (docs/sozluk_ve_kavramlar.md)](docs/sozluk_ve_kavramlar.md):** 140+ Almanca tarih, felsefe, siyaset, mitoloji, sosyoloji ve hukuk teriminin etimolojik ve kavramsal analizi.
+* 📚 **[A'dan Z'ye Kavramlar Sözlüğü (docs/sozluk_ve_kavramlar.md)](docs/sozluk_ve_kavramlar.md):** 150+ Almanca tarih, felsefe, siyaset, mitoloji, sosyoloji ve hukuk teriminin etimolojik ve kavramsal analizi.
 * 🎓 **[Akademik Kaynakça ve Okuma Rehberi (docs/kaynakca_ve_okuma_rehberi.md)](docs/kaynakca_ve_okuma_rehberi.md):** 10 tematik alanda tasnif edilmiş birincil ve ikincil kaynaklar atlası.
-* 💻 **[Python Külliyat CLI Aracı (scripts/kulliyat.py)](scripts/kulliyat.py):** Terminal içi arama, istatistik analizi, eyaletler atlası (`--states`), 20 soruluk bilgi yarışması, 20 adet öğrenme kartı (`--flashcards`), interaktif kütüphane okuyucusu (`--interactive`), JSON API dışa aktarımı (`--json-export`) ve tek parça birleşik e-kitap dossier derleme aracı.
+* 💻 **[Python Külliyat CLI Aracı (scripts/kulliyat.py)](scripts/kulliyat.py):** Terminal içi arama, istatistik analizi, eyaletler atlası (`--states`), 25 soruluk bilgi yarışması, 25 adet öğrenme kartı (`--flashcards`), interaktif kütüphane okuyucusu (`--interactive`), JSON API dışa aktarımı (`--json-export`) ve tek parça birleşik e-kitap dossier derleme aracı.
 * ⚙️ **[Otomatik Bütünlük ve Bağlantı Testi (scripts/verify_integrity.py)](scripts/verify_integrity.py):** GitHub Actions CI ile entegre kırık link ve UTF-8 doğrulama sistemi.
 
 ---
@@ -97,7 +97,7 @@ Martin Luther'in 1517'de Wittenberg Saray Kilisesi kapısına astığı 95 Tez i
 
 ### Prusya Disiplini ve Bismarck'ın Reelpolitiği
 Mirabeau'nun *"Pek çok devlet bir orduya sahiptir; ancak Prusya'da bir ordunun devleti vardır"* tespitiyle özetlenen Prusya askeri-bürokratik disiplini, 19. yüzyılda Alman birliğinin ana motoru oldu. Şansölye Otto von Bismarck, 1871'de Versay Sarayı'nda II. Reich'ı ilan ederek Almanya'yı birleştirdi.  
-👉 *Ayrıntılı monografiler:* [Prusya Askeri Doktrini](docs/02_prusya_ve_imparatorluk/prusya_askeri_doktrini.md) ve [Bismarck Diplomasisi ve 1871 Birleşmesi](docs/02_prusya_ve_imparatorluk/bismarck_diplomasisi_ve_1871.md)
+👉 *Ayrıntılı monografiler:* [Prusya Askeri Doktrini](docs/02_prusya_ve_imparatorluk/prusya_askeri_doktrini.md), [Prusya Reformları ve Kurtuluş Savaşı](docs/02_prusya_ve_imparatorluk/prusya_reformlari_ve_1813_kurtulus_savasi.md) ve [Bismarck Diplomasisi ve 1871 Birleşmesi](docs/02_prusya_ve_imparatorluk/bismarck_diplomasisi_ve_1871.md)
 
 ---
 
@@ -132,14 +132,14 @@ Germen halkları, ortak bir proto-Germen dil kökünden türeyerek coğrafi dağ
 </p>
 
 Alman düşünce yapısı; felsefi sorgulama, sistematik mantık, toplumsal eleştiri ve derin varoluşsal arayışların birleşimidir.  
-👉 *Ayrıntılı felsefi monografiler:* [Kant, Hegel ve Alman İdealizmi](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md), [Frankfurt Okulu ve Eleştirel Teori](docs/05_felsefe_sanat_ve_sanayi/frankfurt_okulu_ve_elestirel_teori.md), [Nietzsche, Schopenhauer ve Varoluşçuluk](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md) ve [Bauhaus Tasarım Devrimi](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
+👉 *Ayrıntılı felsefi monografiler:* [Kant, Hegel ve Alman İdealizmi](docs/05_felsefe_sanat_ve_sanayi/kant_hegel_ve_alman_idealizmi.md), [Alman Romantizmi ve Doğa Felsefesi](docs/05_felsefe_sanat_ve_sanayi/alman_romantizmi_ve_doga_felsefesi.md), [Frankfurt Okulu ve Eleştirel Teori](docs/05_felsefe_sanat_ve_sanayi/frankfurt_okulu_ve_elestirel_teori.md), [Nietzsche, Schopenhauer ve Varoluşçuluk](docs/05_felsefe_sanat_ve_sanayi/nietzsche_ve_varolusculuk.md) ve [Bauhaus Tasarım Devrimi](docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
 
 ---
 
 ## 6. Kültür, Klasik Müzik, Sinema ve Tiyatro
 
 Almanya ve Avusturya coğrafyası, klasik müziğin, dışavurumcu sinemanın ve modern sahne sanatlarının en büyük başyapıtlarına can vermiştir:  
-👉 *Ayrıntılı monografiler:* [Alman Klasik Müziği ve Opera](docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md), [Alman Edebiyatı ve Tiyatrosu](docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md), [Weimar Dışavurumcu Sineması ve Bertolt Brecht](docs/06_kultur_ve_sanat/alman_disavurumcu_sinemasi_ve_tiyatrosu.md) ve [Yeni Alman Sineması ve Oberhausen Manifestosu](docs/06_kultur_ve_sanat/yeni_alman_sinemasi_ve_oberhausen.md)
+👉 *Ayrıntılı monografiler:* [Alman Klasik Müziği ve Opera](docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md), [Alman Edebiyatı ve Tiyatrosu](docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md), [Alman Mimarlık Tarihi: Gotikten Modernizme](docs/06_kultur_ve_sanat/alman_mimarisi_gotikten_modernizme.md), [Weimar Dışavurumcu Sineması ve Bertolt Brecht](docs/06_kultur_ve_sanat/alman_disavurumcu_sinemasi_ve_tiyatrosu.md) ve [Yeni Alman Sineması ve Oberhausen Manifestosu](docs/06_kultur_ve_sanat/yeni_alman_sinemasi_ve_oberhausen.md)
 
 ---
 
@@ -153,7 +153,7 @@ Almanya'nın küresel teknoloji liderliği, nükleer enerjiden çıkışı ve ye
 ## 8. Hukuk Felsefesi, Pandekt Hukuku, Grundgesetz ve Sosyal Piyasa
 
 Kıta Avrupası ve dünya hukukuna yön veren kavramsal ve anayasal doktrinler:  
-👉 *Ayrıntılı monografiler:* [Alman Hukuk Felsefesi, Pandekt Hukuku ve Radbruch Formülü](docs/08_hukuk_devlet_ve_ekonomi/alman_hukuk_felsefesi_ve_pandekt.md), [Grundgesetz ve Hukuk Devleti](docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md) ve [Sosyal Piyasa Ekonomisi ve Ordoliberalizm](docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md)
+👉 *Ayrıntılı monografiler:* [Alman Hukuk Felsefesi, Pandekt Hukuku ve Radbruch Formülü](docs/08_hukuk_devlet_ve_ekonomi/alman_hukuk_felsefesi_ve_pandekt.md), [Tarihçi İktisat Okulu ve Sosyal Devlet](docs/08_hukuk_devlet_ve_ekonomi/alman_iktisat_ekolu_ve_sosyal_devlet.md), [Grundgesetz ve Hukuk Devleti](docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md) ve [Sosyal Piyasa Ekonomisi ve Ordoliberalizm](docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md)
 
 ---
 
@@ -202,17 +202,22 @@ Almanya'nın çok merkezli polisentrik yapısı, eyaletlerin anayasal rolleri ve
 | **1648** | Vestfalya Barışı (*Pax Westphalica*) | Egemen devletler sistemi ve Kleinstaaterei onayı |
 | **1740–1786** | II. Friedrich (Büyük Friedrich) | Prusya'nın büyük askeri güce dönüşmesi ve Silezya fethi |
 | **1806** | Kutsal Roma'nın Lağvı | Napolyon işgali ve son imparator II. Franz'ın çekilmesi |
+| **1807** | Stein-Hardenberg Reformları | Prusya'da serfliğin lağvı ve modern yurttaş devleti |
 | **1810** | Berlin Üniversitesi Kuruluşu | Wilhelm von Humboldt araştırma-eğitim reformu |
 | **1812** | Grimm Kardeşler Masalları | Halkbilim ve milli hafıza derlemesinin başlangıcı |
+| **1813** | Leipzig Uluslar Muharebesi | Kurtuluş Savaşları (*Befreiungskriege*) ve Napolyon hezimeti |
 | **1834** | Zollverein (Alman Gümrük Birliği) | Siyasetten önce ekonomik birleşmenin tamamlanması |
+| **1841** | Friedrich List & Bebek Sanayi | *Erziehungszoll* ile genç sanayileri koruma doktrini |
 | **1848** | Paulskirche Meclisi | Başarısız liberal devrim ve anayasa girişimi |
 | **1866** | Königgrätz Muharebesi | Avusturya'nın elenmesi ve Küçük Almanya (*Kleindeutschland*) |
 | **1871** | Versay'da II. Reich'ın İlanı | Bismarck önderliğinde Alman Birliği'nin kurulması |
+| **1883–1889** | Bismarck Sosyal Güvenlik Devrimi | Dünyanın ilk zorunlu sağlık, kaza ve emeklilik sigortaları |
 | **1886** | Karl Benz ve İlk Otomobil Patenti| Dünyada modern karayolu ulaşımının doğuşu |
 | **1887** | "Made in Germany" Yasası | İngiliz damgasının küresel kalite mührüne dönüşmesi |
 | **1890** | Bismarck'ın Görevden Alınması | II. Wilhelm ve maceracı *Weltpolitik* dönemi |
 | **1900** | Bürgerliches Gesetzbuch (BGB) | Alman Medeni Kanunu'nun yürürlüğe girişi |
 | **1900** | Max Planck ve Kuantum Hipotezi | Modern kuantum fiziğinin doğuşu |
+| **1907** | Deutscher Werkbund'un Kuruluşu | Sanat ve sanayinin sentezi; modern endüstriyel tasarım |
 | **1914–1918** | I. Dünya Savaşı | İmparatorluğun çöküşü, yıkım ve açlık |
 | **1919** | Weimar Cumhuriyeti ve Bauhaus | İlk demokrasi deneyimi, modernizm ve kültür patlaması |
 | **1923** | Ruhr İşgali ve Hiperenflasyon | 1 Dolar = 4,2 Trilyon Mark; orta sınıfın mülksüzleşmesi |
@@ -240,15 +245,15 @@ Almanya'nın çok merkezli polisentrik yapısı, eyaletlerin anayasal rolleri ve
 
 ```text
 alman-kulliyati/
-├── index.html                                 <-- İnteraktif Web Ansiklopedisi (v4.0) & Eyalet Atlası
+├── index.html                                 <-- İnteraktif Web Ansiklopedisi (v5.0) & Eyalet Atlası
 ├── kulliyat.json                              <-- JSON API formatında tam metin veri seti
 ├── CONTRIBUTING.md                            <-- Katkı ve yazım ilkeleri rehberi
 ├── LICENSE                                    <-- MIT Lisansı
 ├── README.md                                  <-- Ana dizin ve başvuru belgesi
 ├── docs/
-│   ├── sozluk_ve_kavramlar.md                 <-- A'dan Z'ye 140+ terim sözlüğü
+│   ├── sozluk_ve_kavramlar.md                 <-- A'dan Z'ye 150+ terim sözlüğü
 │   ├── kaynakca_ve_okuma_rehberi.md           <-- 10 alanda akademik kaynakça atlası
-│   ├── alman_kulliyati_tum_metinler.md        <-- Bütünleşik tek parça e-kitap metni (v4.0)
+│   ├── alman_kulliyati_tum_metinler.md        <-- Bütünleşik tek parça e-kitap metni (v5.0)
 │   ├── 01_antik_ve_orta_cag/
 │   │   ├── teutoburg_ormani_ve_arminius.md
 │   │   ├── kutsal_roma_imparatorlugu.md
@@ -256,6 +261,7 @@ alman-kulliyati/
 │   │   └── hanse_birligi_ve_kuzey_ticareti.md
 │   ├── 02_prusya_ve_imparatorluk/
 │   │   ├── prusya_askeri_doktrini.md
+│   │   ├── prusya_reformlari_ve_1813_kurtulus_savasi.md
 │   │   ├── bismarck_diplomasisi_ve_1871.md
 │   │   ├── kleinstaaterei_yapisi.md
 │   │   └── avusturya_prusya_dualizmi_ve_1866.md
@@ -270,6 +276,7 @@ alman-kulliyati/
 │   │   └── felemenk_ve_iskandinav_iliskisi.md
 │   ├── 05_felsefe_sanat_ve_sanayi/
 │   │   ├── kant_hegel_ve_alman_idealizmi.md
+│   │   ├── alman_romantizmi_ve_doga_felsefesi.md
 │   │   ├── frankfurt_okulu_ve_elestirel_teori.md
 │   │   ├── nietzsche_ve_varolusculuk.md
 │   │   ├── bauhaus_tasarim_devrimi.md
@@ -277,6 +284,7 @@ alman-kulliyati/
 │   ├── 06_kultur_ve_sanat/
 │   │   ├── alman_klasik_muzigi_ve_opera.md
 │   │   ├── alman_edebiyati_ve_tiyatrosu.md
+│   │   ├── alman_mimarisi_gotikten_modernizme.md
 │   │   ├── alman_disavurumcu_sinemasi_ve_tiyatrosu.md
 │   │   └── yeni_alman_sinemasi_ve_oberhausen.md
 │   ├── 07_bilim_teknoloji_ve_sanayi/
@@ -287,7 +295,8 @@ alman-kulliyati/
 │   ├── 08_hukuk_devlet_ve_ekonomi/
 │   │   ├── sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md
 │   │   ├── grundgesetz_ve_hukuk_devleti.md
-│   │   └── alman_hukuk_felsefesi_ve_pandekt.md
+│   │   ├── alman_hukuk_felsefesi_ve_pandekt.md
+│   │   └── alman_iktisat_ekolu_ve_sosyal_devlet.md
 │   ├── 09_jeopolitik_ve_dis_politika/
 │   │   ├── almanya_avrupa_birligi_ve_hegemonya.md
 │   │   ├── ostpolitik_ve_dogu_avrupa_stratejisi.md

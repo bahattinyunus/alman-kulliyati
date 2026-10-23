@@ -1,6 +1,6 @@
-# Alman Külliyatı: Bütünleşik Külliyat Metni (v4.0)
+# Alman Külliyatı: Bütünleşik Külliyat Metni (v5.0)
 
-> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik, Havacılık, Sinema, Sosyoloji ve Energiewende'ye Kapsamlı Başvuru Eseri*
+> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Mimarlık, İktisat, Jeopolitik, Havacılık, Sinema, Sosyoloji ve Energiewende'ye Kapsamlı Başvuru Eseri*
 
 ---
 
@@ -14,6 +14,7 @@
 - **Prusya ve İmparatorluk:** [Bismarck Diplomasisi Ve 1871](#bismarck-diplomasisi-ve-1871)
 - **Prusya ve İmparatorluk:** [Kleinstaaterei Yapisi](#kleinstaaterei-yapisi)
 - **Prusya ve İmparatorluk:** [Prusya Askeri Doktrini](#prusya-askeri-doktrini)
+- **Prusya ve İmparatorluk:** [Prusya Reformlari Ve 1813 Kurtulus Savasi](#prusya-reformlari-ve-1813-kurtulus-savasi)
 - **20. Yüzyıl ve Harp Tarihi:** [Barbarossa Ve Lojistik Iflas](#barbarossa-ve-lojistik-iflas)
 - **20. Yüzyıl ve Harp Tarihi:** [Bolunme Ve 1990 Birlesmesi](#bolunme-ve-1990-birlesmesi)
 - **20. Yüzyıl ve Harp Tarihi:** [Hitlerin Stratejik Hatalari Ve Cokus](#hitlerin-stratejik-hatalari-ve-cokus)
@@ -21,6 +22,7 @@
 - **Germen Halkları ve Dil:** [Avusturya Ve Isvicre Ayrimi](#avusturya-ve-isvicre-ayrimi)
 - **Germen Halkları ve Dil:** [Felemenk Ve Iskandinav Iliskisi](#felemenk-ve-iskandinav-iliskisi)
 - **Germen Halkları ve Dil:** [Germen Dil Agaci Ve Lehceler](#germen-dil-agaci-ve-lehceler)
+- **Felsefe, Sanat ve Sanayi:** [Alman Romantizmi Ve Doga Felsefesi](#alman-romantizmi-ve-doga-felsefesi)
 - **Felsefe, Sanat ve Sanayi:** [Bauhaus Tasarim Devrimi](#bauhaus-tasarim-devrimi)
 - **Felsefe, Sanat ve Sanayi:** [Frankfurt Okulu Ve Elestirel Teori](#frankfurt-okulu-ve-elestirel-teori)
 - **Felsefe, Sanat ve Sanayi:** [Kant Hegel Ve Alman Idealizmi](#kant-hegel-ve-alman-idealizmi)
@@ -29,12 +31,14 @@
 - **Kültür, Müzik ve Edebiyat:** [Alman Disavurumcu Sinemasi Ve Tiyatrosu](#alman-disavurumcu-sinemasi-ve-tiyatrosu)
 - **Kültür, Müzik ve Edebiyat:** [Alman Edebiyati Ve Tiyatrosu](#alman-edebiyati-ve-tiyatrosu)
 - **Kültür, Müzik ve Edebiyat:** [Alman Klasik Muzigi Ve Opera](#alman-klasik-muzigi-ve-opera)
+- **Kültür, Müzik ve Edebiyat:** [Alman Mimarisi Gotikten Modernizme](#alman-mimarisi-gotikten-modernizme)
 - **Kültür, Müzik ve Edebiyat:** [Yeni Alman Sinemasi Ve Oberhausen](#yeni-alman-sinemasi-ve-oberhausen)
 - **Bilim, Teknoloji ve Ağır Sanayi:** [Alman Bilim Devrimi Ve Humboldt Modeli](#alman-bilim-devrimi-ve-humboldt-modeli)
 - **Bilim, Teknoloji ve Ağır Sanayi:** [Alman Havacilik Ve Roket Muhendisligi](#alman-havacilik-ve-roket-muhendisligi)
 - **Bilim, Teknoloji ve Ağır Sanayi:** [Alman Otomotiv Ve Agir Sanayi Tarihi](#alman-otomotiv-ve-agir-sanayi-tarihi)
 - **Bilim, Teknoloji ve Ağır Sanayi:** [Energiewende Ve Ekolojik Donusum](#energiewende-ve-ekolojik-donusum)
 - **Hukuk, Devlet ve Ekonomi:** [Alman Hukuk Felsefesi Ve Pandekt](#alman-hukuk-felsefesi-ve-pandekt)
+- **Hukuk, Devlet ve Ekonomi:** [Alman Iktisat Ekolu Ve Sosyal Devlet](#alman-iktisat-ekolu-ve-sosyal-devlet)
 - **Hukuk, Devlet ve Ekonomi:** [Grundgesetz Ve Hukuk Devleti](#grundgesetz-ve-hukuk-devleti)
 - **Hukuk, Devlet ve Ekonomi:** [Sosyal Piyasa Ekonomisi Ve Ordoliberalizm](#sosyal-piyasa-ekonomisi-ve-ordoliberalizm)
 - **Jeopolitik ve Dış Politika:** [Almanya Avrupa Birligi Ve Hegemonya](#almanya-avrupa-birligi-ve-hegemonya)
@@ -951,6 +955,140 @@ Prens Friedrich Karl'ın bir Prusya subayına söylediği rivayet edilen meşhur
 ---
 
 
+<!-- MODÜL: Prusya ve İmparatorluk -->
+<a id="prusya-reformlari-ve-1813-kurtulus-savasi"></a>
+
+# Prusya Reformları ve 1813 Kurtuluş Savaşları: Jena Felaketi, Stein-Hardenberg ve Leipzig Zaferi
+
+
+
+> *"Devlet, tebaasının fiziksel gücünü yönetmekle yetinemez; halkın moral ve zihinsel enerjisini uyandırmak, köylüyü serflikten çıkarıp vatanını savunan bir yurttaşa dönüştürmek zorundadır."*  
+> — **Karl Freiherr vom Stein**, *Nassau Muhtırası* (1807)
+
+> *"Ordu ile ulus arasında aşılmaz bir uçurum olamaz; bütün yurttaşlar vatanın doğuştan savunucularıdır."*  
+> — **Gerhard von Scharnhorst**, *Askeri Yeniden Yapılanma İlkeleri* (1808)
+
+---
+
+## 1. 1806 Jena-Auerstedt Felaketi: Eski Prusya'nın Çöküşü
+
+14 Ekim 1806'da Napolyon Bonapart'ın Fransız orduları, Jena ve Auerstedt çifte meydan muharebesinde Prusya ordusunu birkaç saat içinde darmadağın etti. II. Friedrich'in (Büyük Friedrich) 18. yüzyılda kurduğu, dünyanın en disiplinli mekanik askeri makinesi kabul edilen Prusya ordusu, Fransız İhtilali'nin yarattığı dinamik yurttaş ordusu (*Levée en masse*) karşısında tamamen iflas etti.
+
+Napolyon muzaffer bir edayla Berlin'e girdi; Brandenburg Kapısı'nın tepesindeki Quadriga heykelini sökerek ganimet olarak Paris'e götürdü. 1807 **Tilsit Barışı** ile Prusya:
+- Topraklarının ve nüfusunun yarısından fazlasını kaybetti.
+- Elbe nehrinin batısındaki tüm topraklarından çekilmeye zorlandı.
+- Ağır bir savaş tazminatına bağlandı ve ordusunun mevcudu azami 42.000 askerle sınırlandırıldı.
+
+Bu tarihi felaket, Prusya'nın ya köklü reformlarla küllerinden yeniden doğmasını ya da tarihten tamamen silinmesini gerektiren bir varoluş krizine dönüştü.
+
+---
+
+## 2. Sivil ve İdari Devrim: Stein ve Hardenberg Reformları
+
+Prusya Kralı III. Friedrich Wilhelm, devletin yeniden inşası için olağanüstü yetkilerle **Karl Freiherr vom Stein** ve ardından **Karl August von Hardenberg**'i başbakanlığa getirdi. Bu iki devlet adamı "yukarıdan aşağıya barışçıl bir ihtilal" gerçekleştirdi.
+
+```text
+Stein-Hardenberg Sivil Reformlarının Dört Sütunu:
+┌────────────────────────────────────────────────────────────────────────┐
+│ 1. Ekim Fermanı (Oktoberedikt - 1807):                                 │
+│    Serflik (Erbuntertänigkeit) ebediyen kaldırıldı. Köylüler şahsen    │
+│    hür kılındı; serbestçe evlenme, göç etme ve mülk edinme hakkı aldı. │
+├────────────────────────────────────────────────────────────────────────┤
+│ 2. Şehirler Kanunu (Städteordnung - 1808):                             │
+│    Belediye meclisleri halkın seçimine açıldı; kent sakinlerine yerel  │
+│    öz yönetim ve bütçe hakkı verilerek sivil yurttaşlık bilinci doğdu. │
+├────────────────────────────────────────────────────────────────────────┤
+│ 3. Loncaların Lağvı ve Ticaret Hürriyeti (Gewerbefreiheit - 1810):    │
+│    Orta Çağ lonca tekelleri kaldırılarak sanayi ve ticaretin önündeki  │
+│    feodal engeller temizlendi; serbest piyasa ekonomisi başlatıldı.   │
+├────────────────────────────────────────────────────────────────────────┤
+│ 4. Yahudi Emansipasyonu (Judenedikt - 1812):                           │
+│    Yahudilere vatandaşlık hakları, mülk edinme ve üniversiteye girme   │
+│    serbestisi tanınarak entelektüel ve ticari potansiyel seferber edildi.│
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 3. Askeri Rönesans: Scharnhorst, Gneisenau ve Clausewitz
+
+Askeri Reform Komisyonu'nun başına geçen **Gerhard von Scharnhorst**, yardımcısı **August Neidhardt von Gneisenau**, Hermann von Boyen ve genç **Carl von Clausewitz**, orduyu feodal soyluların mülkü olmaktan çıkarıp "Silahlanmış Ulus" (*Nation in Waffen*) haline getirdi:
+
+1. **Liyakat İlkesi:** Subaylık unvanı artık yalnızca soylu Junker ailelerine doğuştan bahşedilen bir imtiyaz olmaktan çıkarıldı; sınav, tahsil ve askeri liyakat zorunlu kılındı.
+2. **Onur Kırıcı Cezaların İlgası:** Askerleri sopa ve kırbaçla terbiye eden acımasız *Prügelstrafe* (dayak cezası) yasaklandı. Asker, korkuyla itaat eden bir teba değil, şerefli bir vatan savunucusu olarak görüldü.
+3. **Krumper Sistemi ve Gizli Seferberlik:** Tilsit Antlaşması'nın 42.000 asker sınırını aşmak için acemiler hızla temel eğitimden geçirilip terhis edildi (*Krümpersystem*). Kağıt üzerinde 42.000 görünen ordu, gerektiğinde 150.000 eğitimli yedek askeri seferber edebilecek gizli bir omurga kazandı.
+4. **Büyük Genelkurmay (*Großer Generalstab*):** Kararları tek bir komutanın kaprisine bırakmayan, harita, lojistik, strateji ve matematiksel planlama yürüten modern Genelkurmay teşkilatı kuruldu.
+
+---
+
+## 4. Kültürel Omurga: Wilhelm von Humboldt ve Berlin Üniversitesi
+
+1810 yılında kurulan **Berlin Üniversitesi** (bugünkü Humboldt Üniversitesi), eğitim bakanı **Wilhelm von Humboldt**'un ilkeleri doğrultusunda dünya yükseköğretimini devrimcileştirdi:
+- **Eğitim ve Araştırmanın Birliği (*Einheit von Forschung und Lehre*):** Üniversite sadece meslek öğreten bir lise değil, bizzat yeni bilgi üreten bir araştırma enstitüsüdür.
+- **Akademik Özgürlük (*Lehr- und Lernfreiheit*):** Profesörün ders içeriğinde, öğrencinin ise ilgi alanını seçmesinde devlet sansüründen bağımsızlığı.
+- Fichte, Schleiermacher ve Hegel gibi dev düşünürlerin ders verdiği bu kurum, Prusya'nın askeri gücünün ardındaki zihinsel motor oldu.
+
+---
+
+## 5. 1813 Kurtuluş Savaşları (*Befreiungskriege*) ve Leipzig Zaferi
+
+Napolyon'un 1812 Rusya seferindeki felaketi sonrasında Prusyalı General York von Wartenburg, Rus Çarı ile **Tauroggen Sözleşmesi**'ni imzalayarak Napolyon ittifakından koptu.
+
+17 Mart 1813'te Kral III. Friedrich Wilhelm, Breslau'dan tarihi bildirisini yayımladı: **"An mein Volk" (Halkıma)**. Prusya tarihinde ilk kez bir kral, tebaasına birer özgür yurttaş olarak sesleniyor ve vatan savunması için topyekûn seferberlik çağrısında bulunuyordu:
+
+```text
+1813 Kurtuluş Savaşının Tarihsel Sembolleri:
+┌────────────────────────────────────────────────────────────────────────┐
+│ • Eisernes Kreuz (Demir Haç):                                          │
+│   Karl Friedrich Schinkel tarafından tasarlanan nişan; altın veya gümüş│
+│   değil sade siyah demirden yapıldı. Rütbe veya asalet gözetilmeksizin │
+│   cephede kahramanlık gösteren erden generale herkese eşit verildi.    │
+├────────────────────────────────────────────────────────────────────────┤
+│ • Lützow Gönüllü Avcıları (Lützowsches Freikorps):                     │
+│   Üniversite öğrencileri ve şairlerin (Theodor Körner) katıldığı birlik.│
+│   Siyah ceket, kırmızı yaka biyeleri ve altın sarısı pirinç düğmeler:  │
+│   Modern Alman Bayrağı'nın renkleri (Schwarz-Rot-Gold) buradan doğdu!  │
+├────────────────────────────────────────────────────────────────────────┤
+│ • Landwehr ve Landsturm:                                               │
+│   17-40 yaş arası tüm sivil erkekleri kapsayan milli milis teşkilatı.  │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+### Leipzig Uluslar Muharebesi (*Völkerschlacht bei Leipzig* - 16–19 Ekim 1813)
+Saksonya ovalarında gerçekleşen bu muharebe, I. Dünya Savaşı'na kadar insanlık tarihinin gördüğü en büyük kara savaşıydı. 
+- **Güçler:** Prusya, Rusya, Avusturya ve İsveç koalisyonunun 365.000 askeri; Napolyon'un 225.000 kişilik ordusuna karşı.
+- Dört gün süren kanlı boğuşmada yaklaşık 100.000 asker öldü veya yaralandı.
+- **Sonuç:** Napolyon kesin bir hezimete uğrayarak Ren nehrinin gerisine çekilmek zorunda kaldı; Almanya topraklarındaki Fransız tahakkümü kalıcı olarak sona erdi.
+
+---
+
+## 6. Reformların ve Kurtuluşun Mirası
+
+1. **Modern Ulus Bilincinin Doğuşu:** 1813 savaşları, Alman coğrafyasında dağınık yaşayan prenslik tebaasını ortak bir vatan ve özgürlük bilincinde birleştirdi.
+2. **Askeri Doktrinin Zaferi:** Scharnhorst ve Gneisenau'nun kurduğu esnek ordu mimarisi, yarım asır sonra Moltke önderliğinde 1866 Königgrätz ve 1870 Sedan zaferlerini doğuracak olan Prusya harp sanatının temelini attı.
+3. **1815 Restorasyonu ve Hayal Kırıklığı:** Napolyon yenilmesine rağmen Viyana Kongresi (Metternich sistemi) liberal ve demokratik anayasa taleplerini bastırdı; bu gerilim 1848 Mart Devrimleri'ni hazırlayan ana fay hattı oldu.
+
+---
+
+## 7. Külliyat İçi Bağlantılar ve Kaynakça
+
+### Külliyat İçi Bağlantılar
+- **Prusya Askeri Doktrini**
+- **Bismarck Diplomasisi ve 1871 Birleşmesi**
+- **Alman Dualizmi ve 1866 Savaşı**
+- [Alman Bilim Devrimi ve Humboldt Modeli](../07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md)
+
+### Seçilmiş Akademik Kaynakça
+1. **Clark, Christopher.** *Iron Kingdom: The Rise and Downfall of Prussia, 1600–1947.* Harvard University Press, 2006.
+2. **Nipperdey, Thomas.** *Deutsche Geschichte 1800–1866: Bürgerwelt und starker Staat.* C.H. Beck, München, 1983.
+3. **Craig, Gordon A.** *The Politics of the Prussian Army: 1640–1945.* Oxford University Press, 1955.
+4. **Paret, Peter.** *Clausewitz and the State: The Man, His Theories, and His Times.* Princeton University Press, 1985.
+5. **Meinecke, Friedrich.** *Das Zeitalter der deutschen Erhebung (1795–1815).* Bielefeld, 1906.
+
+
+---
+
+
 <!-- MODÜL: 20. Yüzyıl ve Harp Tarihi -->
 <a id="barbarossa-ve-lojistik-iflas"></a>
 
@@ -1729,6 +1867,131 @@ Kuzeyden Güneye Doğru Lehçe Yelpazesi:
 - **Waterman, John T.**, *A History of the German Language*, University of Washington Press, 1976.
 - **König, Werner**, *dtv-Atlas Deutsche Sprache*, Deutscher Taschenbuch Verlag, 2011 (17. Baskı).
 - **Wells, C. J.**, *German: A Linguistic History to 1945*, Oxford University Press, 1987.
+
+
+---
+
+
+<!-- MODÜL: Felsefe, Sanat ve Sanayi -->
+<a id="alman-romantizmi-ve-doga-felsefesi"></a>
+
+# Alman Romantizmi ve Doğa Felsefesi: Sehnsucht, Mavi Çiçek ve Schelling
+
+
+
+> *"Dünya romantize edilmelidir. Böylece orijinal anlamına yeniden kavuşur. Bayağı olana yüce bir anlam, alışıldık olana gizemli bir vakar, bilinen olana bilinmezin haşmetini, sonlu olana sonsuzluğun parıltısını verdiğimde onu romantize etmiş olurum."*  
+> — **Novalis** (Friedrich von Hardenberg), *Fragmente* (1798)
+
+> *"Doğa görünür ruhtur; ruh ise görünmez doğadır. Bu yüzden bizim dışımızdaki doğa ile içimizdeki zihin zorunlu bir birlik ve uyum içindedir."*  
+> — **Friedrich Wilhelm Joseph Schelling**, *Ideen zu einer Philosophie der Natur* (1797)
+
+---
+
+## 1. Giriş: Aydınlanma Rasyonalizmine Ruhsal İsyan
+
+18. yüzyılın sonunda Jena, Berlin ve Heidelberg merkezli olarak doğan **Alman Romantizmi** (*Deutsche Romantik*), Aydınlanma'nın mekanik ve soğuk rasyonalizmine, Fransız pozitivizmine ve sanayileşmenin ruhsuzlaştırdığı dünyasına karşı tarihin en köklü entelektüel, estetik ve varoluşsal başkaldırısıdır.
+
+Fransız Romantizmi daha çok siyasal ve toplumsal bir karaktere sahipken; Alman Romantizmi metafizik, mitolojik, doğa felsefesi (*Naturphilosophie*) ve içsel bilinçdışının keşfiyle şekillenmiştir. Bu hareket; rasyonel aklın sınırlarını aşarak rüyayı, geceyi, doğanın canlı organizmasını ve sonsuzluk arayışını merkeze almıştır.
+
+```text
+Alman Romantizminin Üç Büyük Dönemi:
+┌────────────────────────────────────────────────────────────────────────┐
+│ 1. ERKEN ROMANTİZM (Frühromantik - Jena Çevresi, 1795–1804):           │
+│ • Temsilciler: Novalis, Schlegel Kardeşler, Tieck, Schelling, Fichte   │
+│ • Odak: Evrensel ilerici şiir, doğa felsefesi, felsefe-sanat sentezi.  │
+├────────────────────────────────────────────────────────────────────────┤
+│ 2. YÜKSEK ROMANTİZM (Hochromantik - Heidelberg Çevresi, 1804–1815):     │
+│ • Temsilciler: Achim von Arnim, Clemens Brentano, Grimm Kardeşler      │
+│ • Odak: Halk şarkıları (Des Knaben Wunderhorn), masallar, milli hafıza.│
+├────────────────────────────────────────────────────────────────────────┤
+│ 3. GEÇ ROMANTİZM (Spätromantik - Berlin & Nürnberg, 1815–1835):       │
+│ • Temsilciler: E.T.A. Hoffmann, Joseph von Eichendorff, Heinrich Heine │
+│ • Odak: Tefrikanın tekinsizliği (Unheimliche), gotik, melankoli, ironi.│
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 2. Anahtar Kavramlar ve Alman Ruhunun Kodları
+
+Alman Romantizmi, Batı düşünce dünyasına başka hiçbir dilde tam karşılığı bulunmayan derin varoluşsal kavramlar kazandırmıştır:
+
+```text
+Romantik Zihniyet Sözlüğü:
+┌─────────────────────────┬───────────────────────────────────────────────┐
+│ KAVRAM                  │ ANLAMI VE VAROLUŞSAL BOYUTU                   │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Sehnsucht               │ Asla ulaşılamayacak sonsuz bir hedefe, yuvaya  │
+│                         │ veya aşka duyulan derin, melankolik özlem.    │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Die Blaue Blume         │ Novalis'in simgesi: Sonsuz bilginin, aşkın ve │
+│ (Mavi Çiçek)            │ doğa sırlarının ulaşılamaz metafizik sembolü. │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Waldeinsamkeit          │ Ormanın derinliklerindeki dingin yalnızlık ve │
+│                         │ doğanın kozmik canlılığıyla bütünleşme hazzı. │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Fernweh                 │ Sıla hasretinin (Heimweh) zıttı: Bilinmeyen   │
+│                         │ uzak diyarlara ve ufuklara duyulan derin arzu.│
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Romantische Ironie      │ Sanatçının kendi yarattığı eserin mutlak      │
+│                         │ olmadığını bilerek ona mesafelenme özgürlüğü. │
+└─────────────────────────┴───────────────────────────────────────────────┘
+```
+
+---
+
+## 3. Friedrich Schelling ve Doğa Felsefesi (*Naturphilosophie*)
+
+Aydınlanma ve Descartes felsefesi doğayı insan aklının emrinde cansız, mekanik bir saat düzeneği (*Res extensa*) olarak görüyordu. **Friedrich Wilhelm Joseph Schelling** (1775–1854), bu mekanist dünya görüşünü yıkarak doğayı yaşayan, organik ve kendini kademe kademe bilinçlendiren dinamik bir organizma olarak tanımladı:
+
+1. **Özne-Nesne Özdeşliği:** Doğa ile zihin iki ayrı töz değil, tek bir Mutlak'ın iki farklı kutbudur. Doğa bilinçsiz zihindir, zihin ise bilince ulaşmış doğadır.
+2. **Kozmik Kademelenme:** Cansız madde, manyetizma, elektrik, kimyasal süreçler, bitkisel yaşam, hayvanlık ve nihayet insanda doruğa çıkan felsefi bilinç; doğanın kendi kendini kavrama serüvenidir.
+3. **Bilimlere Etkisi:** Schelling'in doğa felsefesi; Hans Christian Ørsted'in elektromanyetizmayı keşfetmesinden, Alexander von Humboldt'un küresel ekoloji ve coğrafya bilimine kadar 19. yüzyıl Alman doğa bilimlerine ilham vermiştir.
+
+---
+
+## 4. Novalis: Büyülü İdealizm ve "Geceye Övgüler"
+
+Romantizmin dahi şairi **Novalis** (1772–1801), mesleği olan maden mühendisliği ile mistik felsefeyi birleştiren istisnai bir figürdü. Genç yaşta vefat eden nişanlısı Sophie von Kühn'ün ardından yazdığı **Hymnen an die Nacht** (Geceye Övgüler - 1800), Aydınlanma'nın sembolü olan "Gündüz"e karşı, gizemin, aşkın ve ölümün krallığı olan "Gece"yi yüceltir:
+
+- **Büyülü İdealizm (*Magischer Idealismus*):** Dış dünya, iç dünyamızın bir yansımasıdır. İnsan zihni doğayı yeniden kutsal ve şiirsel bir mekân kılma gücüne sahiptir.
+- **Heinrich von Ofterdingen:** Novalis'in tamamlayamadığı romanında beliren **Mavi Çiçek** (*Blaue Blume*), maddiyatçı burjuva hayatının ötesindeki ruhsal arayışın evrensel simgesi haline geldi.
+
+---
+
+## 5. Görsel Zirve: Caspar David Friedrich ve Yüce Doğanın Resmi
+
+Alman Romantizminin felsefi ve edebi vizyonu, ressam **Caspar David Friedrich**'in (1774–1840) tuvallerinde ölümsüzleşti. Friedrich, geleneksel manzara resmini dini ve varoluşsal bir tapınmaya dönüştürdü:
+
+* **Der Wanderer über dem Nebelmeer (Sisler Denizinde Gezgin - 1818):** Sırtı izleyiciye dönük bir figür (*Rückenfigur*), sarp kayalıkların üstünden sonsuz sis dalgalarını izler. Bu tablo; bireyin yalnızlığını, doğanın görkemini ve sonsuzluk karşısındaki huşusunu özetler.
+* **Mönch am Meer (Deniz Kenarında Keşiş - 1810):** Boş ve fırtınalı bir ufuk çizgisi karşısında küçücük kalan bir keşiş. İnsanın kozmik varoluş karşısındaki kırılganlığının manifestosu.
+* **Das Eismeer (Buz Denizi - 1824):** Kutup buzullarının ezdiği batan bir gemi. İnsan kibrinin ve teknolojisinin doğanın haşmeti karşısındaki yenilgisi.
+
+---
+
+## 6. E.T.A. Hoffmann ve Bilinçdışının Keşfi
+
+Geç Romantizmin en üretken ismi **E.T.A. Hoffmann** (1776–1822), rasyonel burjuva dünyasının hemen altındaki karanlık, tekinsiz (*Das Unheimliche*) ve grotesk katmanları edebiyata taşıdı:
+- *Der Sandmann* (Kum Adam): Sigmund Freud'un "Tekinsizlik" psikanalitik makalesine temel oluşturan otomat kız Olimpia ve göz çıkarma korkusu.
+- *Kater Murr* (Kedi Murr'un Hayat Görüşleri): Hayvan bilinci ile çılgın müzisyen Kreisler'in iç dünyasının iç içe geçtiği çok katmanlı modern anlatı tekniği.
+- Hoffmann'ın mirası; Edgar Allan Poe, Dostoyevski, Franz Kafka ve Alman Dışavurumcu sinemasına doğrudan esin kaynağı olmuştur.
+
+---
+
+## 7. Külliyat İçi Bağlantılar ve Kaynakça
+
+### Külliyat İçi Bağlantılar
+- **Kant, Hegel ve Alman İdealizmi**
+- **Nietzsche ve Varoluşçuluk**
+- [Alman Edebiyatı ve Tiyatrosu](../06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md)
+- [Alman Dışavurumcu Sineması ve Tiyatrosu](../06_kultur_ve_sanat/alman_disavurumcu_sinemasi_ve_tiyatrosu.md)
+
+### Seçilmiş Akademik Kaynakça
+1. **Safranski, Rüdiger.** *Romantik: Eine deutsche Affäre.* Carl Hanser Verlag, München, 2007.
+2. **Béguin, Albert.** *L'Âme romantique et le Rêve: Essai sur le romantisme allemand et la poésie française.* Corti, Paris, 1939.
+3. **Novalis.** *Werke, Tagebücher und Briefe.* (Hrsg. von Hans-Joachim Mähl und Richard Samuel), Hanser Verlag, 1978.
+4. **Schelling, Friedrich Wilhelm Joseph.** *Ideen zu einer Philosophie der Natur.* Leipzig, 1797.
+5. **Heine, Heinrich.** *Die romantische Schule.* Hamburg, 1836.
 
 
 ---
@@ -2684,6 +2947,140 @@ Wagner, eserlerinin sahnelenmesi için orkestra çukurunu görünmez kılan, sey
 
 
 <!-- MODÜL: Kültür, Müzik ve Edebiyat -->
+<a id="alman-mimarisi-gotikten-modernizme"></a>
+
+# Alman Mimarlık Tarihi: Gotik Katedrallerden Schinkel'e, Werkbund'dan Bauhaus'a
+
+
+
+> *"Tüm görsel sanatların nihai gayesi eksiksiz binadır! Mimaride zanaat ile sanat, teknik ile ruh ayrılmaz bir bütün oluşturur."*  
+> — **Walter Gropius**, *Bauhaus Manifestosu* (1919)
+
+> *"Less is more." (Az çoktur.)*  
+> — **Ludwig Mies van der Rohe**
+
+---
+
+## 1. Giriş: Taşın ve Çeliğin Felsefesi
+
+Alman mimarlık mirası, salt bir inşa tekniği değil; Kutsal Roma'nın polisentrik çok parçalılığını, Prusya'nın geometrik rasyonelliğini, sanayi devriminin mühendislik dehasını ve modernizmin süsten arınmış saf form arayışını yansıtan bir uygarlık aynasıdır.
+
+Orta Çağ'ın göğe yükselen gotik kulelerinden (Köln Katedrali), Karl Friedrich Schinkel'in neoklasik Berlin'ine; Peter Behrens'in AEG fabrikalarından Walter Gropius ve Mies van der Rohe'nin Bauhaus devrimine kadar Alman mimarisi, küresel yapı kültürünün en radikal dönüşümlerine öncülük etmiştir.
+
+```text
+Alman Mimarlık Tarihinin Beş Büyük Çağı:
+┌────────────────────────────────────────────────────────────────────────┐
+│ 1. ORTA ÇAĞ VE GOTİK (1200–1500):                                      │
+│ • Kölner Dom (Taş Gotiği), Tuğla Gotiği (Backsteingotik - Lübeck).     │
+├────────────────────────────────────────────────────────────────────────┤
+│ 2. BAROK VE ROKOKO ÇOĞULLUĞU (1650–1780):                              │
+│ • Würzburg Residenz (Balthasar Neumann), Sanssouci Sarayı (Potsdam).   │
+├────────────────────────────────────────────────────────────────────────┤
+│ 3. PRUSYA NEOKLASİZMİ (1800–1840):                                     │
+│ • Karl Friedrich Schinkel: Altes Museum, Schauspielhaus, Bauakademie.  │
+├────────────────────────────────────────────────────────────────────────┤
+│ 4. DEUTSCHER WERKBUND VE ENDÜSTRİYEL TASARIM (1907–1919):              │
+│ • Peter Behrens: AEG Türbin Fabrikası (Tasarım ve mimarlık sentezi).   │
+├────────────────────────────────────────────────────────────────────────┤
+│ 5. BAUHAUS VE YENİ NESNELLİK (1919–1933):                              │
+│ • Walter Gropius & Mies van der Rohe: Dessau Bauhaus, Uluslararası Üslup.│
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 2. Gotik Anıtlar: Kölner Dom ve Tuğla Gotiği (*Backsteingotik*)
+
+### 1. Köln Katedrali (Kölner Dom): 632 Yıllık Bir Sabır Destanı
+1248 yılında Fransız gotik üslubundan esinlenerek Üç Kralın (Magi) kutsal emanetlerini barındırmak için temeli atılan **Köln Katedrali**, Reformasyon ve savaşlar nedeniyle yüzyıllarca yarım kaldı.
+- 19. yüzyıl Romantizminin ve Alman milli birliği arayışının etkisiyle 1842'de inşaat yeniden başlatıldı.
+- 1880 yılında İmparator I. Wilhelm'in katılımıyla tamamlanan katedral, 157 metrelik ikiz kuleleriyle o tarihte dünyanın en yüksek insan yapımı binası oldu.
+- İskelet sistemi, kaburgalı tonozları ve devasa vitray pencereleriyle Kölner Dom, Gotik mimarinin mutlak doruk noktasıdır.
+
+### 2. Tuğla Gotiği (*Backsteingotik*)
+Kuzey Denizi ve Baltık Havzası'ndaki Hansa şehirlerinde (Lübeck, Stralsund, Wismar, Rostock) doğal taş yatakları bulunmadığı için mimarlar yerel kilden pişirilen kırmızı tuğlalarla benzersiz bir üslup geliştirdiler:
+- **Lübeck Aziz Meryem Kilisesi (Marienkirche):** Dünyanın en yüksek tuğla tonozuna (38.5 metre) sahip olup 70'ten fazla Baltık kentine mimari prototip olmuştur.
+
+---
+
+## 3. Prusya Neoklasizmi: Karl Friedrich Schinkel (1781–1841)
+
+Berlin'i "Spree Nehri Üzerindeki Atina"ya dönüştüren dahi mimar ve şehir plancısı **Karl Friedrich Schinkel**, Antik Yunan ideallerini Prusya'nın aydınlanmış devlet anlayışıyla buluşturdu:
+
+```text
+Schinkel'in Berlin Başyapıtları:
+┌─────────────────────────┬───────────────────────────────────────────────┐
+│ ESER                    │ MİMARİ KARAKTER VE ÖNEMİ                      │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Altes Museum            │ 18 İyonik sütunlu anıtsal revakı ve merkezdeki│
+│ (Eski Müze - 1823–1830) │ panteon kubbesiyle kamuya açık ilk modern müze.│
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Schauspielhaus          │ Gendarmenmarkt meydanında kusursuz oranlar ve │
+│ (Konzerthaus Berlin)    │ tiyatro salonunun akustiğinde doruk noktası. │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Bauakademie             │ Kırmızı tuğla ve pişmiş toprak kabartmalarıyla│
+│ (Mimarlık Akademisi)    │ modern iskelet mimarisinin ilk öncüsü (1836). │
+├─────────────────────────┼───────────────────────────────────────────────┤
+│ Eisernes Kreuz          │ Schinkel mimar olmakla kalmayıp Prusya'nın    │
+│ (Demir Haç Nişanı)      │ efsanevi Demir Haç nişanını da tasarlamıştır. │
+└─────────────────────────┴───────────────────────────────────────────────┘
+```
+
+---
+
+## 4. Deutscher Werkbund (1907) ve Peter Behrens: Endüstriyel Tasarımın Doğuşu
+
+1907 yılında Münih'te Hermann Muthesius öncülüğünde kurulan **Deutscher Werkbund**, geleneksel zanaatkârlar ile büyük sanayi devlerini (Siemens, AEG) bir araya getirerek modern tasarımın ve kurumsal kimliğin temellerini attı.
+
+### Peter Behrens ve AEG Türbin Fabrikası (1909 - Berlin Moabit)
+Mimar **Peter Behrens**, tarihin ilk "Kurumsal Tasarımcısı" (*Corporate Designer*) oldu:
+- AEG için sadece fabrika binalarını değil; elektrikli su ısıtıcılarını, logoları, yazı tiplerini ve sokak lambalarını tasarladı.
+- 1909'da inşa ettiği **AEG Turbinenhalle**, çelik taşıyıcı iskeleti ve devasa cam perdeleriyle bir fabrikayı adeta bir "modern sanayi tapınağına" dönüştürdü.
+- *Tarihsel Mucize:* Peter Behrens'in Berlin'deki atölyesinde aynı dönemde üç genç stajyer yan yana çalışıyordu: **Walter Gropius**, **Ludwig Mies van der Rohe** ve **Le Corbusier**! Modern mimarlık bu atölyede mayalandı.
+
+---
+
+## 5. Bauhaus Devrimi (1919–1933): Form Follows Function
+
+1919 yılında Weimar'da Walter Gropius tarafından kurulan ve daha sonra Dessau ve Berlin'e taşınan **Bauhaus Sanat ve Tasarım Okulu**, 20. yüzyıl görsel kültürünü kökten değiştirdi:
+
+1. **Süsten Arınma:** Tarihselci süslemeler, eklektik kolonlar ve burjuva yaldızları terk edildi; yerine saf geometrik hacimler, çelik borular, beton ve cam getirildi.
+2. **Dessau Bauhaus Binası (1925–1926):** Walter Gropius'un tasarladığı bina; asimetrik kanatları, cam perde cephesi (*Glass curtain wall*) ve atölyeleriyle modern mimarlığın manifestosu oldu.
+3. **Mies van der Rohe ve Evrensel Mekân:** Son Bauhaus direktörü Mies van der Rohe, *"Less is more"* (Az çoktur) ilkesiyle taşıyıcı duvarları ortadan kaldırarak akışkan, şeffaf ve çelik-cam iskeletli evrensel mekânlar yarattı (1929 Barselona Pavyonu).
+
+---
+
+## 6. Savaş Sonrası Yeniden İnşa ve Çağdaş İkonlar
+
+II. Dünya Savaşı'nda yerle bir olan Alman şehirlerinin yeniden inşası iki farklı felsefeyi çarpıştırdı: Tarihi dokunun aslına sadık rekonstrüksiyonu (Münih, Dresden Frauenkirche) ve radikal modernist yeni şehir planları (Batı Berlin Hansaviertel, Frankfurt).
+
+* **Berlin Hansaviertel (1957 Interbau):** Alvar Aalto, Walter Gropius ve Oscar Niemeyer'in katılımıyla Soğuk Savaş Batı Bloku'nun yeşillikler içindeki modern konut manifestosu.
+* **Münih Olimpiyat Parkı ve Çadır Çatısı (1972):** Mimar Günter Behnisch ve mühendis **Frei Otto**'nun tasarladığı saydam ve hafif asma-germe membran çatılar, savaştan çıkan "Yeni, Aydınlık ve Demokratik Almanya" imajını dünyaya sundu.
+* **Berlin Reichstag Cam Kubbesi (1999):** Norman Foster'ın 1990 birleşmesi sonrasında tarihi meclis binasının tepesine yerleştirdiği cam kubbe; halkın meclis salonundaki vekilleri yukarıdan şeffafça izleyebildiği anayasal demokrasi metaforudur.
+* **Elbphilharmonie Hamburg (2017):** Herzog & de Meuron tarafından tarihi bir liman kakao deposunun (Kaispeicher) üzerine kondurulan dalga formundaki cam kristal kule; Hansa liman geleneği ile akustik mühendisliğinin çağdaş zirvesidir.
+
+---
+
+## 7. Külliyat İçi Bağlantılar ve Kaynakça
+
+### Külliyat İçi Bağlantılar
+- [Bauhaus Tasarım Devrimi](../05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md)
+- [Mittelstand ve DIN Standartları](../05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md)
+- [Hanse Birliği ve Kuzey Ticareti](../01_antik_ve_orta_cag/hanse_birligi_ve_kuzey_ticareti.md)
+- [Prusya Askeri Doktrini](../02_prusya_ve_imparatorluk/prusya_askeri_doktrini.md)
+
+### Seçilmiş Akademik Kaynakça
+1. **Pevsner, Nikolaus.** *Pioneers of Modern Design: From William Morris to Walter Gropius.* Yale University Press, 2005.
+2. **Frampton, Kenneth.** *Modern Architecture: A Critical History.* Thames & Hudson, 2020.
+3. **Nerdinger, Winfried.** *Geschichte der Architektur: Vom Alten Ägypten bis heute.* C.H. Beck, München, 2012.
+4. **Schinkel, Karl Friedrich.** *Sammlung architektonischer Entwürfe.* Berlin, 1828.
+5. **Droste, Magdalena.** *Bauhaus: 1919–1933.* Taschen, Köln, 2019.
+
+
+---
+
+
+<!-- MODÜL: Kültür, Müzik ve Edebiyat -->
 <a id="yeni-alman-sinemasi-ve-oberhausen"></a>
 
 # Yeni Alman Sineması (Neuer Deutscher Film): Oberhausen Manifestosu, Herzog, Fassbinder ve Wenders
@@ -3396,6 +3793,155 @@ Radbruch Formülü, Nürnberg Uluslararası Askeri Ceza Mahkemesi'nde Nazi suçl
 3. **Wieacker, Franz.** *Privatrechtsgeschichte der Neuzeit unter besonderer Berücksichtigung der deutschen Entwicklung.* Vandenhoeck & Ruprecht, Göttingen, 1967.
 4. **Alexy, Robert.** *Begriff und Geltung des Rechts.* Karl Alber Verlag, Freiburg/München, 1992.
 5. **Windscheid, Bernhard.** *Lehrbuch des Pandektenrechts.* Düsseldorf, 1862.
+
+
+---
+
+
+<!-- MODÜL: Hukuk, Devlet ve Ekonomi -->
+<a id="alman-iktisat-ekolu-ve-sosyal-devlet"></a>
+
+# Alman Tarihçi İktisat Okulu ve Sosyal Devletin Doğuşu: List, Schmoller ve Bismarck'ın Reformları
+
+
+
+> *"Üretim güçlerini yaratma gücü, servetin kendisinden kıyaslanamaz derecede daha önemlidir."*  
+> — **Friedrich List**, *Das nationale System der politischen Ökonomie* (1841)
+
+> *"İşçiye emeklilik hakkı sağlayan bir devlete karşı işçi isyan etmez; o devlet artık onun da koruyucusudur. Sosyal sigorta, ihtilale karşı en ucuz ve en etkili sigortadır."*  
+> — **Otto von Bismarck**, *Reichstag Konuşması* (1881)
+
+---
+
+## 1. Giriş: İngiliz Liberalizmine Tarihselci İtiraz
+
+19. yüzyılda Adam Smith, David Ricardo ve John Stuart Mill'in geliştirdiği İngiliz Klasik İktisat teorisi; serbest ticaretin, piyasa dengesinin ve bireysel çıkar maksimizasyonunun tüm dünyada ve her çağda geçerli evrensel kanunlar olduğunu savunuyordu.
+
+Almanya ise bu soyut ve evrenselci yaklaşıma radikal bir itiraz geliştirdi: **Alman Tarihçi İktisat Okulu** (*Historische Schule der Nationalökonomie*). Alman iktisatçılarına göre ekonomik süreçler matematikten ibaret mekanik bir sistem değil; her ulusun tarihsel gelişim düzeyine, ahlaki değerlerine, hukuk düzenine ve devlet politikalarına sıkı sıkıya bağlı canlı bir kültürel organizmadır.
+
+Bu düşünce ekolü; **Friedrich List**'in ulusal sanayileşme doktrininden, **Gustav von Schmoller**'in sosyal reformculuğuna ve nihayet **Otto von Bismarck**'ın dünyada ilk kez kurduğu modern refah devleti (*Sozialstaat*) mimarisine uzanan çığır açıcı bir dönüşüm yarattı.
+
+---
+
+## 2. Friedrich List ve Ulusal İktisat Sistemi
+
+Tarihçi ekolün öncüsü kabul edilen **Friedrich List** (1789–1846), 1841 tarihli başyapıtı *Das nationale System der politischen Ökonomie* (Milli Ekonomi Sistemi) ile küresel kalkınma iktisadının temellerini attı.
+
+List, İngiltere'nin dünya ticaretindeki tekelini korumak için az gelişmiş ülkelere "serbest ticaret" vaaz ettiğini, oysa kendisinin asırlarca uyguladığı katı korumacı gümrük politikaları sayesinde zenginleştiğini vurgulayarak ünlü benzetmesini yaptı:
+> *"Zirveye tırmandıktan sonra arkasından gelenler tırmanamasın diye merdiveni tekmeleyip atmak!"*
+
+```text
+List'in İktisadi Doktrini:
+┌────────────────────────────────────────────────────────────────────────┐
+│ 1. Bebek Sanayi Tezi (Erziehungszoll):                                 │
+│    Gelişmekte olan bir ülkenin genç sanayileri, yabancı devlerle açık  │
+│    rekabete dayanamaz. Sanayi olgunlaşana kadar yüksek gümrüklerle     │
+│    korunmalı; rekabet gücü kazandıktan sonra serbest ticarete açılmalıdır.│
+├────────────────────────────────────────────────────────────────────────┤
+│ 2. Üretici Güçler Teorisi (Theorie der Produktivkräfte):              │
+│    Bir milletin zenginliği elindeki mevcut mallarla değil; eğitim,     │
+│    mühendislik, altyapı ve kurumsal kapasitesiyle ölçülür.             │
+├────────────────────────────────────────────────────────────────────────┤
+│ 3. Demiryolları ve Zollverein:                                        │
+│    List, Alman devletlerinin gümrük duvarlarını kaldırıp (Zollverein) │
+│    ülkeyi çelik raylarla birbirine bağlamasının milli birliğin ön şartı│
+│    olduğunu savunmuştur.                                               │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 3. Tarihçi Okulun İki Kuşağı ve "Kürsü Sosyalistleri"
+
+Alman Tarihçi Okulu iki temel kuşak halinde kurumsallaştı:
+
+### 1. Eski Tarihçi Okul (1840–1870)
+- **Öncüler:** Wilhelm Roscher, Bruno Hildebrand, Karl Knies.
+- **Tez:** İktisadın evrensel ve değişmez doğa kanunları yoktur. Her millet kendi tarihsel gelişim evresini (örneğin trampa ekonomisi -> para ekonomisi -> kredi ekonomisi) yaşar.
+
+### 2. Genç Tarihçi Okul ve Kürsü Sosyalistleri (*Kathedersozialisten*)
+- **Lider:** Gustav von Schmoller (1838–1917) ve Adolph Wagner.
+- 1872 yılında kurdukları **Verein für Socialpolitik** (Sosyal Politika Derneği) çatısı altında toplanan akademisyenlere muhafazakâr sermaye çevreleri alaycı bir şekilde "Kürsü Sosyalistleri" adını takmıştı.
+- **Savundukları:** Bırakınız yapsınlar (*Laissez-faire*) kapitalizmi işçi sınıfını sefalete sürüklemekte ve komünist bir ihtilale zemin hazırlamaktadır. Devlet derhal devreye girerek çalışma saatlerini sınırlamalı, çocuk işçiliğini yasaklamalı, sendikal hakları tanımalı ve sosyal güvenlik sistemleri kurmalıdır.
+
+---
+
+## 4. Büyük Metodoloji Kavgası (*Methodenstreit* - 1883)
+
+1883 yılında Gustav von Schmoller ile Avusturya İktisat Okulu'nun kurucusu **Carl Menger** arasında iktisat tarihinin en ünlü epistemolojik tartışması patlak verdi:
+
+```text
+Methodenstreit (Metodoloji Çarpışması):
+┌───────────────────────────────┬───────────────────────────────┐
+│ TARİHÇİ OKUL (SCHMOLLER)      │ AVUSTURYA OKULU (MENGER)      │
+├───────────────────────────────┼───────────────────────────────┤
+│ • Yöntem: Tarihsel ve Ampirik │ • Yöntem: Soyut ve Tümdengelim │
+│ • Odak: Kurumlar, ahlak, yasa,│ • Odak: Bireysel fayda,       │
+│   tarihsel arşiv verileri     │   marjinal fayda teorisi      │
+│ • Rol: Devlet reformcu ve     │ • Rol: Piyasa kendi kendine   │
+│   düzenleyici aktördür        │   dengeye gelir               │
+│ • Şiar: "Önce verileri topla, │ • Şiar: "İktisadın evrensel   │
+│   genel teoriler sonra gelir!"│   aksiyomları vardır!"        │
+└───────────────────────────────┴───────────────────────────────┘
+```
+
+Bu tartışma, bugün modern kurumsal iktisadın (*Institutional Economics*) ve ekonomik sosyolojinin doğmasını sağlamıştır.
+
+---
+
+## 5. Bismarck'ın Sosyal Güvenlik Devrimi (1881–1889)
+
+Şansölye Otto von Bismarck, 1870'lerin sonunda sanayileşen Almanya'da Sosyal Demokrat Parti'nin (SPD) hızla güçlenmesini monarşi ve imparatorluk düzeni için en büyük tehdit olarak gördü.
+
+Bismarck bu tehdidi bertaraf etmek için meşhur **"Havuç ve Sopa"** (*Zuckerbrot und Peitsche*) stratejisini devreye soktu:
+- **Sopa:** 1878'de çıkarılan *Sosyalist Yasası* (*Sozialistengesetz*) ile sosyalist dernekler, gazeteler ve sendikalar yasaklandı.
+- **Havuç:** 1881 İmparatorluk Fermanı (*Kaiserliche Sozialbotschaft*) ile tarihin ilk devlet güvenceli modern refah sistemi inşa edildi.
+
+```text
+Bismarck'ın Üç Büyük Sosyal Güvenlik Yasası:
+┌────────────────────────────────────────────────────────────────────────┐
+│ 1. Hastalık Sigortası Kanunu (Krankenversicherungsgesetz - 1883):       │
+│    İşçilerin tedavi, ilaç ve iş göremezlik ödeneğini karşıladı.       │
+│    Finansman: 2/3 işçi, 1/3 işveren katkısıyla sağlandı.               │
+├────────────────────────────────────────────────────────────────────────┤
+│ 2. Kaza Sigortası Kanunu (Unfallversicherungsgesetz - 1884):           │
+│    İş kazalarına karşı tedaviyi ve malullük maaşını güvenceye aldı.    │
+│    Finansman: %100 işverenler tarafından kurulan sandıklarca ödendi.   │
+├────────────────────────────────────────────────────────────────────────┤
+│ 3. Yaşlılık ve Malullük Sigortası (Rentenversicherung - 1889):        │
+│    70 yaşını dolduran (sonradan 65) veya çalışamayacak duruma gelen    │
+│    işçilere devlet garantili emekli maaşı bağlandı.                    │
+│    Finansman: İşçi, işveren ve devlet bütçesinin ortak katkısıyla.     │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+### Sosyal Ortaklık ve Eşit Temsil
+Bismarck'ın getirdiği sistem, primlerin çalışan ve işveren tarafından eşit paylaşıldığı (*Paritätische Finanzierung*) ve sandık yönetimlerinin ortak denetlendiği bir model kurdu. Bu yapı günümüz Federal Almanya'sının **Sosyal Devlet İlkesi**'nin (*Sozialstaatsprinzip*) ve **Sosyal Piyasa Ekonomisi**'nin omurgasıdır.
+
+---
+
+## 6. Tarihsel Miras
+
+1. **Küresel Model:** Bismarck modeli zorunlu sosyal sigorta sistemi; Avusturya, Fransa, İngiltere (Lloyd George reformları), Japonya ve Türkiye (SSK/Bağ-Kur) dahil tüm dünyaya ihraç edildi.
+2. **Soziale Marktwirtschaft'ın Zemini:** II. Dünya Savaşı sonrasında Ludwig Erhard ve Walter Eucken'in kurduğu Ordoliberal model, Tarihçi Okul'un devlet-sosyal adalet dengesini serbest piyasa ilkeleriyle harmanlayarak "Alman Ekonomik Mucizesi"ni (*Wirtschaftswunder*) ortaya çıkardı.
+3. **Mitbestimmung:** İşçilerin fabrika yönetim kurullarında söz sahibi olduğu kurumsal ortak yönetim modeli, 19. yüzyıl Alman sosyal politikacılarının mirasıdır.
+
+---
+
+## 7. Külliyat İçi Bağlantılar ve Kaynakça
+
+### Külliyat İçi Bağlantılar
+- **Sosyal Piyasa Ekonomisi ve Ordoliberalizm**
+- **Grundgesetz ve Hukuk Devleti**
+- [Alman Sosyolojisi ve Bilimsel Tarih Ekolü](../11_sosyoloji_ve_zihniyet_analizi/alman_sosyoloji_ve_tarih_ekolu.md)
+- [Mittelstand ve DIN Standartları](../05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md)
+
+### Seçilmiş Akademik Kaynakça
+1. **List, Friedrich.** *Das nationale System der politischen Ökonomie.* Cotta'scher Verlag, Stuttgart, 1841.
+2. **Schmoller, Gustav von.** *Grundriß der allgemeinen Volkswirtschaftslehre.* Duncker & Humblot, Leipzig, 1900–1904.
+3. **Ritter, Gerhard A.** *Der Sozialstaat: Entstehung und Entwicklung im internationalen Vergleich.* R. Oldenbourg Verlag, München, 1991.
+4. **Hentschel, Volker.** *Geschichte der deutschen Sozialpolitik (1880–1980).* Suhrkamp, Frankfurt am Main, 1983.
+5. **Menger, Carl.** *Untersuchungen über die Methode der Socialwissenschaften.* Duncker & Humblot, Leipzig, 1883.
 
 
 ---
@@ -4329,11 +4875,11 @@ Zengin sanayi eyaletlerinin (Bavyera, Baden-Württemberg, Hessen), gelirleri dah
 
 <a id="sozluk-ve-kavramlar"></a>
 
-# Alman Tarih, Felsefe, Hukuk ve Zihniyet Sözlüğü (A'dan Z'ye Temel Kavramlar)
+# Alman Tarih, Felsefe, Hukuk, İktisat ve Zihniyet Sözlüğü (A'dan Z'ye Temel Kavramlar)
 
 
 
-Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşüncesini, hukuk sistemini, mitolojisini, sinemasını ve toplumsal zihniyet kodlarını anlamak için gerekli temel kavramları, etimolojik kökenleri ve bağlamlarıyla bir araya getirir.
+Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşüncesini, hukuk sistemini, mitolojisini, mimarisini, iktisat teorilerini ve toplumsal zihniyet kodlarını anlamak için gerekli temel kavramları, etimolojik kökenleri ve bağlamlarıyla bir araya getirir.
 
 ---
 
@@ -4353,10 +4899,13 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Autorenkino (Auteur Sineması):** 1962 Oberhausen Manifestosu ile temelleri atılan; filmin sanatsal ve düşünsel yegâne yaratıcısının yönetmen olduğunu savunan sinema anlayışı.
 
 ### B
+* **Backsteingotik:** "Tuğla Gotiği". Kuzey Denizi ve Baltık Hansa şehirlerinde (Lübeck, Stralsund, Danzig) yerel kilden pişirilen kırmızı tuğlayla yaratılan anıtsal Orta Çağ mimarisi.
 * **Bauhaus:** 1919'da Walter Gropius tarafından kurulan; sanat, zanaat ve teknolojiyi "işlev formu takip eder" (*Form follows function*) ilkesiyle birleştiren modern tasarım okulu.
 * **Befehl ist Befehl:** *"Emir emirdir."* Prusya ordu disiplininde mutlak itaat anlayışı; sonraları Nürnberg Mahkemeleri'nde savaş suçlularının savunması olarak reddedilmiştir.
+* **Befreiungskriege:** "Kurtuluş Savaşları" (1813–1815). Prusya, Rusya ve müttefiklerin Napolyon tahakkümüne son verdiği, Leipzig Uluslar Muharebesi ile taçlanan milli seferberlik dönemi.
 * **Begriffsjurisprudenz:** "Kavram İçtihatçılığı". Pandekt hukukçularının (Puchta, Windscheid) hukuku saf kavramsal ve geometrik bir mantık piramidi olarak kurduğu ekol.
 * **Bildung:** Yalnızca mesleki eğitim değil, bireyin ahlaki, entelektüel ve estetik olarak bir bütün halinde kendini yetiştirmesi/olgunlaşması felsefesi.
+* **Blaue Blume (Mavi Çiçek):** Novalis'in eserlerinde beliren; sonsuz aşkın, bilginin, metafizik arayışın ve doğa sırlarının ulaşılamaz romantik sembolü.
 * **Blasiertheit:** Georg Simmel'in metropol insanının aşırı duyusal uyarımlar karşısında geliştirdiği "kayıtsızlık/bıkkınlık" savunma tavrı.
 * **Blitzkrieg:** "Yıldırım Savaşı". Tank birlikleri, motorize piyade ve hava kuvvetlerinin (Luftwaffe) eşgüdümüyle düşman cephesini dar bir noktadan yarıp derinlemesine kuşatma doktrini.
 * **Bruderkrieg:** "Kardeş Savaşı". 1866 yılında Avusturya ile Prusya arasında Alman liderliği için yapılan yedi haftalık savaş (Königgrätz).
@@ -4370,6 +4919,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Cuius regio, eius religio:** *"Kimin hükümdarlığı ise onun dini geçerlidir."* 1555 Augsburg Barışı'nın getirdiği, prenslerin kendi tebaasının dinini belirleme hakkı.
 * **Dasein:** Martin Heidegger'in varoluş felsefesinde "Orada-Varlık", dünyaya fırlatılmış insan varoluşu.
 * **Deutscher Dualismus:** "Alman İkiliği". 1740–1866 arasında Orta Avrupa'nın liderliği için Katolik Habsburg (Viyana) ile Protestan Hohenzollern (Berlin) arasında süren tarihi rekabet.
+* **Deutscher Werkbund:** 1907'de Münih'te kurulan; sanatçıları, mimarları (Peter Behrens) ve sanayicileri (AEG) birleştirerek modern endüstriyel tasarımı doğuran birlik.
 * **Dichter und Denker:** *"Şairler ve Düşünürler".* Jean Paul tarafından türetilen, Alman ulusunun kültürel ve felsefi kimliğini tanımlayan klasik unvan.
 * **DIN (Deutsches Institut für Normung):** 1917'de kurulan ve Alman mühendislik, üretim ve kağıt ebatlarını (A4 vb.) standartlaştıran enstitü.
 * **Dolchstoßlegende:** "Arkadan Bıçaklanma Efsanesi". I. Dünya Savaşı'nda ordunun cephede yenilmediği, arkadan solcular ve Yahudiler tarafından hançerlendiği şeklindeki aşırı sağcı komplo teorisi.
@@ -4377,14 +4927,17 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 ### E
 * **Einheit von Forschung und Lehre:** Wilhelm von Humboldt'un "Araştırma ve Eğitimin Birliği" üniversite reformu ilkesi.
 * **Eisen und Blut:** *"Demir ve Kan".* Otto von Bismarck'ın 1862'de Alman birliğinin ancak askeri güç ve sanayi ile kurulabileceğini vurguladığı ünlü ifadesi.
+* **Eisernes Kreuz (Demir Haç):** 1813 Kurtuluş Savaşları'nda Karl Friedrich Schinkel tarafından tasarlanan; sınıf ve asalet farkı gözetmeksizin cesaret gösteren herkese verilen tarihi Prusya-Alman liyakat nişanı.
 * **Energiewende:** Almanya'nın nükleer enerjiyi ve fosil yakıtları terk edip rüzgâr, güneş ve hidrojene geçişini öngören milli enerji dönüşümü doktrini.
 * **Entzauberung der Welt:** Max Weber'in "Dünyanın Büyüsünün Bozulması" tezi; rasyonelleşme ve bilimin mistik inançların yerini alması.
 * **Erbfeindschaft:** Fransa ile Almanya arasında yüzyıllar süren ve 1963 Élysée Antlaşması ile sona eren "Ezeli Düşmanlık" algısı.
 * **Erneuerbare-Energien-Gesetz (EEG):** 2000 yılında yürürlüğe giren ve 20 yıl garantili alım tarifesiyle (feed-in tariff) rüzgâr ve güneşte küresel devrim başlatan Alman yasası.
+* **Erziehungszoll:** Friedrich List'in "Bebek Sanayi Korumacılığı" tezi; gelişmekte olan milli sanayilerin yabancı tekellere karşı yetişene dek gümrük duvarlarıyla korunması ilkesi.
 * **Ewigkeitsklausel:** "Sonsuzluk Maddesi". Grundgesetz Madde 79(3) uyarınca insan onuru, federal yapı ve demokrasi ilkelerinin hiçbir yasa değişikliğiyle kaldırılamayacağını öngören kural.
 
 ### F-G
 * **Feierabend:** Günlük mesainin sona ermesi ve özel hayatın/dinlenmenin kutsallığı kültürü.
+* **Fernweh:** Bilinmeyen uzak diyarlara ve ufuklara duyulan derin, karşı konulmaz arzu (sıla hasretinin zıttı).
 * **Fraunhofer Topluluğu:** Doğrudan sanayiye yönelik uygulamalı araştırmalar yapan ünlü Alman bilim kuruluşu.
 * **Gastarbeiter:** "Misafir İşçi". 1955–1973 yılları arasında başta Türkiye olmak üzere Güney Avrupa ülkelerinden Batı Almanya'ya davet edilen göçmen işçiler.
 * **Geist:** Alman felsefesinde (Hegel) Akıl, Ruh veya Zihin; tarihin gelişim motoru olan evrensel bilinç.
@@ -4398,6 +4951,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Hanse (Hanseatic League):** 12–17. yüzyıllarda Kuzey Denizi ve Baltık'ta ticaret tekeli kuran, merkezi Lübeck olan egemen Alman ticaret şehirleri konfederasyonu.
 * **Historikerstreit:** 1986–1989 yılları arasında Ernst Nolte ile Jürgen Habermas arasında patlak veren, Holokost'un tekilliği üzerine ünlü "Tarihçiler Kavgası".
 * **Historische Rechtsschule:** Friedrich Carl von Savigny'nin hukukun kanun koyucu tarafından değil, halkın ruhundan (*Volksgeist*) organik olarak doğduğunu savunan Tarihçi Hukuk Okulu.
+* **Historische Schule der Nationalökonomie:** Soyut piyasa yasaları yerine her ülkenin tarihsel bağlamını ve devletin sosyal rolünü merkeze alan Alman Tarihçi İktisat Okulu.
 * **Hochdeutsch:** Martin Luther'in İncil çevirisiyle standartlaşan Ortak/Yüksek Almanca.
 * **Industrie 4.0:** Siber-fiziksel sistemler, akıllı fabrikalar ve IoT'nin imalat sanayisine entegrasyonunu tanımlayan Alman stratejisi.
 * **Innere Führung:** Federal Ordu'nun (Bundeswehr) "Üniformalı Yurttaş" ve vicdani sorumluluk temelli anayasal liderlik doktrini.
@@ -4406,6 +4960,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Junker:** Prusya'nın doğu eyaletlerinde (Ostelbien) devasa toprakları olan, orduyu ve yüksek bürokrasiyi kontrol eden aristokratik feodal toprak sahipleri sınıfı.
 * **Kaiser:** Roma İmparatoru Caesar (Sezar) unvanından türeyen Alman İmparatoru unvanı.
 * **Kategorischer Imperativ:** Immanuel Kant'ın "Koşulsuz Buyruk" ahlak yasası: *"Yalnızca aynı zamanda genel bir yasa olmasını isteyebileceğin bir maksime göre hareket et."*
+* **Kathedersozialisten:** "Kürsü Sosyalistleri". Gustav von Schmoller öncülüğünde serbest piyasanın yıkıcı çelişkilerini devlet müdahalesi ve zorunlu sosyal sigortalarla çözmeyi savunan Alman profesörler.
 * **Kleindeutsche Lösung:** "Küçük Almanya Çözümü". Avusturya'nın hariç tutulduğu, Prusya liderliğinde birleşme modeli (1871'de gerçekleşen model).
 * **Kleinstaaterei:** 1871 öncesi Almanya'sında yüzlerce bağımsız prenslik, dükalık ve şehir devletinden oluşan aşırı parçalı siyasal yapı.
 * **Kniefall von Warschau:** 7 Aralık 1970'te Şansölye Willy Brandt'ın Varşova Gettosu Anıtı önünde diz çökerek af dilemesi.
@@ -4421,11 +4976,13 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Limes Germanicus:** Antik Roma İmparatorluğu'nun Ren ve Tuna nehirleri boyunca Germen kabilelerine karşı kurduğu sınır tahkimatı ve duvarı.
 * **Lübisches Recht:** "Lübeck Hukuku". Tüccar özerkliği ve deniz ticaret normlarını içeren, 100'den fazla Baltık kentine yayılan tarihi şehir hukuku.
 * **Mauer im Kopf:** "Kafalardaki Duvar". Berlin Duvarı yıkıldıktan sonra Doğu (*Ossi*) ve Batı (*Wessi*) Almanlar arasında devam eden psikolojik ve sosyolojik ayrışma.
+* **Methodenstreit:** "Yöntem Kavgası" (1883). Tarihçi İktisat Okulu (Schmoller) ile Avusturya Okulu (Menger) arasında ampirik-tarihsel yöntem ile soyut-tümdengelim teorisi arasındaki tarihi metodoloji kavgası.
 * **Migrationshintergrund:** Göçmen kökenli; kendisi veya en az bir ebeveyni Alman vatandaşlığına sonradan geçmiş kişileri tanımlayan sosyolojik terim.
 * **Mittelstand:** Alman ekonomisinin omurgası olan, çoğunlukla aile şirketi kökenli ve kendi niş alanlarında dünya lideri olan yüksek teknolojili KOBİ'ler.
 * **Mitbestimmung:** Büyük Alman şirketlerinin Denetim Kurullarında (*Aufsichtsrat*) işçilere ve sendikalara %50 temsil hakkı tanıyan kurumsal ortak yönetim modeli.
 
 ### N-O
+* **Naturphilosophie:** "Doğa Felsefesi". F.W.J. Schelling'in doğayı mekanik bir saat düzeneği değil, kademe kademe kendini bilinçlendiren organik ve yaşayan bir kozmik bütün gören felsefi sistemi.
 * **Neuer Deutscher Film:** 1960'larda Oberhausen Manifestosu ile başlayan, Fassbinder, Herzog ve Wenders öncülüğünde geçmişle hesaplaşan auteur sinema akımı.
 * **Nibelungenlied:** 13. yüzyıl başlarına ait, Siegfried, Kriemhild ve ejderha mitolojisini anlatan anonim Germen kahramanlık destanı.
 * **Nibelungentreue:** Sonu felaket ve ölümle biteceğini bilse dahi müttefikine veya liderine gösterilen sarsılmaz, sorgusuz ve trajik sadakat.
@@ -4438,6 +4995,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 ### P-R
 * **Pandektenrecht:** Pandekt Hukuku. Roma hukuku metinlerinin 19. yüzyıl Alman düşünürlerince modern dogmatik kavramlar piramidi olarak yeniden işlenmesi.
 * **Papas Kino:** "Babaların Sineması". 1950'ler Batı Almanyası'nın geçmişi unutturan ticari Heimatfilm ve melodramlarını alaya alan terim.
+* **Paritätische Finanzierung:** Sosyal sigorta primlerinin çalışan ve işveren arasında eşit yarı yarıya paylaşıldığı Bismarck modeli sosyal ortaklık kuralı.
 * **Paulskirche Parlamentosu:** 1848 devrimleri sırasında Frankfurt'ta toplanan ilk demokratik pan-Alman parlamentosu.
 * **Pax Westphalica (Vestfalya Barışı):** 1648'de Otuz Yıl Savaşları'nı bitiren, ulus-devlet egemenliğini ve uluslararası hukukun temellerini atan antlaşmalar bütünü.
 * **Pünktlichkeit:** Dakiklik; Alman iş ve toplum kültüründe verilen zamana riayet etmenin ahlaki ve profesyonel zorunluluğu.
@@ -4450,8 +5008,10 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 ### S
 * **Schadenfreude:** Başkasının talihsizliğinden veya başarısızlığından duyulan gizli sevinç (Almancaya özgü psikolojik kavram).
 * **Schlieffen Planı:** Alman Genelkurmayı'nın I. Dünya Savaşı öncesinde iki cepheli savaşı önlemek için Fransa'yı 6 haftada ezip sonra Rusya'ya dönmeyi öngören planı.
+* **Sehnsucht:** Ulaşılamaz sonsuz bir ideale, manevi vatana veya aşka duyulan derin, melankolik ve varoluşsal özlem duygusu.
 * **Solidaritätszuschlag:** Yeniden birleşme sonrası Doğu eyaletlerinin altyapısını kalkındırmak için toplanan "Dayanışma Vergisi" (*Soli*).
 * **Soziale Marktwirtschaft:** Sosyal Piyasa Ekonomisi. Rekabetçi piyasa ilkelerini kapsamlı sosyal adalet ve refah devleti mekanizmalarıyla dengeleyen Alman ekonomi modeli.
+* **Sozialstaatsprinzip:** "Sosyal Devlet İlkesi". Grundgesetz Madde 20 ile anayasal teminat altına alınan, devletin vatandaşa asgari geçim ve sosyal güvenlik sağlama ödevi.
 * **Sonderweg:** "Özel Yol Tezi". Almanya'nın Batı tipi demokratik burjuva devrimi yaşamayarak feodal-otokratik bir yoldan modernleştiğini savunan tarih tezi.
 * **Städtehanse:** Tüccar loncalarının yerini egemen şehir meclislerinin (Lübeck, Hamburg, Bremen, Rostock vb.) aldığı Hansa'nın ikinci ve en güçlü dönemi.
 * **Streitbare Demokratie:** "Savunan / Militan Demokrasi". Demokrasinin, kendisini ortadan kaldırmaya çalışan kişi ve partilere karşı özgürlük tanımama ve kapatma hakkı.
@@ -4470,6 +5030,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 * **Verfremdungseffekt (V-Effekt):** Bertolt Brecht'in Epik Tiyatro'da seyircinin illüzyona kapılmasını engelleyip rasyonel düşünmesini sağlayan "Yabancılaştırma Efekti".
 * **Volksgeist:** Tarihçi Hukuk Okulu ve Romantizmde bir milletin dilini, hukukunu ve kültürünü zaman içinde organik olarak oluşturan "Halkın Ruhu / Ortak Bilinci".
 * **Vorsprung durch Technik:** "Teknoloji ile Bir Adım Önde". Alman mühendisliğinin inovasyon ve kalite mottosu.
+* **Waldeinsamkeit:** Ormanın derinliklerindeki dingin yalnızlık ve tabiatın canlılığıyla bütünleşme hazzı (Alman Romantizmi kavramı).
 * **Wandel durch Annäherung:** Willy Brandt ve Egon Bahr'ın Doğu Bloku ile diyaloğu savunan "Yakınlaşma Yoluyla Değişim" doktrini.
 * **Wandel durch Handel:** 1990–2022 arasında Rusya ile ticari ve enerji bağları kurarak barış sağlama teorisi (*Ticaret Yoluyla Değişim*).
 * **Weimar Klasiği:** Goethe ve Schiller'in Weimar'da Antik Yunan hümanizmi ve Aydınlanma idealleriyle kurdukları edebi zirve dönemi.
@@ -4494,7 +5055,7 @@ Bu sözlük, Alman tarihini, felsefesini, askeri doktrinlerini, siyasal düşün
 
 
 
-Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinleri, dış politikası, mitolojisi, sineması, sosyolojisi ve ekolojik dönüşümü alanındaki en yetkin uluslararası ve Türkçe akademik literatürü sınıflandırarak araştırmacılara sistematik bir yol haritası sunar.
+Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinleri, dış politikası, mitolojisi, mimarisi, iktisadi düşüncesi, sineması, sosyolojisi ve ekolojik dönüşümü alanındaki en yetkin uluslararası ve Türkçe akademik literatürü sınıflandırarak araştırmacılara sistematik bir yol haritası sunar.
 
 ---
 
@@ -4516,15 +5077,17 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ---
 
-## 2. Prusya Yükselişi, Alman Dualizmi, Bismarck ve II. Reich (1740–1918)
+## 2. Prusya Yükselişi, Kurtuluş Savaşları, Dualizm ve II. Reich (1740–1918)
 
 ### Birincil Kaynaklar
 * **Clausewitz, Carl von:** *Vom Kriege (Savaş Üzerine)*, Berlin, 1832. *(Türkçe Çeviri: Fahri Çeliker, Doruk Yayını)*.
 * **Bismarck, Otto von:** *Gedanken und Erinnerungen (Düşünceler ve Anılar)*, Stuttgart, 1898.
 * **Moltke, Helmuth von:** *Askeri Yazılar ve Harp Sanatı Notları*, Berlin.
+* **Stein, Karl Freiherr vom:** *Nassauer Denkschrift (Nassau Muhtırası)*, 1807.
 
 ### Modern Akademik Monografiler
 * **Christopher Clark:** *Iron Kingdom: The Rise and Downfall of Prussia, 1600–1947*, Harvard University Press, 2006. *(Prusya tarihinin başyapıtı).*
+* **Thomas Nipperdey:** *Deutsche Geschichte 1800–1866: Bürgerwelt und starker Staat*, C.H. Beck, München, 1983.
 * **Gordon A. Craig:** *The Battle of Königgrätz: Prussia's Victory Over Austria, 1866*, University of Pennsylvania Press, 2003.
 * **Geoffrey Wawro:** *The Austro-Prussian War: Austria's War with Prussia and Italy in 1866*, Cambridge University Press, 1996.
 * **Christopher Clark:** *The Sleepwalkers: How Europe Went to War in 1914*, Harper, 2013.
@@ -4557,11 +5120,13 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ---
 
-## 5. Felsefe, Mitoloji, Bilimsel Tarih ve Sosyoloji
+## 5. Felsefe, Romantizm, Mitoloji, Bilimsel Tarih ve Sosyoloji
 
 ### Birincil Eserler
 * **Kant, Immanuel:** *Kritik der reinen Vernunft (Saf Aklın Eleştirisi)*, 1781.
 * **Hegel, G. W. F.:** *Phänomenologie des Geistes (Tinin Görüngübilimi)*, 1807.
+* **Schelling, F. W. J.:** *Ideen zu einer Philosophie der Natur*, 1797.
+* **Novalis:** *Hymnen an die Nacht & Heinrich von Ofterdingen*, 1800–1802.
 * **Schopenhauer, Arthur:** *Die Welt als Wille und Vorstellung (İstenç ve Tasarım Olarak Dünya)*, 1818.
 * **Nietzsche, Friedrich:** *Also sprach Zarathustra (Böyle Buyurdu Zerdüşt)*, 1883–1885.
 * **Ranke, Leopold von:** *Geschichte der romanischen und germanischen Völker*, 1824. *(Bilimsel tarihyazımının kurucu metni).*
@@ -4569,6 +5134,10 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 * **Weber, Max:** *Wirtschaft und Gesellschaft*, 1922 & *Die protestantische Ethik und der Geist des Kapitalismus*, 1905.
 * **Simmel, Georg:** *Philosophie des Geldes*, 1900 & *Die Großstädte und das Geistesleben*, 1903.
 * **Grimm, Jacob & Wilhelm:** *Kinder- und Hausmärchen*, 1812–1815.
+
+### Modern İncelemeler
+* **Rüdiger Safranski:** *Romantik: Eine deutsche Affäre*, Carl Hanser Verlag, München, 2007.
+* **Rüdiger Safranski:** *Nietzsche: Biographie seines Denkens*, Hanser, 2000.
 
 ---
 
@@ -4582,7 +5151,29 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ---
 
-## 7. Eleştirel Teori, Weimar Kültürü, Tiyatro ve Sinema (Dışavurumculuk & Yeni Sinema)
+## 7. Tarihçi İktisat Okulu, Sosyal Politika ve Sosyal Devlet
+
+* **Friedrich List:** *Das nationale System der politischen Ökonomie*, Cotta, 1841. *(Milli İktisat ve Bebek Sanayi Tezi).*
+* **Gustav von Schmoller:** *Grundriß der allgemeinen Volkswirtschaftslehre*, Duncker & Humblot, 1900–1904.
+* **Carl Menger:** *Untersuchungen über die Methode der Socialwissenschaften*, 1883. *(Methodenstreit).*
+* **Gerhard A. Ritter:** *Der Sozialstaat: Entstehung und Entwicklung im internationalen Vergleich*, Oldenbourg, 1991.
+* **Volker Hentschel:** *Geschichte der deutschen Sozialpolitik (1880–1980)*, Suhrkamp, 1983.
+* **Walter Eucken:** *Grundlagen der Nationalökonomie*, 1940.
+* **Ludwig Erhard:** *Wohlstand für Alle*, Econ Verlag, 1957.
+
+---
+
+## 8. Mimarlık Tarihi, Werkbund ve Bauhaus
+
+* **Nikolaus Pevsner:** *Pioneers of Modern Design: From William Morris to Walter Gropius*, Yale University Press, 2005.
+* **Kenneth Frampton:** *Modern Architecture: A Critical History*, Thames & Hudson, 2020.
+* **Winfried Nerdinger:** *Geschichte der Architektur: Vom Alten Ägypten bis heute*, C.H. Beck, 2012.
+* **Magdalena Droste:** *Bauhaus: 1919–1933*, Taschen, Köln, 2019.
+* **Karl Friedrich Schinkel:** *Sammlung architektonischer Entwürfe*, Berlin, 1828.
+
+---
+
+## 9. Eleştirel Teori, Tiyatro ve Sinema (Dışavurumculuk & Yeni Sinema)
 
 * **Max Horkheimer & Theodor W. Adorno:** *Dialektik der Aufklärung (Aydınlanmanın Diyalektiği)*, 1947.
 * **Jürgen Habermas:** *Theorie des kommunikativen Handelns (İletişimsel Eylem Kuramı)*, Suhrkamp, 1981.
@@ -4594,21 +5185,13 @@ Bu kaynakça ve okuma rehberi, Alman tarihi, felsefesi, hukuku, askeri doktrinle
 
 ---
 
-## 8. Havacılık, Ağır Sanayi, Teknoloji ve Federalizm
-
-* **Michael J. Neufeld:** *The Rocket and the Reich: Peenemünde and the Coming of the Ballistic Missile Era*, The Free Press, 1995.
-* **Wernher von Braun & Frederick I. Ordway:** *History of Rocketry & Space Travel*, Thomas Y. Crowell, 1966.
-* **Arthur B. Gunlicks:** *The Länder and German Federalism*, Manchester University Press, 2003.
-* **Hermann Simon:** *Hidden Champions: Lessons from 500 of the World's Best Unknown Companies*, Harvard Business School Press.
-
----
-
-## 9. Yeşil Hareket, Ekolojik Dönüşüm (*Energiewende*) ve Çevre Sosyolojisi
+## 10. Yeşil Hareket, Ekolojik Dönüşüm (*Energiewende*) ve Sanayi
 
 * **Wolfgang Kraushaar:** *Die Protest-Chronik 1949–1959 / Die 68er-Bewegung*, Zweitausendeins, 1998.
 * **Claudia Kemfert:** *Das fossile Imperium schlägt zurück: Warum wir die Energiewende jetzt retten müssen*, Campus Verlag, 2017.
 * **Peter Hennicke et al.:** *Die Energiewende: Fakten, Mythen und Optionen*, Oekom Verlag, 2019.
-* **Georg Menz:** *The Political Economy of the New Germany*, Palgrave Macmillan, 2005.
+* **Hermann Simon:** *Hidden Champions: Lessons from 500 of the World's Best Unknown Companies*, Harvard Business School Press.
+* **Arthur B. Gunlicks:** *The Länder and German Federalism*, Manchester University Press, 2003.
 
 
 ---

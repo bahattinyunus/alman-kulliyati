@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alman Külliyatı | İnteraktif Dijital Ansiklopedi & Bilgi Portalı (v4.0)</title>
+  <title>Alman Külliyatı | İnteraktif Dijital Ansiklopedi & Bilgi Portalı (v5.0)</title>
   <meta name="description" content="Germen kabilelerinden modern sanayi, felsefe, müzik, hukuk, jeopolitik, sinema, sosyoloji ve Energiewende'ye kapsamlı açık kaynaklı dijital külliyat.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -675,61 +675,61 @@
       ALMAN KÜLLİYATI
     </a>
     <div class="nav-links">
-      <a onclick="switchTab('moduller')">Modüller (38)</a>
+      <a onclick="switchTab('moduller')">Modüller (42)</a>
       <a onclick="switchTab('eyaletler')">Eyaletler Atlası</a>
       <a onclick="switchTab('graph')">Kavram Ağı</a>
-      <a onclick="switchTab('flashcards')">Öğrenme Kartları</a>
+      <a onclick="switchTab('flashcards')">Öğrenme Kartları (25)</a>
       <a onclick="switchTab('kronoloji')">Kronoloji</a>
       <a onclick="switchTab('sozluk')">Sözlük</a>
       <a onclick="switchTab('antoloji')">Antoloji</a>
-      <a onclick="switchTab('quiz')">Bilgi Testi</a>
+      <a onclick="switchTab('quiz')">Bilgi Testi (20)</a>
       <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">🌓 Tema</button>
     </div>
   </nav>
 
   <header class="hero">
     <div class="hero-badges">
-      <span class="badge">📖 38 Kapsamlı Monografi</span>
+      <span class="badge">📖 42 Kapsamlı Monografi</span>
       <span class="badge">🏛️ 16 Federal Eyalet Atlası</span>
       <span class="badge">🔊 Sesli Almanca Telaffuz Motoru</span>
       <span class="badge">🌐 İnteraktif Bilgi & Kavram Ağı</span>
-      <span class="badge">⚖️ v4.0 Bütünleşik Külliyat</span>
+      <span class="badge">⚖️ v5.0 Bütünleşik Külliyat</span>
     </div>
     <h1 class="hero-title">ALMAN KÜLLİYATI</h1>
     <p class="hero-subtitle">
-      Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, müzik, hukuk, jeopolitik, sinema, sosyoloji ve Energiewende'ye uzanan açık kaynaklı dijital ansiklopedi.
+      Germen kabilelerinin antik ormanlarından modern sanayi, felsefe, müzik, hukuk, mimarlık, iktisat, jeopolitik, sinema, sosyoloji ve Energiewende'ye uzanan açık kaynaklı dijital ansiklopedi.
     </p>
 
     <div class="search-container">
       <span class="search-icon">🔍</span>
-      <input type="text" id="globalSearch" class="search-input" placeholder="Külliyatta ara (Örn: Bismarck, Radbruch, Hanse, Weber, Herzog, Energiewende)..." oninput="handleSearch()">
+      <input type="text" id="globalSearch" class="search-input" placeholder="Külliyatta ara (Örn: Bismarck, Schinkel, Novalis, List, Radbruch, Hanse, Weber, Herzog, Energiewende)..." oninput="handleSearch()">
     </div>
   </header>
 
   <main class="container">
     <div class="tabs-nav">
-      <button class="tab-btn active" id="tab-moduller" onclick="switchTab('moduller')">📚 Tüm Dokümanlar & Modüller (38)</button>
+      <button class="tab-btn active" id="tab-moduller" onclick="switchTab('moduller')">📚 Tüm Dokümanlar & Modüller (42)</button>
       <button class="tab-btn" id="tab-eyaletler" onclick="switchTab('eyaletler')">🏛️ 16 Federal Eyalet Atlası</button>
       <button class="tab-btn" id="tab-graph" onclick="switchTab('graph')">🕸️ İnteraktif Kavram Ağı</button>
-      <button class="tab-btn" id="tab-flashcards" onclick="switchTab('flashcards')">🗂️ Öğrenme Kartları (20)</button>
+      <button class="tab-btn" id="tab-flashcards" onclick="switchTab('flashcards')">🗂️ Öğrenme Kartları (25)</button>
       <button class="tab-btn" id="tab-kronoloji" onclick="switchTab('kronoloji')">⏳ Tarihsel Kronoloji</button>
       <button class="tab-btn" id="tab-sozluk" onclick="switchTab('sozluk')">📖 Temel Kavramlar Sözlüğü</button>
       <button class="tab-btn" id="tab-antoloji" onclick="switchTab('antoloji')">📜 Düşünür & Şairler Antolojisi</button>
-      <button class="tab-btn" id="tab-quiz" onclick="switchTab('quiz')">🧠 İnteraktif Bilgi Testi (16)</button>
+      <button class="tab-btn" id="tab-quiz" onclick="switchTab('quiz')">🧠 İnteraktif Bilgi Testi (20)</button>
     </div>
 
     <!-- TAB 1: MODÜLLER -->
     <section id="sec-moduller">
       <div class="cat-filters" id="catFilters">
-        <button class="cat-btn active" onclick="filterCategory('all', this)">Tümü (38)</button>
+        <button class="cat-btn active" onclick="filterCategory('all', this)">Tümü (42)</button>
         <button class="cat-btn" onclick="filterCategory('Antik', this)">01. Antik & Orta Çağ (4)</button>
-        <button class="cat-btn" onclick="filterCategory('Prusya', this)">02. Prusya & II. Reich (4)</button>
+        <button class="cat-btn" onclick="filterCategory('Prusya', this)">02. Prusya & II. Reich (5)</button>
         <button class="cat-btn" onclick="filterCategory('20. Yüzyıl', this)">03. 20. Yüzyıl & Savaş (4)</button>
         <button class="cat-btn" onclick="filterCategory('Halklar', this)">04. Halklar & Dil (3)</button>
-        <button class="cat-btn" onclick="filterCategory('Felsefe', this)">05. Felsefe & Zihniyet (5)</button>
-        <button class="cat-btn" onclick="filterCategory('Kültür', this)">06. Kültür & Sinema (4)</button>
+        <button class="cat-btn" onclick="filterCategory('Felsefe', this)">05. Felsefe & Zihniyet (6)</button>
+        <button class="cat-btn" onclick="filterCategory('Kültür', this)">06. Kültür & Sinema (5)</button>
         <button class="cat-btn" onclick="filterCategory('Bilim', this)">07. Bilim & Teknoloji (4)</button>
-        <button class="cat-btn" onclick="filterCategory('Hukuk', this)">08. Hukuk & Ekonomi (3)</button>
+        <button class="cat-btn" onclick="filterCategory('Hukuk', this)">08. Hukuk & Ekonomi (4)</button>
         <button class="cat-btn" onclick="filterCategory('Jeopolitik', this)">09. Jeopolitik & NATO (3)</button>
         <button class="cat-btn" onclick="filterCategory('Mitoloji', this)">10. Mitoloji & Folklor (1)</button>
         <button class="cat-btn" onclick="filterCategory('Toplum', this)">11. Toplum & Sosyoloji (2)</button>
@@ -838,7 +838,7 @@
   <footer>
     <p>🇩🇪 <strong>Alman Külliyatı (v4.0)</strong> — MIT Lisansı ile açık kaynak olarak sunulmaktadır.</p>
     <p style="margin-top: 0.5rem; font-size: 0.85rem;">
-      <a href="https://github.com/arch-yunus/alman-kulliyati" target="_blank">GitHub Deposu</a> &bull;
+      <a href="https://github.com/bahattinyunus/alman-kulliyati" target="_blank">GitHub Deposu</a> &bull;
       <a href="docs/sozluk_ve_kavramlar.md">Kavramlar Sözlüğü</a> &bull;
       <a href="docs/kaynakca_ve_okuma_rehberi.md">Akademik Kaynakça</a> &bull;
       <a href="docs/alman_kulliyati_tum_metinler.md">Bütünleşik Metin</a>
@@ -868,6 +868,7 @@
       { cat: "02. Prusya & II. Reich", title: "Bismarck Diplomasisi ve 1871", desc: "Demir ve Kan, Sedan Zaferi, Versay'da II. Reich ilanı ve Avrupa denge diplomasisi.", file: "docs/02_prusya_ve_imparatorluk/bismarck_diplomasisi_ve_1871.md", time: "7 dk" },
       { cat: "02. Prusya & II. Reich", title: "Kleinstaaterei Düzeni", desc: "300'den fazla bağımsız prenslik ve çok merkezli polisentrik Alman kültür ağı.", file: "docs/02_prusya_ve_imparatorluk/kleinstaaterei_yapisi.md", time: "6 dk" },
       { cat: "02. Prusya & II. Reich", title: "Alman Dualizmi ve 1866 Savaşı", desc: "Hohenzollern-Habsburg çatışması, 1866 Königgrätz zaferi, Prag Barışı ve Kleindeutschland zaferi.", file: "docs/02_prusya_ve_imparatorluk/avusturya_prusya_dualizmi_ve_1866.md", time: "8 dk" },
+      { cat: "02. Prusya & II. Reich", title: "Prusya Reformları ve Kurtuluş Savaşı", desc: "1806 Jena hezimeti, Stein-Hardenberg, Scharnhorst, Humboldt ve 1813 Leipzig Uluslar Muharebesi.", file: "docs/02_prusya_ve_imparatorluk/prusya_reformlari_ve_1813_kurtulus_savasi.md", time: "8 dk" },
       { cat: "03. 20. Yüzyıl & Savaş", title: "Weimar Cumhuriyeti ve Hiperenflasyon", desc: "1923 Mark çöküşü, altın yirmiler kültür patlaması ve demokrasinin kırılganlığı.", file: "docs/03_yirminci_yuzyil_ve_harp_tarihi/weimar_cumhuriyeti_ve_enflasyon.md", time: "7 dk" },
       { cat: "03. 20. Yüzyıl & Savaş", title: "Hitler ve III. Reich'ın Çöküşü", desc: "İdeolojinin stratejiyi esir alması, nükleer yarışın kaybı ve topyekûn yıkım matrisi.", file: "docs/03_yirminci_yuzyil_ve_harp_tarihi/hitlerin_stratejik_hatalari_ve_cokus.md", time: "9 dk" },
       { cat: "03. 20. Yüzyıl & Savaş", title: "Barbarossa ve Lojistik İflas", desc: "Doğu Cephesi derinliği, demiryolu hatları ve sentetik yakıt krizinin analizi.", file: "docs/03_yirminci_yuzyil_ve_harp_tarihi/barbarossa_ve_lojistik_iflas.md", time: "8 dk" },
@@ -880,10 +881,12 @@
       { cat: "05. Felsefe & Zihniyet", title: "Frankfurt Okulu ve Eleştirel Teori", desc: "Horkheimer, Adorno, Aydınlanmanın Diyalektiği, Kültür Endüstrisi ve Habermas.", file: "docs/05_felsefe_sanat_ve_sanayi/frankfurt_okulu_ve_elestirel_teori.md", time: "8 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Bauhaus Tasarım Devrimi", desc: "Walter Gropius, Mies van der Rohe, işlevsellik ve modern mimarinin doğuşu.", file: "docs/05_felsefe_sanat_ve_sanayi/bauhaus_tasarim_devrimi.md", time: "7 dk" },
       { cat: "05. Felsefe & Zihniyet", title: "Mittelstand ve DIN Standartları", desc: "Gizli Şampiyonlar (Hidden Champions), Dual Ausbildung ve mühendislik disiplini.", file: "docs/05_felsefe_sanat_ve_sanayi/mittelstand_ve_din_standartlari.md", time: "7 dk" },
+      { cat: "05. Felsefe & Zihniyet", title: "Alman Romantizmi ve Doğa Felsefesi", desc: "Novalis, Schelling, Doğa Felsefesi (Naturphilosophie), Mavi Çiçek ve Caspar David Friedrich.", file: "docs/05_felsefe_sanat_ve_sanayi/alman_romantizmi_ve_doga_felsefesi.md", time: "8 dk" },
       { cat: "06. Kültür & Sinema", title: "Alman Klasik Müziği ve Opera", desc: "Bach'ın polifonisi, Beethoven'ın kahramanlığı ve Wagner'in Gesamtkunstwerk'i.", file: "docs/06_kultur_ve_sanat/alman_klasik_muzigi_ve_opera.md", time: "8 dk" },
       { cat: "06. Kültür & Sinema", title: "Alman Edebiyatı ve Tiyatrosu", desc: "Goethe (Faust), Schiller, Heinrich Heine, Thomas Mann ve Franz Kafka.", file: "docs/06_kultur_ve_sanat/alman_edebiyati_ve_tiyatrosu.md", time: "8 dk" },
       { cat: "06. Kültür & Sinema", title: "Weimar Dışavurumcu Sineması & Epik Tiyatro", desc: "Caligari, Metropolis, Nosferatu, Bertolt Brecht ve Yabancılaştırma Efekti (V-Effekt).", file: "docs/06_kultur_ve_sanat/alman_disavurumcu_sinemasi_ve_tiyatrosu.md", time: "8 dk" },
       { cat: "06. Kültür & Sinema", title: "Yeni Alman Sineması ve Oberhausen", desc: "1962 Oberhausen Manifestosu, Werner Herzog, Rainer Werner Fassbinder, Wim Wenders ve Volker Schlöndorff.", file: "docs/06_kultur_ve_sanat/yeni_alman_sinemasi_ve_oberhausen.md", time: "8 dk" },
+      { cat: "06. Kültür & Sinema", title: "Alman Mimarlık Tarihi: Gotikten Modernizme", desc: "Kölner Dom, Schinkel Klasisizmi, Peter Behrens & AEG, Deutscher Werkbund, Bauhaus ve Frei Otto.", file: "docs/06_kultur_ve_sanat/alman_mimarisi_gotikten_modernizme.md", time: "8 dk" },
       { cat: "07. Bilim & Teknoloji", title: "Alman Bilim Devrimi & Humboldt Modeli", desc: "Kuantum fiziği (Planck, Heisenberg), İzafiyet (Einstein) ve Haber-Bosch süreci.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_bilim_devrimi_ve_humboldt_modeli.md", time: "8 dk" },
       { cat: "07. Bilim & Teknoloji", title: "Alman Otomotiv ve Ağır Sanayi", desc: "Karl Benz, Gottlieb Daimler, Diesel motoru, Krupp, Siemens ve Ruhr havzası.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_otomotiv_ve_agir_sanayi_tarihi.md", time: "8 dk" },
       { cat: "07. Bilim & Teknoloji", title: "Alman Havacılık ve Roket Mühendisliği", desc: "Otto Lilienthal, Zeppelin, Me 262 Jet, Peenemünde V-2 ve Apollo Saturn V mirası.", file: "docs/07_bilim_teknoloji_ve_sanayi/alman_havacilik_ve_roket_muhendisligi.md", time: "8 dk" },
@@ -891,6 +894,7 @@
       { cat: "08. Hukuk & Ekonomi", title: "Sosyal Piyasa Ekonomisi & Ordoliberalizm", desc: "Ludwig Erhard, Walter Eucken, Wirtschaftswunder ve Mitbestimmung (Ortak Yönetim).", file: "docs/08_hukuk_devlet_ve_ekonomi/sosyal_piyasa_ekonomisi_ve_ordoliberalizm.md", time: "8 dk" },
       { cat: "08. Hukuk & Ekonomi", title: "Grundgesetz ve Hukuk Devleti", desc: "İnsan onuru dokunulmazlığı, Savunan Demokrasi ve Federal Anayasa Mahkemesi.", file: "docs/08_hukuk_devlet_ve_ekonomi/grundgesetz_ve_hukuk_devleti.md", time: "7 dk" },
       { cat: "08. Hukuk & Ekonomi", title: "Alman Hukuk Felsefesi ve Pandekt Hukuku", desc: "Savigny ve Tarihçi Okul, Pandektisizm, BGB Genel Hükümleri, Radbruch Formülü ve Anayasa Yargısı.", file: "docs/08_hukuk_devlet_ve_ekonomi/alman_hukuk_felsefesi_ve_pandekt.md", time: "8 dk" },
+      { cat: "08. Hukuk & Ekonomi", title: "Tarihçi İktisat Okulu ve Sosyal Devlet", desc: "Friedrich List, Schmoller, Bebek Sanayi Tezi, Methodenstreit ve Bismarck'ın 1880'ler Sosyal Güvenlik Devrimi.", file: "docs/08_hukuk_devlet_ve_ekonomi/alman_iktisat_ekolu_ve_sosyal_devlet.md", time: "8 dk" },
       { cat: "09. Jeopolitik & NATO", title: "Almanya, Avrupa Birliği ve İsteksiz Hegemonya", desc: "AKÇT'den Euro krizine, Élysée Antlaşması ve Franko-Alman liderlik dinamiği.", file: "docs/09_jeopolitik_ve_dis_politika/almanya_avrupa_birligi_ve_hegemonya.md", time: "8 dk" },
       { cat: "09. Jeopolitik & NATO", title: "Ostpolitik ve Doğu Avrupa Stratejisi", desc: "Willy Brandt'ın Varşova Diz Çöküşü, Wandel durch Annäherung ve Doğu diplomasisi.", file: "docs/09_jeopolitik_ve_dis_politika/ostpolitik_ve_dogu_avrupa_stratejisi.md", time: "8 dk" },
       { cat: "09. Jeopolitik & NATO", title: "Transatlantik İttifakı, NATO & Savunma", desc: "Fulda Boşluğu, Innere Führung, 2+4 silahsızlanması ve 2022 Zeitenwende devrimi.", file: "docs/09_jeopolitik_ve_dis_politika/transatlantik_ve_nato_guvenlik_mimarisi.md", time: "8 dk" },
@@ -925,10 +929,15 @@
       { year: "1159", title: "Lübeck ve Hanse Birliği", desc: "Kuzey ve Baltık Denizi ticaretini yönetecek tüccar şehirleri federasyonu ve Lübeck Hukuku doğdu." },
       { year: "1517", title: "Martin Luther ve 95 Tez", desc: "Wittenberg'de Reformasyon başladı; standart Hochdeutsch doğdu." },
       { year: "1648", title: "Vestfalya Barışı", desc: "Otuz Yıl Savaşları bitti; egemen ulus-devletler düzeni doğdu." },
+      { year: "1807", title: "Stein-Hardenberg Reformları", desc: "Prusya'da serflik kaldırıldı, belediye özerkliği ve yurttaşlık hakları yasalaştı." },
+      { year: "1813", title: "Leipzig Uluslar Muharebesi", desc: "Napolyon orduları yenilgiye uğratıldı; Kurtuluş Savaşları ile Alman milli bilinci şahlandı." },
+      { year: "1841", title: "Friedrich List & Bebek Sanayi", desc: "Milli Ekonomi Sistemi yayınlandı; genç sanayileri koruyan korumacı gümrük kuramı doğdu." },
       { year: "1866", title: "Königgrätz Muharebesi", desc: "Prusya Avusturya'yı mağlup etti; Alman Dualizmi Prusya lehine sonuçlandı ve Kleindeutschland yolu açıldı." },
       { year: "1871", title: "II. Reich'ın İlanı", desc: "Bismarck önderliğinde Versay Aynalı Salonu'nda Almanya birleşti." },
+      { year: "1883", title: "Bismarck Sosyal Sigorta Devrimi", desc: "Dünyanın ilk zorunlu sağlık, kaza ve emeklilik sigortalarıyla modern sosyal refah devleti kuruldu." },
       { year: "1886", title: "İlk Otomobil Patenti", desc: "Karl Benz Mannheim'da benzinli motorlu arabasını tescilledi." },
       { year: "1900", title: "BGB Yürürlüğe Girdi", desc: "Alman Medeni Kanunu yürürlüğe girdi; Pandekt hukuk teorisiyle kıta hukuku standartlaştı." },
+      { year: "1907", title: "Deutscher Werkbund'un Kuruluşu", desc: "Sanat, zanaat ve sanayi birleştirildi; Peter Behrens ve AEG ile endüstriyel tasarım devrimi başladı." },
       { year: "1919", title: "Weimar Cumhuriyeti & Bauhaus", desc: "İlk demokrasi tecrübesi ve modern tasarım devrimi başladı." },
       { year: "1927", title: "Metropolis & Dışavurumculuk", desc: "Fritz Lang'ın sinema başyapıtı bilimkurgunun temelini attı." },
       { year: "1942", title: "V-2 Uzay Sınırını Aştı", desc: "Peenemünde'de ilk balistik füze uzay irtifasına erişti." },
@@ -965,7 +974,12 @@
       { cat: "Tarihyazımı", term: "Sonderweg", phonetic: "[ˈzɔndɐˌveːk]", title: "Özel Yol Tezi", desc: "Almanya'nın Batı tipi demokratik burjuva devrimi yerine otokratik Junker aristokrasisi vesayetinde sanayileşerek Nazizme sapan yolu." },
       { cat: "Sosyoloji", term: "Verfassungspatriotismus", phonetic: "[fɛɐ̯ˈfasʊŋs.patʁi.oˌtɪsmʊs]", title: "Anayasal Yurtseverlik", desc: "Jürgen Habermas'ın etnik köken veya kan bağı yerine yalnızca demokratik hukuk devleti ilkelerine duyulan aidiyet tezi." },
       { cat: "Zihniyet & Sanayi", term: "Mittelstand", phonetic: "[ˈmɪtl̩ˌʃtant]", title: "Gizli Şampiyonlar (KOBİ)", desc: "Alman ekonomisinin omurgasını oluşturan, çoğu aile şirketi kökenli ve küresel niş pazarlarda dünya lideri olan yüksek teknolojili KOBİ'ler." },
-      { cat: "Jeopolitik", term: "Zeitenwende", phonetic: "[ˈtsaɪ̯tn̩ˌvɛndə]", title: "Dönüm Noktası", desc: "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi." }
+      { cat: "Jeopolitik", term: "Zeitenwende", phonetic: "[ˈtsaɪ̯tn̩ˌvɛndə]", title: "Dönüm Noktası", desc: "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi." },
+      { cat: "Romantizm & Estetik", term: "Sehnsucht", phonetic: "[ˈzeːnˌzʊxt]", title: "Varoluşsal Özlem / Hasret", desc: "Alman Romantizmi'nde asla ulaşılamayacak sonsuz bir hedefe, manevi vatana veya aşka duyulan derin melankolik arzu." },
+      { cat: "Doğa Felsefesi", term: "Naturphilosophie", phonetic: "[naˈtuːɐ̯.filozoˌfiː]", title: "Doğa Felsefesi", desc: "Schelling'in doğayı mekanik bir saat düzeneği değil, kademe kademe kendini bilinçlendiren organik ve yaşayan kozmik bir bütün gören felsefesi." },
+      { cat: "Harp & Milli Tarih", term: "Befreiungskriege", phonetic: "[bəˈfaɪ̯ʊŋsˌkʁiːɡə]", title: "Kurtuluş Savaşları (1813)", desc: "Prusya ve müttefiklerinin Napolyon boyunduruğuna son verdiği, modern Alman bayrağının renklerini doğuran milli seferberlik dönemi." },
+      { cat: "İktisat Doktrini", term: "Erziehungszoll", phonetic: "[ʔɛɐ̯ˈtsiːʊŋsˌtsɔl]", title: "Bebek Sanayi Korumacılığı", desc: "Friedrich List'in genç milli sanayilerin olgunlaşıp küresel rekabet gücü kazanana dek gümrük duvarlarıyla korunması kuramı." },
+      { cat: "Mimarlık & Tasarım", term: "Deutscher Werkbund", phonetic: "[ˈdɔɪ̯t͡ʃɐ ˈvɛʁkˌbʊnt]", title: "Alman İş Birliği (1907)", desc: "Sanat, zanaat ve sanayi birleştirilerek Peter Behrens, AEG ve Bauhaus öncülüğünde modern endüstriyel tasarımı başlatan birlik." }
     ];
 
     const QUOTES_DATA = [
@@ -1002,7 +1016,13 @@
       { term: "Verfassungspatriotismus", desc: "Jürgen Habermas'ın etnik milliyetçilik yerine demokratik anayasal ilkelere bağlılık tezi." },
       { term: "Verfremdungseffekt (V-Effekt)", desc: "Bertolt Brecht'in Epik Tiyatro'da seyircinin eleştirel analiz yapmasını sağlayan Yabancılaştırma Efekti." },
       { term: "Wie es eigentlich gewesen", desc: "Leopold von Ranke'nin bilimsel tarihyazımında olayları arşiv belgeleriyle nesnel aktarma ilkesi." },
-      { term: "Zeitenwende", desc: "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi." }
+      { term: "Zeitenwende", desc: "2022 sonrası Almanya'nın güvenlik, enerji ve savunma doktrininde ilan ettiği tarihi stratejik makas değişimi." },
+      { term: "Befreiungskriege", desc: "1813 Prusya-Alman Kurtuluş Savaşları; Leipzig Uluslar Muharebesi ile Napolyon hegemonyasının yıkılışı." },
+      { term: "Deutscher Werkbund", desc: "1907'de Münih'te kurulan, sanat ile endüstriyel üretimi kaynaştırıp modern tasarım standartlarını belirleyen birlik." },
+      { term: "Erziehungszoll", desc: "Friedrich List'in genç milli sanayileri koruyan eğitici gümrük vergisi / Bebek Sanayi korumacılığı doktrini." },
+      { term: "Methodenstreit", desc: "Alman Tarihçi İktisat Okulu (Schmoller) ile Avusturya Okulu (Menger) arasındaki ampirik vs soyut tümdengelim yöntem kavgası." },
+      { term: "Naturphilosophie", desc: "Schelling'in Doğa Felsefesi: Ruhun görünür doğa, doğanın ise görünmez ruh olduğunu savunan organik kozmoloji." },
+      { term: "Sehnsucht", desc: "Alman Romantizmi'nin çekirdek duygusu: Sonsuzluğa, ideale ve ulaşılamaza duyulan yakıcı metafizik hasret." }
     ];
 
     const QUIZ_QUESTIONS = [
@@ -1021,7 +1041,16 @@
       { q: "1962 Oberhausen Manifestosu ile 'Babaların Sineması Öldü' sloganıyla başlayıp Herzog, Fassbinder ve Wenders'i dünya sahnesine çıkaran sinema akımı nedir?", opts: ["Weimar Dışavurumculuğu", "Yeni Alman Sineması (Neuer Deutscher Film)", "Kammerspielfilm", "Heimatfilm"], ans: 1, exp: "Yeni Alman Sineması, 1960'lar ve 70'lerde geçmişle hesaplaşma (Vergangenheitsbewältigung) ve auteur yönetmen sinemasını yaratmıştır." },
       { q: "Almanya'nın 2000'de EEG yasasıyla başlattığı, 2011 Fukuşima sonrası hızlandırıp 2023'te tüm nükleer santralleri kapatarak tamamladığı ekolojik dönüşümün adı nedir?", opts: ["Wirtschaftswunder", "Energiewende", "Zeitenwende", "Gleichschaltung"], ans: 1, exp: "Energiewende (Enerji Dönüşümü), Almanya'nın nükleerden çıkıp elektriğini rüzgar, güneş ve yenilenebilir kaynaklardan sağlama stratejisidir." },
       { q: "Tarihçinin geçmişi ahlaken yargılamak yerine orijinal arşiv belgeleriyle 'gerçekte nasıl olmuşsa öyle' (wie es eigentlich gewesen) aktarması gerektiğini savunan bilimsel tarihyazımının kurucusu kimdir?", opts: ["Theodor Mommsen", "Leopold von Ranke", "Oswald Spengler", "Johann Gottfried von Herder"], ans: 1, exp: "Leopold von Ranke, birincil arşiv belgelerine ve Quellenkritik (kaynak tenkidi) ilkelerine dayanan bilimsel tarihyazımının öncüsüdür." },
-      { q: "Almanya'da zengin eyaletlerin daha düşük gelirli eyaletlere gelir transferi yaparak yaşam şartlarını eşitlemesini sağlayan anayasal sistem nedir?", opts: ["Solidaritätszuschlag", "Länderfinanzausgleich", "Marshall Planı", "Schuldenbremse"], ans: 1, exp: "Länderfinanzausgleich, federal eyaletler arasındaki mali dengeleme mekanizmasıdır." }
+      { q: "Almanya'da zengin eyaletlerin daha düşük gelirli eyaletlere gelir transferi yaparak yaşam şartlarını eşitlemesini sağlayan anayasal sistem nedir?", opts: ["Solidaritätszuschlag", "Länderfinanzausgleich", "Marshall Planı", "Schuldenbremse"], ans: 1, exp: "Länderfinanzausgleich, federal eyaletler arasındaki mali dengeleme mekanizmasıdır." },
+      { q: "Alman Romantizmi'nde Novalis'in eserinde beliren, sonsuz aşkın, bilginin ve metafizik sırların ulaşılamaz sembolü nedir?", opts: ["Altın Elma", "Mavi Çiçek (Blaue Blume)", "Kutsal Kâse", "Demir Haç"], ans: 1, exp: "Mavi Çiçek (Blaue Blume), Novalis'in Heinrich von Ofterdingen eserinde geçen ve romantik sonsuzluk arayışını simgeleyen metafizik motiftir." },
+      { q: "1806 Jena hezimetinden sonra Prusya'da serfliğin kaldırılması, şehir özerkliği ve ticaret serbestisini getiren sivil reform hareketinin önderleri kimlerdir?", opts: ["Bismarck ve Roon", "Stein ve Hardenberg", "Schill ve Lützow", "Metternich ve Gentz"], ans: 1, exp: "Stein ve Hardenberg, Ekim Fermanı (1807) ve Şehirler Kanunu (1808) ile modern Prusya yurttaş devletini kurmuşlardır." },
+      { q: "1880'lerde işçi hareketinin yükselişine karşı dünyada ilk kez zorunlu sağlık, iş kazası ve yaşlılık/emeklilik sigortalarını kuran devlet adamı kimdir?", opts: ["Otto von Bismarck", "Wilhelm I", "Friedrich Ebert", "Ludwig Erhard"], ans: 0, exp: "Şansölye Otto von Bismarck, 1883-1889 yılları arasında tarihin ilk modern sosyal güvenlik ve refah devleti yasalarını çıkarmıştır." },
+      { q: "İktisatta genç milli sanayilerin yabancı tekellere karşı yetişene dek gümrük duvarlarıyla korunması gerektiğini savunan 'Bebek Sanayi' (Erziehungszoll) teorisyeni kimdir?", opts: ["Karl Marx", "Friedrich List", "Max Weber", "Walter Eucken"], ans: 1, exp: "Friedrich List, 'Milli Ekonomi Sistemi' (1841) kitabında Bebek Sanayi Korumacılığı ve Zollverein vizyonunu geliştirmiştir." },
+      { q: "19. yüzyıl başında Berlin'i 'Spree Nehri Üzerindeki Atina' kılan, Altes Museum ve Demir Haç nişanını tasarlayan neoklasik Alman mimarı kimdir?", opts: ["Walter Gropius", "Balthasar Neumann", "Karl Friedrich Schinkel", "Peter Behrens"], ans: 2, exp: "Karl Friedrich Schinkel, Prusya'nın baş mimarı olarak Altes Museum, Schauspielhaus ve Demir Haç'ın tasarımcısıdır." },
+      { q: "1907'de Münih'te sanatçılar ve sanayicileri buluşturarak modern endüstriyel tasarımın ve kurumsal kimliğin temellerini atan örgüt hangisidir?", opts: ["Bauhaus", "Deutscher Werkbund", "Der Blaue Reiter", "Die Brücke"], ans: 1, exp: "Deutscher Werkbund (Alman İş Birliği), Peter Behrens ve Hermann Muthesius öncülüğünde kurulmuştur." },
+      { q: "F. W. J. Schelling'in 'Doğa görünür ruhtur, ruh ise görünmez doğadır' formülüyle özetlenen organik felsefesi hangisidir?", opts: ["Eleştirel Realizm", "Mantıkçı Pozitivizm", "Doğa Felsefesi (Naturphilosophie)", "Tarihsel Materyalizm"], ans: 2, exp: "Naturphilosophie, doğayı yaşayan ve kendini bilince doğru evrilten organik bir bütün olarak kurgular." },
+      { q: "Alman İktisat Okulu'nun lideri Gustav Schmoller ile Avusturya Okulu'nun kurucusu Carl Menger arasındaki tarihi yöntem tartışmasının adı nedir?", opts: ["Kulturkampf", "Methodenstreit", "Historikerstreit", "Gleichschaltung"], ans: 1, exp: "Methodenstreit (Yöntem Kavgası), tarihsel-ampirik yöntem ile soyut-matematiksel iktisat teorisi arasındaki büyük polemiktir." },
+      { q: "1813'te Napolyon ordularına karşı Prusya, Rusya, Avusturya ve İsveç'in yarım milyondan fazla askerle çarpıştığı tarihin en büyük muharebesi hangisidir?", opts: ["Waterloo Muharebesi", "Sedan Muharebesi", "Leipzig Uluslar Muharebesi (Völkerschlacht)", "Königgrätz Muharebesi"], ans: 2, exp: "Leipzig Uluslar Muharebesi (16-19 Ekim 1813), Napolyon'un Almanya'daki hakimiyetini kesin olarak sona erdirmiştir." }
     ];
 
     let currentQ = 0;

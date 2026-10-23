@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Alman Külliyatı - CLI & Yönetim Aracı (v4.0)
+Alman Külliyatı - CLI & Yönetim Aracı (v5.0)
 Külliyat içi arama, istatistik analizi, interaktif bilgi testi (quiz),
 öğrenme kartları (flashcards), 16 federal eyalet atlası, terminal doküman okuyucu,
 JSON API ve e-kitap derleyici.
@@ -145,6 +145,36 @@ QUIZ_QUESTIONS = [
         "options": ["A) Theodor Mommsen", "B) Leopold von Ranke", "C) Oswald Spengler", "D) Johann Gottfried von Herder"],
         "answer": "B",
         "explanation": "Leopold von Ranke, birincil arşiv belgelerine ve Quellenkritik (kaynak tenkidi) ilkelerine dayanan bilimsel tarihyazımının öncüsüdür."
+    },
+    {
+        "question": "Alman Romantizmi'nde Novalis'in eserinde beliren, sonsuz aşkın, bilginin ve metafizik sırların ulaşılamaz sembolü nedir?",
+        "options": ["A) Altın Elma", "B) Mavi Çiçek (Blaue Blume)", "C) Kutsal Kâse", "D) Demir Haç"],
+        "answer": "B",
+        "explanation": "Mavi Çiçek (Blaue Blume), Novalis'in Heinrich von Ofterdingen eserinde geçen ve romantik sonsuzluk arayışını simgeleyen metafizik motiftir."
+    },
+    {
+        "question": "1806 Jena hezimetinden sonra Prusya'da serfliğin kaldırılması, şehir özerkliği ve ticaret serbestisini getiren sivil reform hareketinin önderleri kimlerdir?",
+        "options": ["A) Bismarck ve Roon", "B) Stein ve Hardenberg", "C) Schill ve Lützow", "D) Metternich ve Gentz"],
+        "answer": "B",
+        "explanation": "Stein ve Hardenberg, Ekim Fermanı (1807) ve Şehirler Kanunu (1808) ile modern Prusya yurttaş devletini kurmuşlardır."
+    },
+    {
+        "question": "1880'lerde işçi hareketinin yükselişine karşı dünyada ilk kez zorunlu sağlık, iş kazası ve yaşlılık/emeklilik sigortalarını kuran devlet adamı kimdir?",
+        "options": ["A) Otto von Bismarck", "B) Wilhelm I", "C) Friedrich Ebert", "D) Ludwig Erhard"],
+        "answer": "A",
+        "explanation": "Şansölye Otto von Bismarck, 1883-1889 yılları arasında tarihin ilk modern sosyal güvenlik ve refah devleti yasalarını çıkarmıştır."
+    },
+    {
+        "question": "İktisatta genç milli sanayilerin yabancı tekellere karşı yetişene dek gümrük duvarlarıyla korunması gerektiğini savunan 'Bebek Sanayi' (Erziehungszoll) teorisyeni kimdir?",
+        "options": ["A) Karl Marx", "B) Friedrich List", "C) Max Weber", "D) Walter Eucken"],
+        "answer": "B",
+        "explanation": "Friedrich List, 'Milli Ekonomi Sistemi' (1841) kitabında Bebek Sanayi Korumacılığı ve Zollverein vizyonunu geliştirmiştir."
+    },
+    {
+        "question": "19. yüzyıl başında Berlin'i 'Spree Nehri Üzerindeki Atina' kılan, Altes Museum ve Demir Haç nişanını tasarlayan neoklasik Alman mimarı kimdir?",
+        "options": ["A) Walter Gropius", "B) Balthasar Neumann", "C) Karl Friedrich Schinkel", "D) Peter Behrens"],
+        "answer": "C",
+        "explanation": "Karl Friedrich Schinkel, Prusya'nın baş mimarı olarak Altes Museum, Schauspielhaus ve Demir Haç'ın tasarımcısıdır."
     }
 ]
 
@@ -168,7 +198,12 @@ FLASHCARDS = [
     {"term": "Lübisches Recht", "ipa": "[ˈlyːbɪʃəs ʁɛçt]", "tr": "Lübeck Şehir Hukuku", "desc": "Hanse Birliği'nin tüccar özerkliği ve deniz ticaret ilkelerini düzenleyen, 100'den fazla Baltık kentine yayılan tarihi hukuk düzeni."},
     {"term": "Gemeinschaft und Gesellschaft", "ipa": "[ɡəˈmaɪ̯n.ʃaft ʊnt ɡəˈzɛl.ʃaft]", "tr": "Cemaat ve Cemiyet", "desc": "Ferdinand Tönnies'in organik duygusal bağlara dayalı 'Cemaat' ile modern sözleşmeli anonim 'Cemiyet' ayrımı."},
     {"term": "Allgemeiner Teil", "ipa": "[ʔalɡəˈmaɪ̯nɐ taɪ̯l]", "tr": "Genel Kısım (BGB)", "desc": "Alman Medeni Kanunu'nun başında yer alan ve tüm özel hukuka uygulanan kuralları toplayan devrimci soyutlama mimarisi."},
-    {"term": "Wie es eigentlich gewesen", "ipa": "[viː ɛs ˈaɪ̯ɡŋ̩tlɪç ɡəˈveːzn̩]", "tr": "Gerçekte Nasıl Cereyan Ettiği", "desc": "Leopold von Ranke'nin bilimsel tarihyazımında ahlak dersi vermek yerine olayları belgelerle olduğu gibi aktarma ilkesi."}
+    {"term": "Wie es eigentlich gewesen", "ipa": "[viː ɛs ˈaɪ̯ɡŋ̩tlɪç ɡəˈveːzn̩]", "tr": "Gerçekte Nasıl Cereyan Ettiği", "desc": "Leopold von Ranke'nin bilimsel tarihyazımında ahlak dersi vermek yerine olayları belgelerle olduğu gibi aktarma ilkesi."},
+    {"term": "Sehnsucht", "ipa": "[ˈzeːnˌzʊxt]", "tr": "Varoluşsal Özlem / Hasret", "desc": "Alman Romantizmi'nde asla ulaşılamayacak sonsuz bir hedefe, manevi vatana veya aşka duyulan derin melankolik arzu."},
+    {"term": "Naturphilosophie", "ipa": "[naˈtuːɐ̯.filozoˌfiː]", "tr": "Doğa Felsefesi", "desc": "Schelling'in doğayı mekanik bir saat düzeneği değil, kademe kademe kendini bilinçlendiren organik ve yaşayan kozmik bir bütün gören felsefesi."},
+    {"term": "Befreiungskriege", "ipa": "[bəˈfaɪ̯ʊŋsˌkʁiːɡə]", "tr": "Kurtuluş Savaşları (1813)", "desc": "Prusya ve müttefiklerinin Napolyon boyunduruğuna son verdiği, modern Alman bayrağının renklerini doğuran milli seferberlik dönemi."},
+    {"term": "Erziehungszoll", "ipa": "[ʔɛɐ̯ˈtsiːʊŋsˌtsɔl]", "tr": "Bebek Sanayi Korumacılığı", "desc": "Friedrich List'in genç milli sanayilerin olgunlaşıp rekabet gücü kazanana dek gümrük duvarlarıyla korunması doktrini."},
+    {"term": "Deutscher Werkbund", "ipa": "[ˈdɔɪ̯t͡ʃɐ ˈvɛʁkˌbʊnt]", "tr": "Alman İş Birliği (1907)", "desc": "Sanat, zanaat ve sanayiyi birleştirerek Peter Behrens, AEG ve Bauhaus öncülüğünde modern endüstriyel tasarımı başlatan birlik."}
 ]
 
 FEDERAL_STATES = [
@@ -224,7 +259,7 @@ def search_corpus(query: str):
     print(f"Toplam {matches_count} eşleşme bulundu.\n")
 
 def show_stats():
-    print("\n[İSTATİSTİK] ALMAN KÜLLİYATI HACİM VE ANALİZ RAPORU (v4.0)")
+    print("\n[İSTATİSTİK] ALMAN KÜLLİYATI HACİM VE ANALİZ RAPORU (v5.0)")
     print("=" * 75)
     
     total_words = 0
@@ -275,7 +310,7 @@ def show_states():
     print("=" * 85 + "\n")
 
 def run_quiz():
-    print("\n[QUIZ] ALMAN KÜLLİYATI - İNTERAKTİF BİLGİ YARIŞMASI (v4.0)")
+    print("\n[QUIZ] ALMAN KÜLLİYATI - İNTERAKTİF BİLGİ YARIŞMASI (v5.0 - 25 SORU)")
     print("=" * 70)
     print("Germen tarihi, felsefesi, askeri doktrinleri, sinema, bilim, hukuk, sosyoloji ve Energiewende testi.")
     print("Çıkmak için 'q' yazabilirsiniz.\n")
@@ -313,7 +348,7 @@ def run_quiz():
         print("Külliyat dokümanlarını inceleyerek bilginizi pekiştirebilirsiniz.\n")
 
 def run_flashcards():
-    print("\n[FLASHCARDS] ALMAN KÜLLİYATI ÖĞRENME KARTLARI (20 KART)")
+    print("\n[FLASHCARDS] ALMAN KÜLLİYATI ÖĞRENME KARTLARI (25 KART)")
     print("=" * 70)
     print("Kartın arka yüzünü görmek için Enter'a basın. Sonraki karta geçmek için tekrar Enter'a basın.")
     print("Çıkmak için 'q' yazabilirsiniz.\n")
@@ -388,8 +423,8 @@ def export_json(output_path: Path):
     print(f"\n[JSON DIŞA AKTARIM] Külliyat JSON API formatına derleniyor...")
     corpus_data = {
         "title": "Alman Külliyatı",
-        "description": "Germen kabilelerinden modern sanayi, hukuk, felsefe, mitoloji, jeopolitik, sinema, sosyoloji ve ekolojik dönüşüme kapsamlı açık kaynaklı dijital ansiklopedi",
-        "version": "4.0",
+        "description": "Germen kabilelerinden modern sanayi, hukuk, felsefe, mitoloji, mimarlık, iktisat, jeopolitik, sinema, sosyoloji ve ekolojik dönüşüme kapsamlı açık kaynaklı dijital ansiklopedi",
+        "version": "5.0",
         "documents": []
     }
     
@@ -444,8 +479,8 @@ def export_dossier(output_path: Path):
     ]
     
     dossier_content = []
-    dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni (v4.0)\n\n")
-    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Jeopolitik, Havacılık, Sinema, Sosyoloji ve Energiewende'ye Kapsamlı Başvuru Eseri*\n\n")
+    dossier_content.append("# Alman Külliyatı: Bütünleşik Külliyat Metni (v5.0)\n\n")
+    dossier_content.append("> *Germen Kabilelerinden Modern Sanayi, Hukuk, Felsefe, Mitoloji, Mimarlık, İktisat, Jeopolitik, Havacılık, Sinema, Sosyoloji ve Energiewende'ye Kapsamlı Başvuru Eseri*\n\n")
     dossier_content.append("---\n\n## İçindekiler\n\n")
     
     collected_files = []
@@ -486,7 +521,7 @@ def export_dossier(output_path: Path):
     print(f"[BAŞARILI] Dosya oluşturuldu: {output_path} ({len(''.join(dossier_content))} karakter)\n")
 
 def main():
-    parser = argparse.ArgumentParser(description="Alman Külliyatı CLI ve Yönetim Aracı (v4.0)")
+    parser = argparse.ArgumentParser(description="Alman Külliyatı CLI ve Yönetim Aracı (v5.0)")
     parser.add_argument("-s", "--search", type=str, help="Külliyat içerisinde tam metin arama yap")
     parser.add_argument("--stats", action="store_true", help="Külliyat hacim ve istatistik analizi")
     parser.add_argument("--states", "--eyaletler", action="store_true", help="16 Federal Eyalet atlasını ve ekonomik profilini göster")
