@@ -368,3 +368,7 @@ Külliyatın zenginleşmesi için tarihsel dokümanlar, akademik analizler ve so
 ## 17. Lisans
 
 Bu külliyat [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak yayımlanmaktadır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
