@@ -378,12 +378,14 @@ Bu külliyat [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak yayımlanm
   <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING%20%26%20OPEN%20SOURCE-0B1F3A?style=for-the-badge" alt="Arat Dynamics" />
 </a>
 
-<br/>
+<br/><br/>
 
-<sub><strong>BUILDING WHAT COMES NEXT</strong></sub>
+<img src="https://img.shields.io/badge/PROJECT%20FOCUS-K%C3%9CLT%C3%9CR%20%26%20ARA%C5%9ETIRMA-163A5F?style=for-the-badge" alt="Project focus: KÜLTÜR & ARAŞTIRMA" />
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-ARAT%20DYNAMICS-8B6F47?style=for-the-badge" alt="Open source by Arat Dynamics" />
 
 <br/><br/>
 
+<sub><strong>BUILDING WHAT COMES NEXT</strong></sub><br/>
 <sub>Designed &amp; engineered by</sub><br/>
 <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a>
 &nbsp;&middot;&nbsp;
